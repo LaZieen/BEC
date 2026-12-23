@@ -1,0 +1,8 @@
+{
+  "name": "bec",
+  "compatibility_date": "2025-03-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
