@@ -1,10 +1,10 @@
-# Business Vocabulary in Practice — Web App (Local-First & Cloudflare Pages Ready)
+# Business Vocabulary in Practice — Web App (Local-First & Cloudflare Workers)
 
-Ứng dụng web học **Business Vocabulary in Practice** (tối ưu đồng thời cho **Máy tính** & **Điện thoại**, giao diện **Swiss/Notion kết hợp sắc độ Neutral Pastel dịu mắt**), lưu trữ **100% Local-First (`IndexedDB` + Xuất/Nhập `.json`)** và sẵn sàng deploy tự động qua **GitHub → Cloudflare Pages** (không còn phụ thuộc Netlify).
+Ứng dụng web học **Business Vocabulary in Practice** (tối ưu đồng thời cho **Máy tính** & **Điện thoại**, giao diện **Swiss/Notion kết hợp sắc độ Neutral Pastel dịu mắt**), lưu tiến độ theo mô hình **Local-First (`IndexedDB` + Xuất/Nhập `.json`)** và hỗ trợ đồng bộ thủ công giữa thiết bị qua **Cloudflare Workers + D1**.
 
 ---
 
-## Cách chạy trên Local & Deploy lên Cloudflare Pages
+## Cách chạy trên Local & Deploy lên Cloudflare Workers
 
 ### Chạy Local (Windows PowerShell)
 ```powershell
@@ -12,21 +12,34 @@ npm.cmd install
 npm.cmd run dev
 ```
 
+Để thử API đồng bộ trên local, mở thêm terminal:
+```powershell
+npx wrangler d1 migrations apply bizvocab-sync --local
+npx wrangler dev --local --ip 127.0.0.1 --port 8787
+```
+Vite proxy `/api/*` sang Worker local ở cổng `8787`.
+
 ### Build Production (kèm ETL dữ liệu từ `data/` & PWA)
 ```powershell
 npm.cmd run build
 ```
-Lệnh build tự động chạy `scripts/prepare-data.ts` (áp dụng `data/vocab_en_vi.json` và `data/exercise_overrides.json`), kiểm tra TypeScript (`tsc --noEmit`), đóng gói Vite + PWA vào `dist/` kèm `dist/_redirects` và `dist/_headers`.
+Lệnh build tự động chạy `scripts/prepare-data.ts` (áp dụng `data/vocab_en_vi.json` và `data/exercise_overrides.json`), kiểm tra TypeScript (`tsc --noEmit`), rồi đóng gói Vite + PWA vào `dist/`.
 
-### Deploy lên GitHub → Cloudflare Pages
-1. Tạo repository mới trên GitHub và đẩy mã nguồn (đảm bảo giữ lại `data/`, `scripts/`, `public/_redirects`, `public/_headers`).
-2. Vào **Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect to Git**.
-3. Chọn repo GitHub và điền cấu hình build:
-   - **Framework preset:** `Vite`
-   - **Build command:** `npm run build`
-   - **Build output directory:** `dist`
-4. Cloudflare Pages sẽ tự động chạy `npm run build`, phục vụ SPA fallback nhờ `public/_redirects` (`/* /index.html 200`), áp dụng cache/security headers từ `public/_headers` và **không gắn huy hiệu góc màn hình**.
-   *(Nếu sau này muốn đồng bộ tiến độ giữa nhiều thiết bị, có thể bổ sung 1 **Cloudflare Worker + D1** làm API sync nhẹ thay cho IndexedDB standalone.)*
+### Deploy lên Cloudflare Workers
+
+Ứng dụng phục vụ giao diện tĩnh qua Workers Static Assets và dùng Worker + D1 cho API đồng bộ thủ công. Dữ liệu học vẫn lưu cục bộ; chỉ gửi/nhận khi bấm **Đồng bộ ngay**.
+
+1. Cài/đăng nhập Wrangler: `npx wrangler login`.
+2. Tạo D1 database: `npx wrangler d1 create bizvocab-sync`.
+3. Chép `database_id` mà lệnh trả về vào `wrangler.jsonc`, thay giá trị `REPLACE_WITH_D1_DATABASE_ID`.
+4. Chạy migration: `npx wrangler d1 migrations apply bizvocab-sync --remote`.
+5. Build và deploy:
+   ```powershell
+   npm.cmd run build
+   npx wrangler deploy
+   ```
+
+`wrangler.jsonc` thiết lập SPA fallback cho Workers Static Assets và chuyển `/api/*` qua Worker. `public/_headers` chứa cache/security headers. Không commit khóa đồng bộ của người dùng vào Git; khóa được lưu trên thiết bị và gửi qua HTTPS khi họ chủ động bấm đồng bộ.
 
 ---
 

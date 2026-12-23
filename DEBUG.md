@@ -1,11 +1,11 @@
 # DEBUG & LOCAL IMPROVEMENT BACKLOG — Business Vocabulary in Practice
 
 **Cập nhật:** 2026-12-23  
-**Chế độ vận hành:** **Local-First (`IndexedDB` + Xuất/Nhập `.json`)** — Đã gỡ bỏ hoàn toàn Netlify; sẵn sàng deploy qua **GitHub → Cloudflare Pages** (`public/_redirects`, `public/_headers`).
+**Chế độ vận hành:** **Local-First (`IndexedDB` + Xuất/Nhập `.json`)** với đồng bộ thủ công qua **Cloudflare Workers + D1**.
 
 ---
 
-## 5. Đợt Sửa lỗi Sâu, Pastel Neutral & Di chuyển sang Cloudflare Pages (2026-12-23)
+## 5. Đợt Sửa lỗi Sâu, Pastel Neutral & Chuyển sang Cloudflare Workers (2026-12-23)
 
 - [x] **Sửa tận gốc `prepare-data.ts`:**
   - Chạy bộ tách inline marker `(1)..(N)` **trước** bộ tách số đầu dòng để không còn tình trạng dòng bắt đầu bằng `(2)` nuốt các mốc `(3)..(6)` (như `3.1`).
@@ -21,9 +21,11 @@
   - Render các đáp án/bài tập bảng có dấu `|` thành HTML `<table>` cuộn ngang gọn trên điện thoại.
 - [x] **Màu Neutral Pastel (Light & Dark Mode):**
   - Thêm 12 bảng màu Neutral Pastel tinh tế (`--pastel-1-*` .. `--pastel-12-*`) qua `src/lib/moduleTheme.ts`, áp dụng cho `ModulesPage`, `ModulePathPage`, `ZigZagPath` (nối, thẻ Unit, nhãn `TIẾP THEO`, step pills), và `HomePage`.
-- [x] **Gỡ bỏ hoàn toàn Netlify & Chuẩn bị Cloudflare Pages:**
-  - Xóa `netlify/`, `netlify.toml`, `.netlify/`, `src/lib/sync.ts`, gỡ `@netlify/database` & `@netlify/functions` khỏi `package.json` (giảm 335 package thừa) và dọn code sync chết khỏi `src/types/index.ts`, `src/store/useAppStore.ts`, `HomePage.tsx`, `SettingsPage.tsx`.
-  - Thêm `public/_redirects` và `public/_headers` chuẩn cho Cloudflare Pages.
+- [x] **Gỡ Netlify và chuẩn bị Cloudflare Workers:**
+  - Gỡ các tích hợp Netlify cũ và chuyển SPA fallback sang `wrangler.jsonc` để tránh vòng lặp rewrite trên Workers.
+  - Cấu hình Workers Static Assets và headers qua `public/_headers`.
+- [x] **Bổ sung đồng bộ thủ công đa thiết bị:**
+  - Dùng khóa cố định do người học giữ, lưu snapshot tiến độ trong D1 và chỉ trao đổi dữ liệu khi bấm nút đồng bộ.
 
 ---
 

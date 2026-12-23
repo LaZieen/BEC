@@ -11,7 +11,13 @@ export const STORAGE_KEYS = {
   unitProgress: 'bizvocab:unitProgress',
   wordMemory: 'bizvocab:wordMemory',
   sessions: 'bizvocab:sessions',
+  syncCredentials: 'bizvocab:syncCredentials',
 } as const;
+
+export interface SyncCredentials {
+  key: string;
+  lastSyncedAt: string | null;
+}
 
 function readLocalFallback<T>(key: string): T | undefined {
   try {
@@ -87,6 +93,11 @@ export const loadStoredSessions = () =>
   idbGet<StudySessionRecord[]>(STORAGE_KEYS.sessions);
 export const saveStoredSessions = (sessions: StudySessionRecord[]) =>
   idbSet(STORAGE_KEYS.sessions, sessions);
+
+export const loadSyncCredentials = () =>
+  idbGet<SyncCredentials>(STORAGE_KEYS.syncCredentials);
+export const saveSyncCredentials = (credentials: SyncCredentials) =>
+  idbSet(STORAGE_KEYS.syncCredentials, credentials);
 
 export async function clearStoredProgress(): Promise<void> {
   await Promise.all([
