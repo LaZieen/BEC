@@ -1,0 +1,698 @@
+{
+  "unit": 26,
+  "category": "Marketing",
+  "title": "Knowing your customers 2",
+  "bookTheoryPage": 60,
+  "bookExercisePage": 61,
+  "pdfPages": [
+    61,
+    62
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Segmentation",
+      "paragraphs": [
+        "A segment is a group of customers or potential customers with similar characteristics, needs and requirements. Segmentation allows marketers to identify and differentiate between the needs of the customer groups that make up a particular market. Marketers may offer different products to different segments, or they may offer the same product, marketing it in different ways. For example, HD (high-definition) television screens are marketed differently for households and professional users such as cafes and bars. They are positioned in different ways for each segment. Segmentation, identifying particular target groups, can be done in various ways.",
+        "Note: Segment is also used as a verb."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Customer groups",
+      "paragraphs": [
+        "Customers can also be divided up by behavioural segmentation — why, when and how often they buy a particular product, their attitude towards it, etc. Identifying people who drink Coke at home rather than in cafes is an example of behavioural segmentation based on situation of use. In demographic segmentation, customers are divided up on the basis of age, occupation and social class — middle class, working class, etc. A company may intend its products to appeal to a particular demographic — to be attractive to one of these groups.",
+        "People from a given social class may spend their money in particular ways, but it can be more useful to look at people's lifestyle — the overall pattern of how they live, what they buy, etc. Here, values, opinions, activities and interests are important.",
+        "Psychographics is the activity of attempting to categorize people in this way. For example, the VALS system* divides people into groups such as:",
+        "a actualizers — successful, active people with cultivated, expensive tastes",
+        "b strugglers — poorer, elderly people who are loyal to familiar brands",
+        "c experiencers — young, enthusiastic people who spend a lot on clothes, music, etc. without planning for a long time what they are going to buy",
+        "d believers — conservative people who prefer familiar products and established brands",
+        "e makers — practical family-oriented people who buy practical, functional products such as tools",
+        "f strivers — people without much money, but who buy stylish products to imitate those with more money"
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "New technologies, new concerns",
+      "paragraphs": [
+        "In retailing, radio-frequency identification (RFID) can be used to track — follow — purchases made by individual customers even more closely than loyalty cards (see Unit 27). Each product is identified by a tag. Electronic readers can scan tags in one go to see what is in a shopping trolley, a kitchen cupboard, etc. This information can be used to build profiles — detailed descriptions — of individual shoppers.",
+        "On the internet, the technology exists to analyse traffic to a particular website by tracking the way that visitors use it and interact with it. How many people just look around and leave without buying anything? How many conversions — visitors who go on to buy something — are there? How many virtual shopping carts are abandoned — how many start a purchase without completing it? And the software exists to track the overall internet usage of individual users — all the sites that they visit, how long they stay on each site, etc. Marketers can use this information to build profiles of different user groups.",
+        "Of course, all these things raise concerns in the areas of privacy and confidentiality."
+      ]
+    }
+  ],
+  "footnotes": [
+    "*You can take the VALS questionnaire and get your own VALS profile on the internet."
+  ],
+  "vocabulary": [
+    {
+      "id": "u26-v01",
+      "term": "abandon",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "How many virtual shopping carts are abandoned — how many start a purchase without completing it?"
+    },
+    {
+      "id": "u26-v02",
+      "term": "activities",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Here, values, opinions, activities and interests are important."
+    },
+    {
+      "id": "u26-v03",
+      "term": "actualizer",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "a actualizers — successful, active people with cultivated, expensive tastes"
+    },
+    {
+      "id": "u26-v04",
+      "term": "appeal to",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "A company may intend its products to appeal to a particular demographic — to be attractive to one of these groups."
+    },
+    {
+      "id": "u26-v05",
+      "term": "behavioural segmentation",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Why, when and how often they buy a particular product, their attitude towards it, etc.",
+      "context": "Customers can also be divided up by behavioural segmentation — why, when and how often they buy a particular product, their attitude towards it, etc."
+    },
+    {
+      "id": "u26-v06",
+      "term": "believer",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "d believers — conservative people who prefer familiar products and established brands"
+    },
+    {
+      "id": "u26-v07",
+      "term": "confidentiality",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Of course, all these things raise concerns in the areas of privacy and confidentiality."
+    },
+    {
+      "id": "u26-v08",
+      "term": "demographic",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "In demographic segmentation, customers are divided up on the basis of age, occupation and social class — middle class, working class, etc."
+    },
+    {
+      "id": "u26-v09",
+      "term": "electronic reader",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Electronic readers can scan tags in one go to see what is in a shopping trolley, a kitchen cupboard, etc."
+    },
+    {
+      "id": "u26-v10",
+      "term": "experiencer",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "c experiencers — young, enthusiastic people who spend a lot on clothes, music, etc. without planning for a long time what they are going to buy"
+    },
+    {
+      "id": "u26-v11",
+      "term": "family-owned businesses",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u26-v12",
+      "term": "interact",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "On the internet, the technology exists to analyse traffic to a particular website by tracking the way that visitors use it and interact with it."
+    },
+    {
+      "id": "u26-v13",
+      "term": "interest",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Here, values, opinions, activities and interests are important."
+    },
+    {
+      "id": "u26-v14",
+      "term": "internet usage",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "And the software exists to track the overall internet usage of individual users — all the sites that they visit, how long they stay on each site, etc."
+    },
+    {
+      "id": "u26-v15",
+      "term": "lifestyle",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "People from a given social class may spend their money in particular ways, but it can be more useful to look at people's lifestyle — the overall pattern of how they live, what they buy, etc."
+    },
+    {
+      "id": "u26-v16",
+      "term": "loyalty card",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "In retailing, radio-frequency identification (RFID) can be used to track — follow — purchases made by individual customers even more closely than loyalty cards (see Unit 27)."
+    },
+    {
+      "id": "u26-v17",
+      "term": "maker",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "e makers — practical family-oriented people who buy practical, functional products such as tools"
+    },
+    {
+      "id": "u26-v18",
+      "term": "occupation",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "In demographic segmentation, customers are divided up on the basis of age, occupation and social class — middle class, working class, etc."
+    },
+    {
+      "id": "u26-v19",
+      "term": "opinion",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Here, values, opinions, activities and interests are important."
+    },
+    {
+      "id": "u26-v20",
+      "term": "position",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "They are positioned in different ways for each segment."
+    },
+    {
+      "id": "u26-v21",
+      "term": "privacy",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Of course, all these things raise concerns in the areas of privacy and confidentiality."
+    },
+    {
+      "id": "u26-v22",
+      "term": "profile",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "This information can be used to build profiles — detailed descriptions — of individual shoppers."
+    },
+    {
+      "id": "u26-v23",
+      "term": "psychographics",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The activity of attempting to categorize people in this way",
+      "context": "Psychographics is the activity of attempting to categorize people in this way."
+    },
+    {
+      "id": "u26-v24",
+      "term": "radio-frequency identification (RFID)",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "In retailing, radio-frequency identification (RFID) can be used to track — follow — purchases made by individual customers even more closely than loyalty cards (see Unit 27)."
+    },
+    {
+      "id": "u26-v25",
+      "term": "RFID (radio-frequency identification)",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "In retailing, radio-frequency identification (RFID) can be used to track — follow — purchases made by individual customers even more closely than loyalty cards (see Unit 27)."
+    },
+    {
+      "id": "u26-v26",
+      "term": "scan",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Electronic readers can scan tags in one go to see what is in a shopping trolley, a kitchen cupboard, etc."
+    },
+    {
+      "id": "u26-v27",
+      "term": "segment",
+      "section": "A",
+      "inIndex": true,
+      "definition": "A group of customers or potential customers with similar characteristics, needs and requirements",
+      "context": "A segment is a group of customers or potential customers with similar characteristics, needs and requirements."
+    },
+    {
+      "id": "u26-v28",
+      "term": "segmentation",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Segmentation allows marketers to identify and differentiate between the needs of the customer groups that make up a particular market."
+    },
+    {
+      "id": "u26-v29",
+      "term": "situation of use",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Identifying people who drink Coke at home rather than in cafes is an example of behavioural segmentation based on situation of use."
+    },
+    {
+      "id": "u26-v30",
+      "term": "social class",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Middle class, working class, etc.",
+      "context": "In demographic segmentation, customers are divided up on the basis of age, occupation and social class — middle class, working class, etc."
+    },
+    {
+      "id": "u26-v31",
+      "term": "striver",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "f strivers — people without much money, but who buy stylish products to imitate those with more money"
+    },
+    {
+      "id": "u26-v32",
+      "term": "struggler",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "b strugglers — poorer, elderly people who are loyal to familiar brands"
+    },
+    {
+      "id": "u26-v33",
+      "term": "tag",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Each product is identified by a tag."
+    },
+    {
+      "id": "u26-v34",
+      "term": "target group",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Segmentation, identifying particular target groups, can be done in various ways."
+    },
+    {
+      "id": "u26-v35",
+      "term": "track",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "In retailing, radio-frequency identification (RFID) can be used to track — follow — purchases made by individual customers even more closely than loyalty cards (see Unit 27)."
+    },
+    {
+      "id": "u26-v36",
+      "term": "traffic",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "On the internet, the technology exists to analyse traffic to a particular website by tracking the way that visitors use it and interact with it."
+    },
+    {
+      "id": "u26-v37",
+      "term": "values",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Here, values, opinions, activities and interests are important."
+    },
+    {
+      "id": "u26-v38",
+      "term": "virtual shopping cart",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "How many virtual shopping carts are abandoned — how many start a purchase without completing it?"
+    },
+    {
+      "id": "u26-v39",
+      "term": "visitor",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "On the internet, the technology exists to analyse traffic to a particular website by tracking the way that visitors use it and interact with it."
+    },
+    {
+      "id": "u26-v40",
+      "term": "website",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "On the internet, the technology exists to analyse traffic to a particular website by tracking the way that visitors use it and interact with it."
+    },
+    {
+      "id": "u26-v41",
+      "term": "differentiate",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Segmentation allows marketers to identify and differentiate between the needs of the customer groups that make up a particular market."
+    },
+    {
+      "id": "u26-v42",
+      "term": "positioned",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "They are positioned in different ways for each segment."
+    },
+    {
+      "id": "u26-v43",
+      "term": "target groups",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Segmentation, identifying particular target groups, can be done in various ways."
+    },
+    {
+      "id": "u26-v44",
+      "term": "demographic segmentation",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "In demographic segmentation, customers are divided up on the basis of age, occupation and social class — middle class, working class, etc."
+    },
+    {
+      "id": "u26-v46",
+      "term": "lifestyle",
+      "section": "B",
+      "inIndex": false,
+      "definition": "The overall pattern of how they live, what they buy, etc.",
+      "context": "People from a given social class may spend their money in particular ways, but it can be more useful to look at people's lifestyle — the overall pattern of how they live, what they buy, etc."
+    },
+    {
+      "id": "u26-v48",
+      "term": "interests",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Here, values, opinions, activities and interests are important."
+    },
+    {
+      "id": "u26-v49",
+      "term": "actualizers",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Successful, active people with cultivated, expensive tastes",
+      "context": "a actualizers — successful, active people with cultivated, expensive tastes"
+    },
+    {
+      "id": "u26-v50",
+      "term": "strugglers",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Poorer, elderly people who are loyal to familiar brands",
+      "context": "b strugglers — poorer, elderly people who are loyal to familiar brands"
+    },
+    {
+      "id": "u26-v51",
+      "term": "experiencers",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Young, enthusiastic people who spend a lot on clothes, music, etc. without planning for a long time what they are going to buy",
+      "context": "c experiencers — young, enthusiastic people who spend a lot on clothes, music, etc. without planning for a long time what they are going to buy"
+    },
+    {
+      "id": "u26-v52",
+      "term": "believers",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Conservative people who prefer familiar products and established brands",
+      "context": "d believers — conservative people who prefer familiar products and established brands"
+    },
+    {
+      "id": "u26-v53",
+      "term": "makers",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Practical family-oriented people who buy practical, functional products such as tools",
+      "context": "e makers — practical family-oriented people who buy practical, functional products such as tools"
+    },
+    {
+      "id": "u26-v54",
+      "term": "strivers",
+      "section": "B",
+      "inIndex": false,
+      "definition": "People without much money, but who buy stylish products to imitate those with more money",
+      "context": "f strivers — people without much money, but who buy stylish products to imitate those with more money"
+    },
+    {
+      "id": "u26-v55",
+      "term": "loyalty cards",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "In retailing, radio-frequency identification (RFID) can be used to track — follow — purchases made by individual customers even more closely than loyalty cards (see Unit 27)."
+    },
+    {
+      "id": "u26-v57",
+      "term": "profiles",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Detailed descriptions",
+      "context": "This information can be used to build profiles — detailed descriptions — of individual shoppers."
+    },
+    {
+      "id": "u26-v58",
+      "term": "visitors",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "On the internet, the technology exists to analyse traffic to a particular website by tracking the way that visitors use it and interact with it."
+    },
+    {
+      "id": "u26-v59",
+      "term": "conversions",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Visitors who go on to buy something",
+      "context": "How many conversions — visitors who go on to buy something — are there?"
+    },
+    {
+      "id": "u26-v60",
+      "term": "virtual shopping carts",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Online baskets that shoppers start filling with items before purchasing",
+      "context": "How many virtual shopping carts are abandoned — how many start a purchase without completing it?"
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "26.1",
+      "instruction": "Use expressions from A and B opposite to complete these statements by people working for different organizations. You can use some expressions more than once.",
+      "lines": [
+        "1 'I work for a food products company. We make a powder that can be added to hot milk to make a nutritious drink. It is used to make two different products and sold under two different names — to mothers who feed it to their babies and to old people who drink it to get important vitamins. This is the basis of our _____. Of course, these are two entirely different _____.'",
+        "2 'We sell car insurance. We calculate the premiums using applicants' postcodes because this tells us about the areas our customers live in and their _____. We are great believers in _____.'",
+        "3 'I work for a political party. When we knock on people's doors and ask them to vote for us, we never try to persuade people who are hostile to us. We concentrate on those who are favourable to us in some way, even if they haven't voted for us before. This _____ allows us to target our resources better.'",
+        "4 'I work on health campaigns to discourage people from smoking. One of the most important _____ is young people from 12 to 18. We want to discourage them from taking up smoking in the first place.'"
+      ],
+      "answerKey": [
+        "1 segmentation, segments",
+        "2 social class, demographic segmentation",
+        "3 behavioural segmentation",
+        "4 target groups"
+      ]
+    },
+    {
+      "exerciseRef": "26.2",
+      "instruction": "Look at B opposite. Match the consumers (1-6) with the VALS types (a-f) in B opposite.",
+      "lines": [
+        "1 a father of three children who spends a large part of his weekends in do-it-yourself stores",
+        "2 a middle-aged person who goes out to buy a vacuum cleaner, chooses a Hoover and avoids the new 'hi-tech' brands like Dyson",
+        "3 a professional person in her 30s earning €80,000 a year who buys opera tickets at €100 each",
+        "4 a single woman of 22 who spends a large proportion of her income eating out and on clubbing without thinking much about her spending",
+        "5 a woman in her late 20s who spends 30 per cent of her income on expensive clothes brands so as to feel more at ease with colleagues who are earning more than her",
+        "6 someone with a basic pension struggling to reach the end of the month, who buys food brands that she knew in her childhood"
+      ],
+      "answerKey": [
+        "1 e 2 d 3 a",
+        "4 c 5 f 6 b"
+      ]
+    },
+    {
+      "exerciseRef": "26.3",
+      "instruction": "Use expressions, and expressions grammatically related to them, from C opposite to complete the text.",
+      "lines": [
+        "Google Analytics now makes the features that experts demand easy to use for everyone. Gain rich insights into your website (1) _____, with Advanced Segmentation, Custom Reporting, Motion Charts and more.",
+        "Learn more about where your (2) _____ come from and how they (3) _____ with your site.",
+        "You'll get the information that you need to write better ads, strengthen your marketing initiatives and create higher-(4) _____ websites. Learn more about the benefits. Google Analytics is free for everyone, whether you are an advertiser, publisher or site owner.",
+        "You can now use your Google Analytics login to access Website Optimiser. Find out which page designs, headlines and graphics (5) _____ the most visitors."
+      ],
+      "answerKey": [
+        "1 traffic",
+        "2 visitors",
+        "3 interact",
+        "4 conversion",
+        "5 convert"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "26.1",
+      "instruction": "Use expressions from A and B opposite to complete these statements by people working for different organizations. You can use some expressions more than once.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "'I work for a food products company. We make a powder that can be added to hot milk to make a nutritious drink. It is used to make two different products and sold under two different names — to mothers who feed it to their babies and to old people who drink it to get important vitamins. This is the basis of our _____. Of course, these are two entirely different _____.'",
+          "kind": "word_bank",
+          "slots": ["segmentation", "segments"],
+          "displayAnswer": "segmentation, segments"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "'We sell car insurance. We calculate the premiums using applicants' postcodes because this tells us about the areas our customers live in and their _____. We are great believers in _____.'",
+          "kind": "word_bank",
+          "slots": ["social class", "demographic segmentation"],
+          "displayAnswer": "social class, demographic segmentation"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "'I work for a political party. When we knock on people's doors and ask them to vote for us, we never try to persuade people who are hostile to us. We concentrate on those who are favourable to us in some way, even if they haven't voted for us before. This _____ allows us to target our resources better.'",
+          "kind": "word_bank",
+          "slots": ["behavioural segmentation"],
+          "displayAnswer": "behavioural segmentation"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "'I work on health campaigns to discourage people from smoking. One of the most important _____ is young people from 12 to 18. We want to discourage them from taking up smoking in the first place.'",
+          "kind": "word_bank",
+          "slots": ["target groups"],
+          "displayAnswer": "target groups"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "26.2",
+      "instruction": "Look at B opposite. Match the consumers (1-6) with the VALS types (a-f) in B opposite.",
+      "sharedChoices": [
+        { "label": "a — actualizers", "value": "a" },
+        { "label": "b — strugglers", "value": "b" },
+        { "label": "c — experiencers", "value": "c" },
+        { "label": "d — believers", "value": "d" },
+        { "label": "e — makers", "value": "e" },
+        { "label": "f — strivers", "value": "f" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "a father of three children who spends a large part of his weekends in do-it-yourself stores",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — makers"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "a middle-aged person who goes out to buy a vacuum cleaner, chooses a Hoover and avoids the new 'hi-tech' brands like Dyson",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — believers"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "a professional person in her 30s earning €80,000 a year who buys opera tickets at €100 each",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — actualizers"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "a single woman of 22 who spends a large proportion of her income eating out and on clubbing without thinking much about her spending",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — experiencers"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "a woman in her late 20s who spends 30 per cent of her income on expensive clothes brands so as to feel more at ease with colleagues who are earning more than her",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — strivers"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "someone with a basic pension struggling to reach the end of the month, who buys food brands that she knew in her childhood",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — strugglers"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "26.3",
+      "instruction": "Use expressions, and expressions grammatically related to them, from C opposite to complete the text.",
+      "contextPassage": "Google Analytics now makes the features that experts demand easy to use for everyone. Gain rich insights into your website (1) _____, with Advanced Segmentation, Custom Reporting, Motion Charts and more. Learn more about where your (2) _____ come from and how they (3) _____ with your site. You'll get the information that you need to write better ads, strengthen your marketing initiatives and create higher-(4) _____ websites. Learn more about the benefits. Google Analytics is free for everyone, whether you are an advertiser, publisher or site owner.\n\nYou can now use your Google Analytics login to access Website Optimiser. Find out which page designs, headlines and graphics (5) _____ the most visitors.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Gain rich insights into your website _____, with Advanced Segmentation, Custom Reporting, Motion Charts and more.",
+          "kind": "word_bank",
+          "slots": ["traffic"],
+          "displayAnswer": "traffic"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Learn more about where your _____ come from...",
+          "kind": "word_bank",
+          "slots": ["visitors"],
+          "displayAnswer": "visitors"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "...and how they _____ with your site.",
+          "kind": "word_bank",
+          "slots": ["interact"],
+          "displayAnswer": "interact"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "You'll get the information that you need to write better ads, strengthen your marketing initiatives and create higher-_____ websites.",
+          "kind": "word_bank",
+          "slots": ["conversion"],
+          "acceptedAnswers": ["conversion", "converting"],
+          "displayAnswer": "conversion"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Find out which page designs, headlines and graphics _____ the most visitors.",
+          "kind": "word_bank",
+          "slots": ["convert"],
+          "displayAnswer": "convert"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Think of a product you have bought recently and analyse your purchase in terms of some of the different types of segmentation."
+  ],
+  "overToYouSampleAnswer": [
+    "I recently bought a ticket on a low-cost airline to go clubbing in Mallorca this summer. For this flight, I'm in the leisure travel segment, rather than a business traveller. Demographically, I'm in the 25–34 segment, and in terms of VALS, I guess I'm an experiencer, spending a lot of money on music, clothes and clubbing, and the tickets to get to places where I can meet other people like me!"
+  ]
+}

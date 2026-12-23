@@ -1,0 +1,253 @@
+{
+  "unit": 64,
+  "category": "Writing",
+  "title": "Business writing 2",
+  "bookTheoryPage": 136,
+  "bookExercisePage": 137,
+  "pdfPages": [
+    137,
+    138
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Invitation",
+      "paragraphs": [
+        "Riku Henderson receives this email from Singapore Renewables (see Unit 63):",
+        "From: john.liu@singaporerenewables.sg\nTo: riku76@hotmail.com\nSubject: Environmental scientists\nDate: 31 March",
+        "Dear Mr Henderson,",
+        "Thank you for your email of 20 March inquiring about employment in our company. We are actively recruiting for various positions in our organization, especially environmental scientists in our research and development centre.",
+        "We would like to invite you for an informal discussion at our headquarters in Singapore on Wednesday 23 April at 2.00 pm. Please could you confirm that you are available to attend on that date? Many thanks.",
+        "We are interested in the US market for our future expansion and would like your views on its likely development. In order to prepare for our discussion, we would be grateful if you could write a short report (2 pages) on your view of 1) the energy situation in the United States today, and 2) the potential for renewable energy there over the next 40 years, with particular reference to public opinion towards different forms of energy.",
+        "Please email us your report by 15 April. I will then circulate your report to the participants at the discussion, who will be our chief research scientist, Ann Bao, our research projects co-ordinator, Charles Quinn, and myself.",
+        "We look forward to hearing from you.",
+        "Best regards,\nJohn Liu\nHead of Human Resources,\nSingapore Renewables",
+        "Note: Inquire and inquiry are much more frequent than enquire and enquiry, especially in AmE."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Acknowledgement",
+      "paragraphs": [
+        "Here are two possible replies from Riku Henderson. The first email is written in a more formal style than the second. Both styles are acceptable when writing emails.",
+        "More formal style:\nFrom: riku76@hotmail.com\nTo: john.liu@singaporerenewables.sg\nSubject: Environmental scientists\nDate: 2 April\n\nDear Mr Liu,\n\nThank you for your email of 31 March. This is to confirm that I would be delighted to come to your headquarters for a discussion on Wednesday 23 April at 2.00 pm.\n\nI would be happy to write the report that you specify. I have noted what you mentioned about length and content. I will send it to you by 15 April as requested.\n\nBest wishes,\nRiku Henderson",
+        "More informal style:\nFrom: riku76@hotmail.com\nTo: john.liu@singaporerenewables.sg\nSubject: Environmental scientists\nDate: 2 April\n\nDear Mr Liu,\n\nThanks for your mail of 31 March. This is to let you know that I'd be very pleased to come to your HQ for a discussion on Wednesday 23 April at 2.00 pm.\n\nI'd be glad to write the report that you describe. I've noted what you mentioned about length and content. I'll let you have it by 15 April as you've asked.\n\nBest wishes,\nRiku Henderson",
+        "Note: It's not possible to say or write 'very delighted' in this context."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u64-v01",
+      "term": "confirm",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Please could you confirm that you are available to attend on that date?"
+    },
+    {
+      "id": "u64-v02",
+      "term": "inquire",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Thank you for your email of 20 March inquiring about employment in our company."
+    },
+    {
+      "id": "u64-v03",
+      "term": "inquiry",
+      "section": "A",
+      "inIndex": true,
+      "definition": "A question or request for information about something.",
+      "context": "Note: Inquire and inquiry are much more frequent than enquire and enquiry, especially in AmE."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "64.1",
+      "instruction": "Look at A opposite. Choose the correct alternatives to complete this email.",
+      "lines": [
+        "From: john.liu@singaporerenewables.sg",
+        "To: riku76@hotmail.com",
+        "Subject: Environmental scientists",
+        "Date: 31 March",
+        "Dear Mr Henderson,",
+        "Thank you for your email of 20 March (1) _____ about employment in our company. We are actively (2) _____ for various (3) _____ in our organization, especially environmental scientists in our research and development centre.",
+        "We would like to invite you for an informal discussion at our headquarters in Singapore on Wednesday 23 April at 2.00 pm. Please (4) _____ you confirm that you are available to (5) _____ on that date? Many thanks.",
+        "We are interested in the US market for our future expansion and would like your views on its likely development. In order to prepare for our discussion, we would be (6) _____ if you could write a short report (2 pages) on your view of the energy situation in the United States today and the potential for renewable energy there over the next 40 years.",
+        "Please email us your report by 15 April. I will then be (7) _____ your report to the participants at the discussion.",
+        "We look forward to hearing from you.",
+        "Best regards, John Liu",
+        "1 a inquire b inquiring c asked d asks",
+        "2 a searching b demanding c recruiting d proposing",
+        "3 a places b positions c vacant d situations",
+        "4 a would b could c may d might",
+        "5 a visit b appear c assist d attend",
+        "6 a thankful b please c grateful d oblige",
+        "7 a circulating b dispatching c purveying d shipping"
+      ],
+      "answerKey": [
+        "1 b 2 c 3 b 4 b",
+        "5 d 6 c 7 a"
+      ]
+    },
+    {
+      "exerciseRef": "64.2",
+      "instruction": "Look at B opposite. Below, email replies from two other candidates have been mixed up. Put each email into the correct order. (The beginning of the first — more formal — email is d, and the beginning of the second — more informal — one is e.)",
+      "lines": [
+        "a Would it be possible to arrange another date? I'm sorry if this causes any problems.",
+        "b This is to let you know that I'd be very happy to come to your headquarters for the discussion that you mention, but unfortunately I'm not available on 24 April.",
+        "c This is to confirm that I would be delighted to come to your office for a discussion on Thursday 24 April at 9.30 am.",
+        "d Thank you for your email of 31 March.",
+        "e Thanks for your email of 31 March.",
+        "f I'll send it to you by 15 April as you've asked, hoping that you will be able to offer another date for the discussion.",
+        "g I will let you have it by 15 April as requested.",
+        "h I will be happy to write the report that you specify and I have noted the requirements for length and content.",
+        "i I'd be glad to write the report that you're asking for. I've noted what you mentioned about length and content."
+      ],
+      "answerKey": [
+        "Email 1: d, c, h, g",
+        "Email 2: e, b, a, i, f"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "64.1",
+      "instruction": "Look at A opposite. Choose the correct alternatives to complete this email.",
+      "contextPassage": "From: john.liu@singaporerenewables.sg\nTo: riku76@hotmail.com\nSubject: Environmental scientists\nDate: 31 March\n\nDear Mr Henderson,\n\nThank you for your email of 20 March (1) _____ about employment in our company. We are actively (2) _____ for various (3) _____ in our organization, especially environmental scientists in our research and development centre.\n\nWe would like to invite you for an informal discussion at our headquarters in Singapore on Wednesday 23 April at 2.00 pm. Please (4) _____ you confirm that you are available to (5) _____ on that date? Many thanks.\n\nWe are interested in the US market for our future expansion and would like your views on its likely development. In order to prepare for our discussion, we would be (6) _____ if you could write a short report (2 pages) on your view of the energy situation in the United States today and the potential for renewable energy there over the next 40 years.\n\nPlease email us your report by 15 April. I will then be (7) _____ your report to the participants at the discussion.\n\nWe look forward to hearing from you.\n\nBest regards,\nJohn Liu\nHead of Human Resources,\nSingapore Renewables",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Thank you for your email of 20 March (1) _____ about employment in our company.",
+          "kind": "choice",
+          "choices": [
+            { "label": "a — inquire", "value": "a" },
+            { "label": "b — inquiring", "value": "b" },
+            { "label": "c — asked", "value": "c" },
+            { "label": "d — asks", "value": "d" }
+          ],
+          "correctChoice": "b",
+          "displayAnswer": "b — inquiring"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "We are actively (2) _____ for various (3) ... in our organization.",
+          "kind": "choice",
+          "choices": [
+            { "label": "a — searching", "value": "a" },
+            { "label": "b — demanding", "value": "b" },
+            { "label": "c — recruiting", "value": "c" },
+            { "label": "d — proposing", "value": "d" }
+          ],
+          "correctChoice": "c",
+          "displayAnswer": "c — recruiting"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "We are actively ... for various (3) _____ in our organization, especially environmental scientists.",
+          "kind": "choice",
+          "choices": [
+            { "label": "a — places", "value": "a" },
+            { "label": "b — positions", "value": "b" },
+            { "label": "c — vacant", "value": "c" },
+            { "label": "d — situations", "value": "d" }
+          ],
+          "correctChoice": "b",
+          "displayAnswer": "b — positions"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Please (4) _____ you confirm that you are available to ... on that date?",
+          "kind": "choice",
+          "choices": [
+            { "label": "a — would", "value": "a" },
+            { "label": "b — could", "value": "b" },
+            { "label": "c — may", "value": "c" },
+            { "label": "d — might", "value": "d" }
+          ],
+          "correctChoice": "b",
+          "displayAnswer": "b — could"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Please ... you confirm that you are available to (5) _____ on that date?",
+          "kind": "choice",
+          "choices": [
+            { "label": "a — visit", "value": "a" },
+            { "label": "b — appear", "value": "b" },
+            { "label": "c — assist", "value": "c" },
+            { "label": "d — attend", "value": "d" }
+          ],
+          "correctChoice": "d",
+          "displayAnswer": "d — attend"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "In order to prepare for our discussion, we would be (6) _____ if you could write a short report.",
+          "kind": "choice",
+          "choices": [
+            { "label": "a — thankful", "value": "a" },
+            { "label": "b — please", "value": "b" },
+            { "label": "c — grateful", "value": "c" },
+            { "label": "d — oblige", "value": "d" }
+          ],
+          "correctChoice": "c",
+          "displayAnswer": "c — grateful"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "I will then be (7) _____ your report to the participants at the discussion.",
+          "kind": "choice",
+          "choices": [
+            { "label": "a — circulating", "value": "a" },
+            { "label": "b — dispatching", "value": "b" },
+            { "label": "c — purveying", "value": "c" },
+            { "label": "d — shipping", "value": "d" }
+          ],
+          "correctChoice": "a",
+          "displayAnswer": "a — circulating"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "64.2",
+      "instruction": "Look at B opposite. Below, email replies from two other candidates have been mixed up. Put each email into the correct order. (The beginning of the first — more formal — email is d, and the beginning of the second — more informal — one is e.)",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Put the 4 sentences of Email 1 (more formal style) into the correct order (d → c → h → g).",
+          "kind": "ordering",
+          "correctOrder": [
+            "Thank you for your email of 31 March.",
+            "This is to confirm that I would be delighted to come to your office for a discussion on Thursday 24 April at 9.30 am.",
+            "I will be happy to write the report that you specify and I have noted the requirements for length and content.",
+            "I will let you have it by 15 April as requested."
+          ],
+          "displayAnswer": "d → c → h → g"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Put the 5 sentences of Email 2 (more informal style) into the correct order (e → b → a → i → f).",
+          "kind": "ordering",
+          "correctOrder": [
+            "Thanks for your email of 31 March.",
+            "This is to let you know that I'd be very happy to come to your headquarters for the discussion that you mention, but unfortunately I'm not available on 24 April.",
+            "Would it be possible to arrange another date? I'm sorry if this causes any problems.",
+            "I'd be glad to write the report that you're asking for. I've noted what you mentioned about length and content.",
+            "I'll send it to you by 15 April as you've asked, hoping that you will be able to offer another date for the discussion."
+          ],
+          "displayAnswer": "e → b → a → i → f"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Write the beginning of the reply (100 words) from the organization that you wrote to in the Over to you section of Unit 63, inviting you for an informal discussion."
+  ],
+  "overToYouSampleAnswer": [
+    "Dear Ms Karamanlis,",
+    "Thank you for your enquiry about employment at the Financial Services Authority. The FSA is actively recruiting people for the area that you mention — irregular share trading practices. We would like you to attend our Canary Wharf offices for an informal discussion on Tuesday 22 January at 3.30 pm. We would like you to prepare a short PowerPoint presentation (10 minutes) on your work at USB — there is no need for you to send the slides beforehand. Please could you confirm that you will be able to attend? Many thanks ..."
+  ]
+}

@@ -1,0 +1,729 @@
+{
+  "unit": 56,
+  "category": "The Global Economy",
+  "title": "Investment and debt",
+  "bookTheoryPage": 120,
+  "bookExercisePage": 121,
+  "pdfPages": [
+    121,
+    122
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Direct investment",
+      "paragraphs": [
+        "Foreign direct investment (FDI) is when companies put money into investment projects in other countries. With free cross-border capital flows, they can repatriate their profits to their own country, or withdraw their investment altogether.",
+        "There is debate about whether governments should try to limit capital flows — inflows and outflows — with capital controls or whether they should follow the global trend towards liberalization.",
+        "Some economists say that too much liberalization of capital flows leads to instability in a country's economy, with foreign exchange crises which lead to devaluation — its currency becomes worth less in terms of others. For example, some say that China's growth has benefited from the fact that its currency is not freely convertible. This lack of convertibility prevents the capital outflows that some other Asian economies have suffered from at various times."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Borrowing",
+      "paragraphs": [
+        "The International Monetary Fund (IMF) and the World Bank play an important role in the development of less developed countries. A main function of the World Bank is to lend money to countries so that they can obtain the conditions for economic growth. For example, the World Bank sponsors infrastructure projects — road building, water supply systems, etc. — and projects in health, education and agriculture.",
+        "But developing countries may build up unsustainable levels of debt and be unable to repay these debts. The IMF has debt reduction programmes for Heavily Indebted Poor Countries (HIPCs) that will reduce the amount of money that they owe. The IMF also contributes to work on the Sustainable Development Goals (SDGs) — specific targets relating to poverty reduction and the stimulation of growth in poorer countries."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Word combinations with 'debt'",
+      "paragraphs": [
+        "Here are some frequent combinations with 'debt':",
+        "• debt load / debt burden — an amount of debt owed by a company, country, etc. seen as a problem",
+        "• debt service — making repayments on a debt",
+        "• debt rescheduling — when lenders agree for a debt to be repaid at a different time",
+        "• debt restructuring — when lenders agree for a debt to be repaid in a different way",
+        "• debt relief — when lenders agree that debts do not have to be repaid in full, or can be repaid later than originally agreed",
+        "• debt forgiveness — when lenders agree that debts do not need to be repaid",
+        "Note: Debt load is more frequent than debt burden, and debt rescheduling is more frequent than debt restructuring."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u56-v01",
+      "term": "capital controls",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "There is debate about whether governments should try to limit capital flows — inflows and outflows — with capital controls or whether they should follow the global trend towards liberalization."
+    },
+    {
+      "id": "u56-v02",
+      "term": "capital flows",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "With free cross-border capital flows, they can repatriate their profits to their own country, or withdraw their investment altogether."
+    },
+    {
+      "id": "u56-v03",
+      "term": "cross-border capital flows",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "With free cross-border capital flows, they can repatriate their profits to their own country, or withdraw their investment altogether."
+    },
+    {
+      "id": "u56-v04",
+      "term": "debt burden",
+      "section": "C",
+      "inIndex": true,
+      "definition": "An amount of debt owed by a company, country, etc. seen as a problem",
+      "context": "Note: Debt load is more frequent than debt burden, and debt rescheduling is more frequent than debt restructuring."
+    },
+    {
+      "id": "u56-v05",
+      "term": "debt forgiveness",
+      "section": "C",
+      "inIndex": true,
+      "definition": "When lenders agree that debts do not need to be repaid",
+      "context": "• debt forgiveness — when lenders agree that debts do not need to be repaid"
+    },
+    {
+      "id": "u56-v06",
+      "term": "debt load",
+      "section": "C",
+      "inIndex": true,
+      "definition": "An amount of debt owed by a company, country, etc. seen as a problem",
+      "context": "Note: Debt load is more frequent than debt burden, and debt rescheduling is more frequent than debt restructuring."
+    },
+    {
+      "id": "u56-v07",
+      "term": "debt reduction programme",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The IMF has debt reduction programmes for Heavily Indebted Poor Countries (HIPCs) that will reduce the amount of money that they owe."
+    },
+    {
+      "id": "u56-v08",
+      "term": "debt relief",
+      "section": "C",
+      "inIndex": true,
+      "definition": "When lenders agree that debts do not have to be repaid in full, or can be repaid later than originally agreed",
+      "context": "• debt relief — when lenders agree that debts do not have to be repaid in full, or can be repaid later than originally agreed"
+    },
+    {
+      "id": "u56-v09",
+      "term": "debt rescheduling",
+      "section": "C",
+      "inIndex": true,
+      "definition": "When lenders agree for a debt to be repaid at a different time",
+      "context": "• debt rescheduling — when lenders agree for a debt to be repaid at a different time"
+    },
+    {
+      "id": "u56-v10",
+      "term": "debt restructuring",
+      "section": "C",
+      "inIndex": true,
+      "definition": "When lenders agree for a debt to be repaid in a different way",
+      "context": "• debt restructuring — when lenders agree for a debt to be repaid in a different way"
+    },
+    {
+      "id": "u56-v11",
+      "term": "debt service",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Making repayments on a debt",
+      "context": "• debt service — making repayments on a debt"
+    },
+    {
+      "id": "u56-v12",
+      "term": "FDI (foreign direct investment)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Foreign direct investment (FDI) is when companies put money into investment projects in other countries."
+    },
+    {
+      "id": "u56-v13",
+      "term": "foreign direct investment (FDI)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Foreign direct investment (FDI) is when companies put money into investment projects in other countries."
+    },
+    {
+      "id": "u56-v14",
+      "term": "foreign exchange crisis",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u56-v15",
+      "term": "Heavily Indebted Poor Countries (HIPCs)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The IMF has debt reduction programmes for Heavily Indebted Poor Countries (HIPCs) that will reduce the amount of money that they owe."
+    },
+    {
+      "id": "u56-v16",
+      "term": "HIPCs (heavily indebted poor countries)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The IMF has debt reduction programmes for Heavily Indebted Poor Countries (HIPCs) that will reduce the amount of money that they owe."
+    },
+    {
+      "id": "u56-v17",
+      "term": "IMF (International Monetary Fund)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The International Monetary Fund (IMF) and the World Bank play an important role in the development of less developed countries."
+    },
+    {
+      "id": "u56-v18",
+      "term": "inflows",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "There is debate about whether governments should try to limit capital flows — inflows and outflows — with capital controls or whether they should follow the global trend towards liberalization."
+    },
+    {
+      "id": "u56-v19",
+      "term": "infrastructure project",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "For example, the World Bank sponsors infrastructure projects — road building, water supply systems, etc. — and projects in health, education and agriculture."
+    },
+    {
+      "id": "u56-v20",
+      "term": "instability",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some economists say that too much liberalization of capital flows leads to instability in a country's economy, with foreign exchange crises which lead to devaluation — its currency becomes worth less in terms of others."
+    },
+    {
+      "id": "u56-v21",
+      "term": "International Monetary Fund",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The International Monetary Fund (IMF) and the World Bank play an important role in the development of less developed countries."
+    },
+    {
+      "id": "u56-v22",
+      "term": "liberalization",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "There is debate about whether governments should try to limit capital flows — inflows and outflows — with capital controls or whether they should follow the global trend towards liberalization."
+    },
+    {
+      "id": "u56-v23",
+      "term": "outflows",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "There is debate about whether governments should try to limit capital flows — inflows and outflows — with capital controls or whether they should follow the global trend towards liberalization."
+    },
+    {
+      "id": "u56-v24",
+      "term": "poverty reduction",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The IMF also contributes to work on the Sustainable Development Goals (SDGs) — specific targets relating to poverty reduction and the stimulation of growth in poorer countries."
+    },
+    {
+      "id": "u56-v25",
+      "term": "repatriate",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "With free cross-border capital flows, they can repatriate their profits to their own country, or withdraw their investment altogether."
+    },
+    {
+      "id": "u56-v26",
+      "term": "stimulation of growth",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The IMF also contributes to work on the Sustainable Development Goals (SDGs) — specific targets relating to poverty reduction and the stimulation of growth in poorer countries."
+    },
+    {
+      "id": "u56-v27",
+      "term": "Sustainable Development Goals",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The IMF also contributes to work on the Sustainable Development Goals (SDGs) — specific targets relating to poverty reduction and the stimulation of growth in poorer countries."
+    },
+    {
+      "id": "u56-v28",
+      "term": "unsustainable",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "But developing countries may build up unsustainable levels of debt and be unable to repay these debts."
+    },
+    {
+      "id": "u56-v29",
+      "term": "withdraw investment",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u56-v30",
+      "term": "World Bank",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The International Monetary Fund (IMF) and the World Bank play an important role in the development of less developed countries."
+    },
+    {
+      "id": "u56-v31",
+      "term": "Foreign direct investment (FDI)",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Foreign direct investment (FDI) is when companies put money into investment projects in other countries."
+    },
+    {
+      "id": "u56-v32",
+      "term": "withdraw",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "With free cross-border capital flows, they can repatriate their profits to their own country, or withdraw their investment altogether."
+    },
+    {
+      "id": "u56-v33",
+      "term": "investment",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Foreign direct investment (FDI) is when companies put money into investment projects in other countries."
+    },
+    {
+      "id": "u56-v34",
+      "term": "capital flows — inflows and outflows",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "There is debate about whether governments should try to limit capital flows — inflows and outflows — with capital controls or whether they should follow the global trend towards liberalization."
+    },
+    {
+      "id": "u56-v35",
+      "term": "foreign exchange crises",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Some economists say that too much liberalization of capital flows leads to instability in a country's economy, with foreign exchange crises which lead to devaluation — its currency becomes worth less in terms of others."
+    },
+    {
+      "id": "u56-v36",
+      "term": "devaluation",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Its currency becomes worth less in terms of others",
+      "context": "Some economists say that too much liberalization of capital flows leads to instability in a country's economy, with foreign exchange crises which lead to devaluation — its currency becomes worth less in terms of others."
+    },
+    {
+      "id": "u56-v37",
+      "term": "convertible",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "For example, some say that China's growth has benefited from the fact that its currency is not freely convertible."
+    },
+    {
+      "id": "u56-v38",
+      "term": "convertibility",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "This lack of convertibility prevents the capital outflows that some other Asian economies have suffered from at various times."
+    },
+    {
+      "id": "u56-v39",
+      "term": "International Monetary Fund (IMF)",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The International Monetary Fund (IMF) and the World Bank play an important role in the development of less developed countries."
+    },
+    {
+      "id": "u56-v40",
+      "term": "infrastructure projects",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Road building, water supply systems, etc.",
+      "context": "For example, the World Bank sponsors infrastructure projects — road building, water supply systems, etc. — and projects in health, education and agriculture."
+    },
+    {
+      "id": "u56-v41",
+      "term": "Sustainable Development Goals (SDGs)",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The IMF also contributes to work on the Sustainable Development Goals (SDGs) — specific targets relating to poverty reduction and the stimulation of growth in poorer countries."
+    },
+    {
+      "id": "u56-v42",
+      "term": "debt",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "But developing countries may build up unsustainable levels of debt and be unable to repay these debts."
+    },
+    {
+      "id": "u56-v43",
+      "term": "load",
+      "section": "C",
+      "inIndex": false,
+      "definition": "An amount of debt owed by a company, country, etc. seen as a problem",
+      "context": "• debt load / debt burden — an amount of debt owed by a company, country, etc. seen as a problem"
+    },
+    {
+      "id": "u56-v44",
+      "term": "burden",
+      "section": "C",
+      "inIndex": false,
+      "definition": "An amount of debt owed by a company, country, etc. seen as a problem",
+      "context": "• debt load / debt burden — an amount of debt owed by a company, country, etc. seen as a problem"
+    },
+    {
+      "id": "u56-v45",
+      "term": "service",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Making repayments on a debt",
+      "context": "• debt service — making repayments on a debt"
+    },
+    {
+      "id": "u56-v46",
+      "term": "rescheduling",
+      "section": "C",
+      "inIndex": false,
+      "definition": "When lenders agree for a debt to be repaid at a different time",
+      "context": "• debt rescheduling — when lenders agree for a debt to be repaid at a different time"
+    },
+    {
+      "id": "u56-v47",
+      "term": "restructuring",
+      "section": "C",
+      "inIndex": false,
+      "definition": "When lenders agree for a debt to be repaid in a different way",
+      "context": "• debt restructuring — when lenders agree for a debt to be repaid in a different way"
+    },
+    {
+      "id": "u56-v48",
+      "term": "relief",
+      "section": "C",
+      "inIndex": false,
+      "definition": "When lenders agree that debts do not have to be repaid in full, or can be repaid later than originally agreed",
+      "context": "• debt relief — when lenders agree that debts do not have to be repaid in full, or can be repaid later than originally agreed"
+    },
+    {
+      "id": "u56-v49",
+      "term": "forgiveness",
+      "section": "C",
+      "inIndex": false,
+      "definition": "When lenders agree that debts do not need to be repaid",
+      "context": "• debt forgiveness — when lenders agree that debts do not need to be repaid"
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "56.1",
+      "instruction": "Complete the sentences with expressions from A opposite.",
+      "lines": [
+        "1 China remains the largest recipient of _____ among developing economies. But after a decade when heavy _____ from abroad were credited with bringing the country out of poverty, that investment is levelling off.",
+        "2 _____ were imposed as an obstacle to foreign investment in the country.",
+        "3 There has been a _____ of the Liberian dollar since last year. One US dollar used to be worth 35 Liberian dollars but is now worth 60 Liberian dollars.",
+        "4 Almost everywhere we see a lowering of barriers to the international transfer of capital, goods, services, culture and information. The prevailing trend almost everywhere is towards _____.",
+        "5 Investors should keep in mind the political and economic _____ in many emerging markets."
+      ],
+      "answerKey": [
+        "1 foreign direct investment, capital flows",
+        "2 Capital controls",
+        "3 devaluation",
+        "4 liberalization",
+        "5 instability"
+      ]
+    },
+    {
+      "exerciseRef": "56.2",
+      "instruction": "Replace the underlined expressions below with expressions from B opposite.",
+      "lines": [
+        "1 It demands both economic growth and specific anti-poverty policies.",
+        "2 Critics say that the country's social welfare policies will be impossible to continue if oil prices fall.",
+        "3 Among the government's plans are a $2 billion plan to expand subway services in major cities.",
+        "4 The government has shifted the emphasis of policy from the control of inflation to making the economy bigger.",
+        "5 Despite all the promises made by rich nations, these countries are still suffering under the burden of unpayable debts.",
+        "6 When we worked on these objectives ten years ago, clean water was one of the goals.",
+        "7 These institutions spread particular economic policies around the world, usually in exchange for a badly needed loan, or a condition attached to a loan."
+      ],
+      "answerKey": [
+        "1 Poverty reduction",
+        "2 unsustainable",
+        "3 infrastructure projects",
+        "4 stimulation of growth",
+        "5 Heavily Indebted Poor Countries (HIPCs)",
+        "6 the Millennium Development Goals (now Sustainable Development Goals / SDGs)",
+        "7 the International Monetary Fund (IMF) and the World Bank"
+      ]
+    },
+    {
+      "exerciseRef": "56.3",
+      "instruction": "Match the two parts of these sentences containing expressions from C opposite.",
+      "lines": [
+        "1 Those with the heaviest debt",
+        "2 Maryland aims to keep debt",
+        "3 The airline has said a successful debt",
+        "4 The company is negotiating a debt-",
+        "5 Celebrities have taken up the cause: Bono campaigns for debt",
+        "6 The couple's debt load, on credit",
+        "Options:",
+        "a rescheduling agreement with its 225 creditor banks.",
+        "b burden got the worst interest rates, sometimes more than twice as high as other borrowers.",
+        "c service to no more than 8 per cent of the state's tax.",
+        "d restructuring would prevent it from going bankrupt.",
+        "e cards alone, peaked at around $40,000.",
+        "f relief and Angelina Jolie puts African hunger on MTV."
+      ],
+      "answerKey": [
+        "1 b 2 c 3 d 4 a 5 f 6 e"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "56.1",
+      "instruction": "Complete the sentences with expressions from A opposite.",
+      "distractorPool": [
+        "convertibility",
+        "inflows",
+        "outflows"
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "China remains the largest recipient of _____ among developing economies. But after a decade when heavy _____ from abroad were credited with bringing the country out of poverty, that investment is levelling off.",
+          "kind": "word_bank",
+          "slots": [
+            "foreign direct investment",
+            "capital flows"
+          ],
+          "displayAnswer": "foreign direct investment, capital flows"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "_____ were imposed as an obstacle to foreign investment in the country.",
+          "kind": "word_bank",
+          "slots": [
+            "Capital controls"
+          ],
+          "displayAnswer": "Capital controls"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "There has been a _____ of the Liberian dollar since last year. One US dollar used to be worth 35 Liberian dollars but is now worth 60 Liberian dollars.",
+          "kind": "word_bank",
+          "slots": [
+            "devaluation"
+          ],
+          "displayAnswer": "devaluation"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Almost everywhere we see a lowering of barriers to the international transfer of capital, goods, services, culture and information. The prevailing trend almost everywhere is towards _____.",
+          "kind": "word_bank",
+          "slots": [
+            "liberalization"
+          ],
+          "displayAnswer": "liberalization"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Investors should keep in mind the political and economic _____ in many emerging markets.",
+          "kind": "word_bank",
+          "slots": [
+            "instability"
+          ],
+          "displayAnswer": "instability"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "56.2",
+      "instruction": "Replace the underlined expressions below with expressions from B opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "It demands both economic growth and **specific anti-poverty policies**.",
+          "kind": "word_bank",
+          "slots": [
+            "poverty reduction"
+          ],
+          "displayAnswer": "Poverty reduction"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Critics say that the country's social welfare policies will be **impossible to continue** if oil prices fall.",
+          "kind": "word_bank",
+          "slots": [
+            "unsustainable"
+          ],
+          "displayAnswer": "unsustainable"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Among the government's plans are a $2 billion plan to **expand subway services in major cities**.",
+          "kind": "word_bank",
+          "slots": [
+            "infrastructure projects"
+          ],
+          "displayAnswer": "infrastructure projects"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The government has shifted the emphasis of policy from the control of inflation to **making the economy bigger**.",
+          "kind": "word_bank",
+          "slots": [
+            "stimulation of growth"
+          ],
+          "displayAnswer": "stimulation of growth"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Despite all the promises made by rich nations, **these countries** are still suffering under the burden of unpayable debts.",
+          "kind": "word_bank",
+          "slots": [
+            "Heavily Indebted Poor Countries (HIPCs)"
+          ],
+          "acceptedAnswers": [
+            "Heavily Indebted Poor Countries (HIPCs)",
+            "Heavily Indebted Poor Countries",
+            "HIPCs"
+          ],
+          "displayAnswer": "Heavily Indebted Poor Countries (HIPCs)"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "When we worked on **these objectives** ten years ago, clean water was one of the goals.",
+          "kind": "word_bank",
+          "slots": [
+            "the Sustainable Development Goals (SDGs)"
+          ],
+          "acceptedAnswers": [
+            "the Sustainable Development Goals (SDGs)",
+            "Sustainable Development Goals (SDGs)",
+            "Sustainable Development Goals",
+            "SDGs",
+            "the Millennium Development Goals",
+            "Millennium Development Goals"
+          ],
+          "displayAnswer": "the Sustainable Development Goals (SDGs) / the Millennium Development Goals"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "**These institutions** spread particular economic policies around the world, usually in exchange for a badly needed loan, or a condition attached to a loan.",
+          "kind": "word_bank",
+          "slots": [
+            "the International Monetary Fund (IMF) and the World Bank"
+          ],
+          "acceptedAnswers": [
+            "the International Monetary Fund (IMF) and the World Bank",
+            "the IMF and the World Bank",
+            "IMF and World Bank"
+          ],
+          "displayAnswer": "the International Monetary Fund (IMF) and the World Bank"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "56.3",
+      "instruction": "Match the two parts of these sentences containing expressions from C opposite.",
+      "sharedChoices": [
+        {
+          "label": "a — rescheduling agreement with its 225 creditor banks.",
+          "value": "a"
+        },
+        {
+          "label": "b — burden got the worst interest rates, sometimes more than twice as high as other borrowers.",
+          "value": "b"
+        },
+        {
+          "label": "c — service to no more than 8 per cent of the state's tax.",
+          "value": "c"
+        },
+        {
+          "label": "d — restructuring would prevent it from going bankrupt.",
+          "value": "d"
+        },
+        {
+          "label": "e — cards alone, peaked at around $40,000.",
+          "value": "e"
+        },
+        {
+          "label": "f — relief and Angelina Jolie puts African hunger on MTV.",
+          "value": "f"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Those with the heaviest debt ...",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — burden got the worst interest rates, sometimes more than twice as high as other borrowers."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Maryland aims to keep debt ...",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — service to no more than 8 per cent of the state's tax."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The airline has said a successful debt ...",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — restructuring would prevent it from going bankrupt."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The company is negotiating a debt- ...",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — rescheduling agreement with its 225 creditor banks."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Celebrities have taken up the cause: Bono campaigns for debt ...",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — relief and Angelina Jolie puts African hunger on MTV."
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "The couple's debt load, on credit ...",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — cards alone, peaked at around $40,000."
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Should the debt of developing countries be completely forgiven? Why? / Why not?"
+  ],
+  "overToYouSampleAnswer": [
+    "Many argue that the debt burden of some developing countries is so great that the debt burden must be forgiven. These countries are spending so much on debt repayments that they cannot afford to pay for education and health services."
+  ]
+}

@@ -1,0 +1,690 @@
+{
+  "unit": 34,
+  "category": "The Internet and Its Uses",
+  "title": "Online communication",
+  "bookTheoryPage": 76,
+  "bookExercisePage": 77,
+  "pdfPages": [
+    77,
+    78
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Web 2.0",
+      "paragraphs": [
+        "The internet is evolving. Many internet companies went out of business when the dotcom bubble burst in 2000-1.",
+        "What has emerged is Web 2.0. 'Web 2.0 is the business revolution in the computer industry caused by the move to the internet as a platform, and an attempt to understand the rules for success on that new platform.'* It emphasizes:",
+        "• communication",
+        "• information sharing",
+        "• interoperability — the ability of different computers and computer systems to work together",
+        "• collaboration — users working together, for example on wikis — websites that anyone can edit — contribute to and change; the most famous wiki is the online encyclopedia Wikipedia."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Keeping in touch",
+      "paragraphs": [
+        "Instant messaging allows internet users to send short messages to each other that are received immediately.",
+        "Social networking sites allow users to post — make available — details and pictures about themselves in their profiles, say who their friends are, etc.",
+        "Some are external social networking sites open to everyone. There are also internal social networking sites open only to particular groups, for example medical workers in a particular speciality, who exchange information and advice with each other in a specialized forum. Here, users may be vetted — checked — to see if they are properly qualified.",
+        "Video-sharing sites such as YouTube have created another online community — internet users seen as a group. Users upload videos they have made to the site for all to view. (When users upload material copied from elsewhere, there are problems — see Unit 38.)",
+        "Other online communities make up the blogosphere and include:",
+        "• blogs — online diaries written by bloggers, with readers able to react and comment",
+        "• vlogs — online video diaries written by vloggers",
+        "• chat rooms — users conversing with each other in written form to socialize",
+        "• forums — where people discuss a particular subject"
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Website attractiveness",
+      "paragraphs": [
+        "Websites are judged by their attractiveness — how nice they are to look at — and their user-friendliness — how easy they are to use. By their nature, some applications are more interactive than others, requiring more activity on the part of the user.",
+        "Many websites are free to use and they generate revenue — make money — with advertising. Advertisers, like site owners, want to know how many hits they are getting — how often the site is visited — or in other words, the amount of traffic they have, as well as the number of unique users — different visitors to the site. There is also the number of page views — the total number of times that people look at the site's pages. Another factor is whether a site is sticky — whether users stay on the site for some time. The related noun is stickiness.",
+        "There are specialized internet ratings agencies that measure user numbers, stickiness, etc. One task of website management companies is to ensure that when people enter particular words in a search engine like Google, a site is near the top of the rankings — the list of sites that appear first. Website developers are always looking for the next killer app — the next very popular and profitable application."
+      ]
+    }
+  ],
+  "footnotes": [
+    "* Tim O'Reilly's definition of a term first used by Dale Dougherty and Craig Cline."
+  ],
+  "vocabulary": [
+    {
+      "id": "u34-v01",
+      "term": "attractiveness",
+      "section": "C",
+      "inIndex": true,
+      "definition": "How nice they are to look at",
+      "context": "Websites are judged by their attractiveness — how nice they are to look at — and their user-friendliness — how easy they are to use."
+    },
+    {
+      "id": "u34-v02",
+      "term": "blog",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Online diaries written by bloggers, with readers able to react and comment",
+      "context": "• blogs — online diaries written by bloggers, with readers able to react and comment"
+    },
+    {
+      "id": "u34-v03",
+      "term": "blogger",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• blogs — online diaries written by bloggers, with readers able to react and comment"
+    },
+    {
+      "id": "u34-v04",
+      "term": "blogosphere",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Other online communities make up the blogosphere and include:"
+    },
+    {
+      "id": "u34-v05",
+      "term": "bubble",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Many internet companies went out of business when the dotcom bubble burst in 2000-1."
+    },
+    {
+      "id": "u34-v06",
+      "term": "bubble bursts",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Many internet companies went out of business when the dotcom bubble burst in 2000-1."
+    },
+    {
+      "id": "u34-v07",
+      "term": "chat room",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Users conversing with each other in written form to socialize",
+      "context": "• chat rooms — users conversing with each other in written form to socialize"
+    },
+    {
+      "id": "u34-v08",
+      "term": "collaboration",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Users working together, for example on wikis",
+      "context": "• collaboration — users working together, for example on wikis — websites that anyone can edit — contribute to and change; the most famous wiki is the online encyclopedia Wikipedia."
+    },
+    {
+      "id": "u34-v09",
+      "term": "communication",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• communication"
+    },
+    {
+      "id": "u34-v10",
+      "term": "dotcom bubble",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Many internet companies went out of business when the dotcom bubble burst in 2000-1."
+    },
+    {
+      "id": "u34-v11",
+      "term": "edit",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Contribute to and change",
+      "context": "• collaboration — users working together, for example on wikis — websites that anyone can edit — contribute to and change; the most famous wiki is the online encyclopedia Wikipedia."
+    },
+    {
+      "id": "u34-v12",
+      "term": "external social networking site",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some are external social networking sites open to everyone."
+    },
+    {
+      "id": "u34-v13",
+      "term": "forum",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Where people discuss a particular subject",
+      "context": "• forums — where people discuss a particular subject"
+    },
+    {
+      "id": "u34-v14",
+      "term": "hits",
+      "section": "C",
+      "inIndex": true,
+      "definition": "How often the site is visited",
+      "context": "Advertisers, like site owners, want to know how many hits they are getting — how often the site is visited — or in other words, the amount of traffic they have, as well as the number of unique users — different visitors to the site."
+    },
+    {
+      "id": "u34-v15",
+      "term": "information sharing",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• information sharing"
+    },
+    {
+      "id": "u34-v16",
+      "term": "instant messaging",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Instant messaging allows internet users to send short messages to each other that are received immediately."
+    },
+    {
+      "id": "u34-v17",
+      "term": "interactive",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "By their nature, some applications are more interactive than others, requiring more activity on the part of the user."
+    },
+    {
+      "id": "u34-v18",
+      "term": "internal social networking site",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "There are also internal social networking sites open only to particular groups, for example medical workers in a particular speciality, who exchange information and advice with each other in a specialized forum."
+    },
+    {
+      "id": "u34-v19",
+      "term": "internet ratings agency",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "There are specialized internet ratings agencies that measure user numbers, stickiness, etc."
+    },
+    {
+      "id": "u34-v20",
+      "term": "interoperability",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The ability of different computers and computer systems to work together",
+      "context": "• interoperability — the ability of different computers and computer systems to work together"
+    },
+    {
+      "id": "u34-v21",
+      "term": "killer app",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The next very popular and profitable application",
+      "context": "Website developers are always looking for the next killer app — the next very popular and profitable application."
+    },
+    {
+      "id": "u34-v22",
+      "term": "page views",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The total number of times that people look at the site's pages",
+      "context": "There is also the number of page views — the total number of times that people look at the site's pages."
+    },
+    {
+      "id": "u34-v23",
+      "term": "platform",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "'Web 2.0 is the business revolution in the computer industry caused by the move to the internet as a platform, and an attempt to understand the rules for success on that new platform.'* It emphasizes:"
+    },
+    {
+      "id": "u34-v24",
+      "term": "post",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Make available",
+      "context": "Social networking sites allow users to post — make available — details and pictures about themselves in their profiles, say who their friends are, etc."
+    },
+    {
+      "id": "u34-v25",
+      "term": "profile",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Social networking sites allow users to post — make available — details and pictures about themselves in their profiles, say who their friends are, etc."
+    },
+    {
+      "id": "u34-v26",
+      "term": "rankings",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The list of sites that appear first",
+      "context": "One task of website management companies is to ensure that when people enter particular words in a search engine like Google, a site is near the top of the rankings — the list of sites that appear first."
+    },
+    {
+      "id": "u34-v27",
+      "term": "search engine",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "One task of website management companies is to ensure that when people enter particular words in a search engine like Google, a site is near the top of the rankings — the list of sites that appear first."
+    },
+    {
+      "id": "u34-v28",
+      "term": "social networking",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Social networking sites allow users to post — make available — details and pictures about themselves in their profiles, say who their friends are, etc."
+    },
+    {
+      "id": "u34-v29",
+      "term": "socialize",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• chat rooms — users conversing with each other in written form to socialize"
+    },
+    {
+      "id": "u34-v30",
+      "term": "specialized forum",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "There are also internal social networking sites open only to particular groups, for example medical workers in a particular speciality, who exchange information and advice with each other in a specialized forum."
+    },
+    {
+      "id": "u34-v31",
+      "term": "stickiness",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "The related noun is stickiness."
+    },
+    {
+      "id": "u34-v32",
+      "term": "sticky",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Whether users stay on the site for some time",
+      "context": "Another factor is whether a site is sticky — whether users stay on the site for some time."
+    },
+    {
+      "id": "u34-v33",
+      "term": "traffic",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Advertisers, like site owners, want to know how many hits they are getting — how often the site is visited — or in other words, the amount of traffic they have, as well as the number of unique users — different visitors to the site."
+    },
+    {
+      "id": "u34-v34",
+      "term": "unique users",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Different visitors to the site",
+      "context": "Advertisers, like site owners, want to know how many hits they are getting — how often the site is visited — or in other words, the amount of traffic they have, as well as the number of unique users — different visitors to the site."
+    },
+    {
+      "id": "u34-v35",
+      "term": "upload",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Users upload videos they have made to the site for all to view. (When users upload material copied from elsewhere, there are problems — see Unit 38.)"
+    },
+    {
+      "id": "u34-v36",
+      "term": "user-friendliness",
+      "section": "C",
+      "inIndex": true,
+      "definition": "How easy they are to use",
+      "context": "Websites are judged by their attractiveness — how nice they are to look at — and their user-friendliness — how easy they are to use."
+    },
+    {
+      "id": "u34-v37",
+      "term": "vet",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Check to see if properly qualified",
+      "context": "Here, users may be vetted — checked — to see if they are properly qualified."
+    },
+    {
+      "id": "u34-v38",
+      "term": "video-sharing site",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Video-sharing sites such as YouTube have created another online community — internet users seen as a group."
+    },
+    {
+      "id": "u34-v39",
+      "term": "visit",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Advertisers, like site owners, want to know how many hits they are getting — how often the site is visited — or in other words, the amount of traffic they have, as well as the number of unique users — different visitors to the site."
+    },
+    {
+      "id": "u34-v40",
+      "term": "vlog",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Online video diaries written by vloggers",
+      "context": "• vlogs — online video diaries written by vloggers"
+    },
+    {
+      "id": "u34-v41",
+      "term": "vlogger",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• vlogs — online video diaries written by vloggers"
+    },
+    {
+      "id": "u34-v42",
+      "term": "website management company",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "One task of website management companies is to ensure that when people enter particular words in a search engine like Google, a site is near the top of the rankings — the list of sites that appear first."
+    },
+    {
+      "id": "u34-v43",
+      "term": "burst",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Many internet companies went out of business when the dotcom bubble burst in 2000-1."
+    },
+    {
+      "id": "u34-v44",
+      "term": "Web 2.0",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "What has emerged is Web 2.0."
+    },
+    {
+      "id": "u34-v48",
+      "term": "wikis",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Websites that anyone can edit — contribute to and change; the most famous wiki is the online encyclopedia Wikipedia",
+      "context": "• collaboration — users working together, for example on wikis — websites that anyone can edit — contribute to and change; the most famous wiki is the online encyclopedia Wikipedia."
+    },
+    {
+      "id": "u34-v49",
+      "term": "Social networking sites",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Social networking sites allow users to post — make available — details and pictures about themselves in their profiles, say who their friends are, etc."
+    },
+    {
+      "id": "u34-v50",
+      "term": "profiles",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Social networking sites allow users to post — make available — details and pictures about themselves in their profiles, say who their friends are, etc."
+    },
+    {
+      "id": "u34-v51",
+      "term": "external social networking sites",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Some are external social networking sites open to everyone."
+    },
+    {
+      "id": "u34-v54",
+      "term": "vetted",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Checked",
+      "context": "Here, users may be vetted — checked — to see if they are properly qualified."
+    },
+    {
+      "id": "u34-v55",
+      "term": "Video-sharing sites",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Video-sharing sites such as YouTube have created another online community — internet users seen as a group."
+    },
+    {
+      "id": "u34-v56",
+      "term": "online community",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Internet users seen as a group",
+      "context": "Video-sharing sites such as YouTube have created another online community — internet users seen as a group."
+    },
+    {
+      "id": "u34-v58",
+      "term": "bloggers",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "• blogs — online diaries written by bloggers, with readers able to react and comment"
+    },
+    {
+      "id": "u34-v60",
+      "term": "vloggers",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "• vlogs — online video diaries written by vloggers"
+    },
+    {
+      "id": "u34-v65",
+      "term": "generate revenue",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Make money",
+      "context": "Many websites are free to use and they generate revenue — make money — with advertising."
+    },
+    {
+      "id": "u34-v68",
+      "term": "internet ratings agencies",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "There are specialized internet ratings agencies that measure user numbers, stickiness, etc."
+    },
+    {
+      "id": "u34-v69",
+      "term": "website management companies",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Ensure that a site is near the top of search engine rankings",
+      "context": "One task of website management companies is to ensure that when people enter particular words in a search engine like Google, a site is near the top of the rankings — the list of sites that appear first."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "34.1",
+      "instruction": "Complete the sentences, using appropriate forms of expressions from A and B opposite.",
+      "lines": [
+        "1 I'm an IT manager and when we buy a new internet application, I want to be sure that it will work with the applications that we already have. What I want is _____.",
+        "2 As a recruiter for IBM, I check different _____ to see if anyone applying for a job with us has _____ his or her _____ there. You can see them doing stupid things sometimes!",
+        "3 I follow politics closely, and it's good to see politicians in embarrassing situations, so I use _____ quite a lot. Some of the videos that are _____ are very funny.",
+        "4 I'm a doctor, and I'm treating someone with a rare tropical disease, so I joined an _____ to find out more about it from colleagues. It's good to feel part of an _____ like this — it's a real community of practice. Everyone has to be _____ to make sure they are properly qualified.",
+        "5 I helped write an entry on a company _____ about a new project. It's a great example of _____ between different departments.",
+        "6 We use instant _____ and social _____ all the time at work — they have completely changed _____ in the office."
+      ],
+      "answerKey": [
+        "1 interoperability",
+        "2 external social networking sites, posted, profile",
+        "3 video-sharing sites, uploaded",
+        "4 internal social networking site, online community, vetted",
+        "5 wiki, collaboration",
+        "6 messaging, networking sites, communication"
+      ]
+    },
+    {
+      "exerciseRef": "34.2",
+      "instruction": "Complete the table of adjective and noun forms from C opposite.",
+      "lines": [
+        "Adjective | Noun",
+        "attractive | _____",
+        "_____ | interactivity",
+        "user-friendly | _____",
+        "sticky | _____"
+      ],
+      "answerKey": [
+        "Adjective | Noun",
+        "attractive | attractiveness",
+        "interactive | interactivity",
+        "user-friendly | user-friendliness",
+        "sticky | stickiness"
+      ]
+    },
+    {
+      "exerciseRef": "34.3",
+      "instruction": "Replace the numbered expressions in this dialogue between two company managers with appropriate forms of expressions from C opposite and the table in 34.2 above.",
+      "lines": [
+        "Amar: People say that our website isn't very attractive.",
+        "Britt: I know. We must do something about it. The number of (1) different visitors is relatively high, but (2) overall number of visits to the site is very low, and so is the number of (3) pages visited.",
+        "Amar: Another problem is that the site is not (4) one where visitors stay a long time.",
+        "Britt: Yes, and people say it's not very (5) easy to use.",
+        "Amar: Yes, and we must find ways of (6) making more profit from it.",
+        "Britt: Yes, we must find ways of making sure that we come near the top of the (7) list when people search on the internet for the names of the types of products that we sell.",
+        "Amar: Yes, time to change the (8) firm that takes care of our website, I think.",
+        "Britt: Right!"
+      ],
+      "answerKey": [
+        "1 unique users",
+        "2 traffic",
+        "3 page views",
+        "4 sticky",
+        "5 user-friendly",
+        "6 generating revenue",
+        "7 rankings",
+        "8 website management company"
+      ]
+    }
+  ],
+  "overToYou": [
+    "Is it fair that a lot of recruiters look at social networking sites to check the information that candidates have posted about themselves? Why? / Why not?"
+  ],
+  "overToYouSampleAnswer": [
+    "I think it's acceptable for recruiters to check social networking sites in this way. What people say about themselves there is probably more reliable than what they put in their CVs. Companies need to know everything about the people they are recruiting!"
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "34.1",
+      "instruction": "Complete the sentences, using appropriate forms of expressions from A and B opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "I'm an IT manager and when we buy a new internet application, I want to be sure that it will work with the applications that we already have. What I want is _____.",
+          "kind": "word_bank",
+          "slots": ["interoperability"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "As a recruiter for IBM, I check different _____ to see if anyone applying for a job with us has _____ his or her _____ there. You can see them doing stupid things sometimes!",
+          "kind": "word_bank",
+          "slots": ["external social networking sites", "posted", "profile"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "I follow politics closely, and it's good to see politicians in embarrassing situations, so I use _____ quite a lot. Some of the videos that are _____ are very funny.",
+          "kind": "word_bank",
+          "slots": ["video-sharing sites", "uploaded"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "I'm a doctor, and I'm treating someone with a rare tropical disease, so I joined an _____ to find out more about it from colleagues. It's good to feel part of an _____ like this — it's a real community of practice. Everyone has to be _____ to make sure they are properly qualified.",
+          "kind": "word_bank",
+          "slots": ["internal social networking site", "online community", "vetted"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "I helped write an entry on a company _____ about a new project. It's a great example of _____ between different departments.",
+          "kind": "word_bank",
+          "slots": ["wiki", "collaboration"]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "We use instant _____ and social _____ all the time at work — they have completely changed _____ in the office.",
+          "kind": "word_bank",
+          "slots": ["messaging", "networking sites", "communication"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "34.2",
+      "instruction": "Complete the table of adjective and noun forms from C opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Complete the missing adjective and noun forms in the table.",
+          "kind": "table_fill",
+          "tableHeaders": ["Adjective", "Noun"],
+          "tableRows": [
+            ["attractive", "_____"],
+            ["_____", "interactivity"],
+            ["user-friendly", "_____"],
+            ["sticky", "_____"]
+          ],
+          "slots": ["attractiveness", "interactive", "user-friendliness", "stickiness"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "34.3",
+      "instruction": "Replace the numbered expressions in this dialogue between two company managers with appropriate forms of expressions from C opposite and the table in 34.2 above.",
+      "contextPassage": "Amar: People say that our website isn't very attractive.\nBritt: I know. We must do something about it. The number of (1) different visitors is relatively high, but (2) overall number of visits to the site is very low, and so is the number of (3) pages visited.\nAmar: Another problem is that the site is not (4) one where visitors stay a long time.\nBritt: Yes, and people say it's not very (5) easy to use.\nAmar: Yes, and we must find ways of (6) making more profit from it.\nBritt: Yes, we must find ways of making sure that we come near the top of the (7) list when people search on the internet for the names of the types of products that we sell.\nAmar: Yes, time to change the (8) firm that takes care of our website, I think.\nBritt: Right!",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "The number of **different visitors** is relatively high.",
+          "kind": "word_bank",
+          "slots": ["unique users"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "The **overall number of visits to the site** is very low.",
+          "kind": "word_bank",
+          "slots": ["traffic"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "And so is the number of **pages visited**.",
+          "kind": "word_bank",
+          "slots": ["page views"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Another problem is that the site is not **one where visitors stay a long time**.",
+          "kind": "word_bank",
+          "slots": ["sticky"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Yes, and people say it's not very **easy to use**.",
+          "kind": "word_bank",
+          "slots": ["user-friendly"]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Yes, and we must find ways of **making more profit from it**.",
+          "kind": "word_bank",
+          "slots": ["generating revenue"]
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "We must make sure that we come near the top of the **list when people search on the internet for the names of the types of products that we sell**.",
+          "kind": "word_bank",
+          "slots": ["rankings"]
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "Yes, time to change the **firm that takes care of our website**, I think.",
+          "kind": "word_bank",
+          "slots": ["website management company"]
+        }
+      ]
+    }
+  ]
+}

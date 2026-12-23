@@ -1,0 +1,604 @@
+{
+  "unit": 33,
+  "category": "The Internet and Its Uses",
+  "title": "Accessing the internet",
+  "bookTheoryPage": 74,
+  "bookExercisePage": 75,
+  "pdfPages": [
+    75,
+    76
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Broadband internet",
+      "paragraphs": [
+        "High-speed broadband access to the internet, making it easier to download text, pictures and video, etc. has now become well-established.",
+        "Higher bandwidth — connection speed — allows better use of some applications such as webcams, for two-way video communication, and video-conferencing, where people in two or more locations can see and talk to each other.",
+        "Internet TV has also emerged, with users able to watch television as it is streamed over the internet, and with video-on-demand (VOD) services such as the BBC's iPlayer to watch programmes later. Internet access is increasingly available on wireless LAN (local area network) systems, commonly known as Wi-Fi. To access the internet in this way, you have to be in a particular hotspot — a place such as a cafe, airport terminal, etc. equipped with the network."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Mobile internet",
+      "paragraphs": [
+        "This relates to accessing the internet via mobile devices such as mobile phones, tablets and handhelds. In this area, a new category of computer has emerged: the netbook, a small, portable laptop computer with no moving parts, specifically designed to browse or surf the internet. The standard mobile communications technology for doing this is 3G or 4G.",
+        "Mobile devices increasingly come loaded — equipped — with different applications or apps — programs for different uses, for example email, a music player such as Apple's iPod, etc. Another of these applications is SatNav — satellite navigation using GPS (Global Positioning System) — with mapping to see where you are and to navigate — plan and follow routes."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Moore's law",
+      "paragraphs": [
+        "As ever, Moore's law is playing its part in bringing down the price of different devices. This is the principle that the computing power of a particular size of computer chip — the basic component of computers — will roughly double every 18 months. This means that the cost of a particular unit of computing power will continue to halve every 18 months for the foreseeable future. The law is named after Gordon Moore, co-founder of the chip company Intel, who made the prediction in 1965."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u33-v01",
+      "term": "applications",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Higher bandwidth — connection speed — allows better use of some applications such as webcams, for two-way video communication, and video-conferencing, where people in two or more locations can see and talk to each other."
+    },
+    {
+      "id": "u33-v02",
+      "term": "apps",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Mobile devices increasingly come loaded — equipped — with different applications or apps — programs for different uses, for example email, a music player such as Apple's iPod, etc."
+    },
+    {
+      "id": "u33-v03",
+      "term": "bandwidth",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Connection speed",
+      "context": "Higher bandwidth — connection speed — allows better use of some applications such as webcams, for two-way video communication, and video-conferencing, where people in two or more locations can see and talk to each other."
+    },
+    {
+      "id": "u33-v04",
+      "term": "broadband access",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "High-speed broadband access to the internet, making it easier to download text, pictures and video, etc. has now become well-established."
+    },
+    {
+      "id": "u33-v05",
+      "term": "browse the internet",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u33-v06",
+      "term": "computer chip",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The basic component of computers",
+      "context": "This is the principle that the computing power of a particular size of computer chip — the basic component of computers — will roughly double every 18 months."
+    },
+    {
+      "id": "u33-v07",
+      "term": "computing power",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "This means that the cost of a particular unit of computing power will continue to halve every 18 months for the foreseeable future."
+    },
+    {
+      "id": "u33-v08",
+      "term": "download",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "High-speed broadband access to the internet, making it easier to download text, pictures and video, etc. has now become well-established."
+    },
+    {
+      "id": "u33-v09",
+      "term": "Global Positioning System (GPS)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Another of these applications is SatNav — satellite navigation using GPS (Global Positioning System) — with mapping to see where you are and to navigate — plan and follow routes."
+    },
+    {
+      "id": "u33-v10",
+      "term": "GPS (Global Positioning System)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Another of these applications is SatNav — satellite navigation using GPS (Global Positioning System) — with mapping to see where you are and to navigate — plan and follow routes."
+    },
+    {
+      "id": "u33-v11",
+      "term": "hand held",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u33-v12",
+      "term": "hotspot",
+      "section": "A",
+      "inIndex": true,
+      "definition": "A place such as a cafe, airport terminal, etc",
+      "context": "To access the internet in this way, you have to be in a particular hotspot — a place such as a cafe, airport terminal, etc. equipped with the network."
+    },
+    {
+      "id": "u33-v13",
+      "term": "internet TV",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Internet TV has also emerged, with users able to watch television as it is streamed over the internet, and with video-on-demand (VOD) services such as the BBC's iPlayer to watch programmes later."
+    },
+    {
+      "id": "u33-v14",
+      "term": "loaded",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Mobile devices increasingly come loaded — equipped — with different applications or apps — programs for different uses, for example email, a music player such as Apple's iPod, etc."
+    },
+    {
+      "id": "u33-v15",
+      "term": "mapping",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Another of these applications is SatNav — satellite navigation using GPS (Global Positioning System) — with mapping to see where you are and to navigate — plan and follow routes."
+    },
+    {
+      "id": "u33-v16",
+      "term": "mobile device",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u33-v17",
+      "term": "Moore's law",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Playing its part in bringing down the price of different devices",
+      "context": "As ever, Moore's law is playing its part in bringing down the price of different devices."
+    },
+    {
+      "id": "u33-v18",
+      "term": "navigate",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Plan and follow routes",
+      "context": "Another of these applications is SatNav — satellite navigation using GPS (Global Positioning System) — with mapping to see where you are and to navigate — plan and follow routes."
+    },
+    {
+      "id": "u33-v19",
+      "term": "netbook",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "In this area, a new category of computer has emerged: the netbook, a small, portable laptop computer with no moving parts, specifically designed to browse or surf the internet."
+    },
+    {
+      "id": "u33-v20",
+      "term": "satellite navigation",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Another of these applications is SatNav — satellite navigation using GPS (Global Positioning System) — with mapping to see where you are and to navigate — plan and follow routes."
+    },
+    {
+      "id": "u33-v21",
+      "term": "SatNav",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Satellite navigation using GPS (Global Positioning System)",
+      "context": "Another of these applications is SatNav — satellite navigation using GPS (Global Positioning System) — with mapping to see where you are and to navigate — plan and follow routes."
+    },
+    {
+      "id": "u33-v22",
+      "term": "stream",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u33-v23",
+      "term": "surf the internet",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "In this area, a new category of computer has emerged: the netbook, a small, portable laptop computer with no moving parts, specifically designed to browse or surf the internet."
+    },
+    {
+      "id": "u33-v24",
+      "term": "tablet",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u33-v25",
+      "term": "video-conferencing",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Higher bandwidth — connection speed — allows better use of some applications such as webcams, for two-way video communication, and video-conferencing, where people in two or more locations can see and talk to each other."
+    },
+    {
+      "id": "u33-v26",
+      "term": "video-on-demand (VOD)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Internet TV has also emerged, with users able to watch television as it is streamed over the internet, and with video-on-demand (VOD) services such as the BBC's iPlayer to watch programmes later."
+    },
+    {
+      "id": "u33-v27",
+      "term": "VOD (video-on-demand)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Internet TV has also emerged, with users able to watch television as it is streamed over the internet, and with video-on-demand (VOD) services such as the BBC's iPlayer to watch programmes later."
+    },
+    {
+      "id": "u33-v28",
+      "term": "webcam",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u33-v29",
+      "term": "wireless LAN (local area network)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Internet access is increasingly available on wireless LAN (local area network) systems, commonly known as Wi-Fi."
+    },
+    {
+      "id": "u33-v30",
+      "term": "wireless local area network (LAN)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u33-v31",
+      "term": "webcams",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Higher bandwidth — connection speed — allows better use of some applications such as webcams, for two-way video communication, and video-conferencing, where people in two or more locations can see and talk to each other."
+    },
+    {
+      "id": "u33-v32",
+      "term": "streamed",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Internet TV has also emerged, with users able to watch television as it is streamed over the internet, and with video-on-demand (VOD) services such as the BBC's iPlayer to watch programmes later."
+    },
+    {
+      "id": "u33-v33",
+      "term": "video-on-demand (VOD)",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Internet TV has also emerged, with users able to watch television as it is streamed over the internet, and with video-on-demand (VOD) services such as the BBC's iPlayer to watch programmes later."
+    },
+    {
+      "id": "u33-v34",
+      "term": "wireless LAN (local area network)",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Internet access is increasingly available on wireless LAN (local area network) systems, commonly known as Wi-Fi."
+    },
+    {
+      "id": "u33-v35",
+      "term": "Wi-Fi",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Internet access is increasingly available on wireless LAN (local area network) systems, commonly known as Wi-Fi."
+    },
+    {
+      "id": "u33-v36",
+      "term": "mobile devices",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "This relates to accessing the internet via mobile devices such as mobile phones, tablets and handhelds."
+    },
+    {
+      "id": "u33-v37",
+      "term": "tablets",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "This relates to accessing the internet via mobile devices such as mobile phones, tablets and handhelds."
+    },
+    {
+      "id": "u33-v38",
+      "term": "handhelds",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "This relates to accessing the internet via mobile devices such as mobile phones, tablets and handhelds."
+    },
+    {
+      "id": "u33-v39",
+      "term": "browse or surf the internet",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "In this area, a new category of computer has emerged: the netbook, a small, portable laptop computer with no moving parts, specifically designed to browse or surf the internet."
+    },
+    {
+      "id": "u33-v40",
+      "term": "3G or 4G",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The standard mobile communications technology for doing this is 3G or 4G."
+    },
+    {
+      "id": "u33-v41",
+      "term": "apps",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Mobile devices increasingly come loaded — equipped — with different applications or apps — programs for different uses, for example email, a music player such as Apple's iPod, etc."
+    },
+    {
+      "id": "u33-v43",
+      "term": "GPS (Global Positioning System)",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Another of these applications is SatNav — satellite navigation using GPS (Global Positioning System) — with mapping to see where you are and to navigate — plan and follow routes."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "33.1",
+      "instruction": "Use expressions from A and B opposite to complete these sentences.",
+      "lines": [
+        "1 Akimbo offers individual TV shows as well as _____ TV 'channels' like the Anime Network.",
+        "2 American Airlines replaced its network, including all its computers, and put in higher _____ to carry data, pictures and graphics.",
+        "3 Eleutian Technology is a company that uses Wyoming teachers to teach South Koreans how to speak English via _____.",
+        "4 Many day-care centers offer _____. Most of the cameras don't offer streaming video, but the quality is generally good enough to pick out individual children.",
+        "5 Microsoft has enabled the Xbox to _____ movies and television shows.",
+        "6 Streaming video differs from _____ in that it's not downloaded to a computer. Rather, it streams, playing only once on a computer, while downloads are generally accessible more than once.",
+        "7 The New York Giants set up a _____ broadband network for fans who want to access the internet on their laptops or mobile devices during the game."
+      ],
+      "answerKey": [
+        "1 Internet",
+        "2 bandwidth",
+        "3 video-conferencing",
+        "4 webcams",
+        "5 download",
+        "6 video-on-demand",
+        "7 wireless"
+      ]
+    },
+    {
+      "exerciseRef": "33.2",
+      "instruction": "Read this advertisement and answer the questions using expressions from A and B opposite.",
+      "lines": [
+        "It's not just a mobile phone — it's in a class of its own: it's a communications device, a music player and an internet browser. The Optimum 3000 has the latest 3G mobile technology and the best wireless technology. Its many other features include GPS and games that you can buy and download from the Optimum site.",
+        "1 Which technology does it use to make calls and access the internet?",
+        "2 Which technology does it use in hotspots?",
+        "3 Where can you buy new applications for it?",
+        "4 What do you use to avoid getting lost?",
+        "5 What do you use to find and access different websites?"
+      ],
+      "answerKey": [
+        "1 3G",
+        "2 wireless",
+        "3 from the Optimum site",
+        "4 GPS",
+        "5 the browser"
+      ]
+    },
+    {
+      "exerciseRef": "33.3",
+      "instruction": "Use Moore's Law in C opposite to do the following calculation. In 1987, the cost for a particular size of computer memory chip was US$12,500. What was the cost for the same unit in 2017? Choose from these options (a–c).",
+      "lines": [
+        "a $10",
+        "b 10 cents",
+        "c 1 cent"
+      ],
+      "answerKey": [
+        "c"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "33.1",
+      "instruction": "Use expressions from A and B opposite to complete these sentences.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Akimbo offers individual TV shows as well as _____ TV 'channels' like the Anime Network.",
+          "kind": "word_bank",
+          "slots": [
+            "Internet"
+          ],
+          "displayAnswer": "Internet"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "American Airlines replaced its network, including all its computers, and put in higher _____ to carry data, pictures and graphics.",
+          "kind": "word_bank",
+          "slots": [
+            "bandwidth"
+          ],
+          "displayAnswer": "bandwidth"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Eleutian Technology is a company that uses Wyoming teachers to teach South Koreans how to speak English via _____.",
+          "kind": "word_bank",
+          "slots": [
+            "video-conferencing"
+          ],
+          "displayAnswer": "video-conferencing"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Many day-care centers offer _____. Most of the cameras don't offer streaming video, but the quality is generally good enough to pick out individual children.",
+          "kind": "word_bank",
+          "slots": [
+            "webcams"
+          ],
+          "displayAnswer": "webcams"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Microsoft has enabled the Xbox to _____ movies and television shows.",
+          "kind": "word_bank",
+          "slots": [
+            "download"
+          ],
+          "displayAnswer": "download"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Streaming video differs from _____ in that it's not downloaded to a computer. Rather, it streams, playing only once on a computer, while downloads are generally accessible more than once.",
+          "kind": "word_bank",
+          "slots": [
+            "video-on-demand"
+          ],
+          "acceptedAnswers": [
+            "video-on-demand",
+            "VOD"
+          ],
+          "displayAnswer": "video-on-demand"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "The New York Giants set up a _____ broadband network for fans who want to access the internet on their laptops or mobile devices during the game.",
+          "kind": "word_bank",
+          "slots": [
+            "wireless"
+          ],
+          "displayAnswer": "wireless"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "33.2",
+      "instruction": "Read this advertisement and answer the questions using expressions from A and B opposite.",
+      "contextPassage": "It's not just a mobile phone — it's in a class of its own: it's a communications device, a music player and an internet browser. The Optimum 3000 has the latest 3G mobile technology and the best wireless technology. Its many other features include GPS and games that you can buy and download from the Optimum site.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Which technology does it use to make calls and access the internet? — _____",
+          "kind": "word_bank",
+          "slots": [
+            "3G"
+          ],
+          "displayAnswer": "3G"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Which technology does it use in hotspots? — _____",
+          "kind": "word_bank",
+          "slots": [
+            "wireless"
+          ],
+          "displayAnswer": "wireless"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Where can you buy new applications for it? — _____",
+          "kind": "word_bank",
+          "slots": [
+            "from the Optimum site"
+          ],
+          "acceptedAnswers": [
+            "from the Optimum site",
+            "the Optimum site",
+            "Optimum site"
+          ],
+          "displayAnswer": "from the Optimum site"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "What do you use to avoid getting lost? — _____",
+          "kind": "word_bank",
+          "slots": [
+            "GPS"
+          ],
+          "displayAnswer": "GPS"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "What do you use to find and access different websites? — _____",
+          "kind": "word_bank",
+          "slots": [
+            "the browser"
+          ],
+          "acceptedAnswers": [
+            "the browser",
+            "browser",
+            "internet browser",
+            "an internet browser"
+          ],
+          "displayAnswer": "the browser"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "33.3",
+      "instruction": "Use Moore's Law in C opposite to do the following calculation. Choose from these options (a–c).",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "In 1987, the cost for a particular size of computer memory chip was US$12,500. What was the cost for the same unit in 2017?",
+          "kind": "choice",
+          "choices": [
+            {
+              "label": "a — $10",
+              "value": "a"
+            },
+            {
+              "label": "b — 10 cents",
+              "value": "b"
+            },
+            {
+              "label": "c — 1 cent",
+              "value": "c"
+            }
+          ],
+          "correctChoice": "c",
+          "displayAnswer": "c — 1 cent (2017 − 1987 = 30 years = 360 months; 360 ÷ 18 = 20 halvings; $12,500 ÷ 2²⁰ = $12,500 ÷ 1,048,576 ≈ $0.0119 ≈ 1 cent)"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "• What kind of device do you usually use to access the internet?",
+    "• What sort of services do you typically access — for example, football-action video replays, internet shopping, weather forecasts?"
+  ],
+  "overToYouSampleAnswer": [
+    "• Yes, mobile devices are suitable for accessing the Internet now — the screens are bigger and the download speeds are faster.",
+    "• I use my mobile to download football-action replays. I don't use it for internet shopping (for that I use my computer when I'm at home), but I do look at the weather forecast occasionally to see if it's going to rain."
+  ]
+}

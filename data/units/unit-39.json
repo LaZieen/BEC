@@ -1,0 +1,660 @@
+{
+  "unit": 39,
+  "category": "Company Finance",
+  "title": "Financial performance",
+  "bookTheoryPage": 86,
+  "bookExercisePage": 87,
+  "pdfPages": [
+    87,
+    88
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Finance",
+      "paragraphs": [
+        "Please study the input and exercises in the units in this Company Finance section (Units 39-46) in the order given, as each unit relies on knowledge of previous units.",
+        "Finance is the way money is made, lent, used, etc. To describe the financial situation of a government, organization or person, you talk about their finances. The way that something is paid for is the way that it will be financed — its financing. A financier is someone who works in finance at a high level, providing money for particular companies, projects, etc.",
+        "Financial reporting is the information that a company gives about its finances. Financial performance is how well, or badly, a company is doing from a financial point of view."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Financial reporting",
+      "paragraphs": [
+        "Maria Malone is the chief finance officer (CFO) of a large international media company, based in the UK, with activities in television and publishing. She's talking to new trainees in the finance department:",
+        "'As with all companies, investors and analysts want to know how the company is being run and how their money is being used. Each year we produce an annual report with three key sets of figures:",
+        "• profit and loss (P&L) account",
+        "• balance sheet",
+        "• cashflow statement",
+        "'These are the three key financial statements in financial reporting. They give the basic information about our financial results (see Units 40-42).'",
+        "Note: US companies publish their results every quarter — every three months."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "The financial year",
+      "paragraphs": [
+        "'Our financial year ends on 31 March, although other companies choose other dates. Soon after this, we publish preliminary results or prelims. The full report and accounts are published a few months later. As a UK company, we also publish interim results or interims after the first six months of our financial year.'"
+      ]
+    },
+    {
+      "letter": "D",
+      "title": "Shareholders, bondholders and lenders",
+      "paragraphs": [
+        "'We use shareholders' money from the shares that we issue to operate and invest in the business. Some of the profit we make is normally paid out to them, usually in the form of dividends in relation to the number of shares that they each hold. Our shares are traded — bought and sold — on the London stock market.",
+        "'We borrow money in the form of bonds. We pay percentage interest on those bonds and then later repay the principal — the amount of money originally lent to us. Our bonds are traded on bond markets.",
+        "'We also borrow money from banks in the form of loans, and we pay interest on this lending.",
+        "'Of course, our shareholders, bondholders and lenders all take a keen interest in our accounts!",
+        "'The results we publish can affect share prices; good results cause prices to rise if the market believes the company is undervalued. However, poor results often cause a drop in share price, as investors feel the company is overvalued.'"
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u39-v01",
+      "term": "annual report",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Each year we produce an annual report with three key sets of figures:"
+    },
+    {
+      "id": "u39-v02",
+      "term": "balance sheet",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• balance sheet"
+    },
+    {
+      "id": "u39-v03",
+      "term": "bond",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "Our bonds are traded on bond markets."
+    },
+    {
+      "id": "u39-v04",
+      "term": "bond market",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u39-v05",
+      "term": "bondholder",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u39-v06",
+      "term": "borrow",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "'We borrow money in the form of bonds."
+    },
+    {
+      "id": "u39-v07",
+      "term": "cash flow statement",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u39-v08",
+      "term": "CFO (chief finance officer)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Maria Malone is the chief finance officer (CFO) of a large international media company, based in the UK, with activities in television and publishing."
+    },
+    {
+      "id": "u39-v09",
+      "term": "chief finance officer (CFO)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Maria Malone is the chief finance officer (CFO) of a large international media company, based in the UK, with activities in television and publishing."
+    },
+    {
+      "id": "u39-v10",
+      "term": "dividend",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u39-v11",
+      "term": "finance",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Please study the input and exercises in the units in this Company Finance section (Units 39-46) in the order given, as each unit relies on knowledge of previous units."
+    },
+    {
+      "id": "u39-v12",
+      "term": "finance department",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "She's talking to new trainees in the finance department:"
+    },
+    {
+      "id": "u39-v13",
+      "term": "financial market",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u39-v14",
+      "term": "financial results",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "about our financial results (see Units 40-42).'"
+    },
+    {
+      "id": "u39-v15",
+      "term": "financial year",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "'Our financial year ends on 31 March, although other companies choose other dates."
+    },
+    {
+      "id": "u39-v16",
+      "term": "financier",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Someone who works in finance at a high level, providing money for particular companies, projects, etc",
+      "context": "A financier is someone who works in finance at a high level, providing money for particular companies, projects, etc."
+    },
+    {
+      "id": "u39-v17",
+      "term": "financing",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "The way that something is paid for is the way that it will be financed — its financing."
+    },
+    {
+      "id": "u39-v18",
+      "term": "interest",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "We pay percentage interest on those bonds and then later repay the principal — the amount of money originally lent to us."
+    },
+    {
+      "id": "u39-v19",
+      "term": "interim results",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "As a UK company, we also publish interim results or interims after the first six months of our financial year.'"
+    },
+    {
+      "id": "u39-v20",
+      "term": "interims",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "As a UK company, we also publish interim results or interims after the first six months of our financial year.'"
+    },
+    {
+      "id": "u39-v21",
+      "term": "issue",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "'We use shareholders' money from the shares that we issue to operate and invest in the business."
+    },
+    {
+      "id": "u39-v22",
+      "term": "lender",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "'Of course, our shareholders, bondholders and lenders all take a keen interest in our accounts!"
+    },
+    {
+      "id": "u39-v23",
+      "term": "lending",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "'We also borrow money from banks in the form of loans, and we pay interest on this lending."
+    },
+    {
+      "id": "u39-v24",
+      "term": "loan",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "'We also borrow money from banks in the form of loans, and we pay interest on this lending."
+    },
+    {
+      "id": "u39-v25",
+      "term": "overvalued",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "However, poor results often cause a drop in share price, as investors feel the company is overvalued.'"
+    },
+    {
+      "id": "u39-v26",
+      "term": "P&L (profit and loss) account",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u39-v27",
+      "term": "preliminary results",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Soon after this, we publish preliminary results or prelims."
+    },
+    {
+      "id": "u39-v28",
+      "term": "prelims",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Soon after this, we publish preliminary results or prelims."
+    },
+    {
+      "id": "u39-v29",
+      "term": "principal",
+      "section": "D",
+      "inIndex": true,
+      "definition": "The amount of money originally lent to us",
+      "context": "We pay percentage interest on those bonds and then later repay the principal — the amount of money originally lent to us."
+    },
+    {
+      "id": "u39-v30",
+      "term": "profit",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• profit and loss (P&L) account"
+    },
+    {
+      "id": "u39-v31",
+      "term": "profit and loss (P&L) account",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• profit and loss (P&L) account"
+    },
+    {
+      "id": "u39-v32",
+      "term": "quarter",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Every three months",
+      "context": "Note: US companies publish their results every quarter — every three months."
+    },
+    {
+      "id": "u39-v33",
+      "term": "share",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "'The results we publish can affect share prices; good results cause prices to rise if the market believes the company is undervalued."
+    },
+    {
+      "id": "u39-v34",
+      "term": "share price",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "However, poor results often cause a drop in share price, as investors feel the company is overvalued.'"
+    },
+    {
+      "id": "u39-v35",
+      "term": "shareholder",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u39-v36",
+      "term": "stock market",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "Our shares are traded — bought and sold — on the London stock market."
+    },
+    {
+      "id": "u39-v37",
+      "term": "trade",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u39-v38",
+      "term": "undervalued",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "'The results we publish can affect share prices; good results cause prices to rise if the market believes the company is undervalued."
+    },
+    {
+      "id": "u39-v39",
+      "term": "financial",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "To describe the financial situation of a government, organization or person, you talk about their finances."
+    },
+    {
+      "id": "u39-v40",
+      "term": "finances",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "To describe the financial situation of a government, organization or person, you talk about their finances."
+    },
+    {
+      "id": "u39-v41",
+      "term": "financed",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Its financing",
+      "context": "The way that something is paid for is the way that it will be financed — its financing."
+    },
+    {
+      "id": "u39-v43",
+      "term": "Financial reporting",
+      "section": "A",
+      "inIndex": false,
+      "definition": "The information that a company gives about its finances",
+      "context": "Financial reporting is the information that a company gives about its finances."
+    },
+    {
+      "id": "u39-v46",
+      "term": "cashflow statement",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "• cashflow statement"
+    },
+    {
+      "id": "u39-v47",
+      "term": "financial statements",
+      "section": "B",
+      "inIndex": false,
+      "definition": "The three key sets of figures in financial reporting",
+      "context": "'These are the three key financial statements in financial reporting."
+    },
+    {
+      "id": "u39-v49",
+      "term": "full report and accounts",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Published a few months later",
+      "context": "The full report and accounts are published a few months later."
+    },
+    {
+      "id": "u39-v50",
+      "term": "interim results or interims",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "As a UK company, we also publish interim results or interims after the first six months of our financial year.'"
+    },
+    {
+      "id": "u39-v54",
+      "term": "dividends",
+      "section": "D",
+      "inIndex": false,
+      "definition": "",
+      "context": "Some of the profit we make is normally paid out to them, usually in the form of dividends in relation to the number of shares that they each hold."
+    },
+    {
+      "id": "u39-v55",
+      "term": "traded",
+      "section": "D",
+      "inIndex": false,
+      "definition": "Bought and sold",
+      "context": "Our shares are traded — bought and sold — on the London stock market."
+    },
+    {
+      "id": "u39-v56",
+      "term": "bonds",
+      "section": "D",
+      "inIndex": false,
+      "definition": "",
+      "context": "'We borrow money in the form of bonds."
+    },
+    {
+      "id": "u39-v58",
+      "term": "loans",
+      "section": "D",
+      "inIndex": false,
+      "definition": "",
+      "context": "'We also borrow money from banks in the form of loans, and we pay interest on this lending."
+    },
+    {
+      "id": "u39-v61",
+      "term": "share prices",
+      "section": "D",
+      "inIndex": false,
+      "definition": "",
+      "context": "'The results we publish can affect share prices; good results cause prices to rise if the market believes the company is undervalued."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "39.1",
+      "instruction": "Complete these sentences with appropriate forms of expressions from A opposite.",
+      "lines": [
+        "1 The separation between shareholders and managers allowed for firms to be _____ without further involving the _____ in the running of the corporation.",
+        "2 The firm helped companies that could not obtain _____ from conventional banking sources.",
+        "3 The company is in a terrible state — its _____ are in crisis and production is falling."
+      ],
+      "answerKey": [
+        "1 financed, financiers",
+        "2 financing",
+        "3 finances"
+      ]
+    },
+    {
+      "exerciseRef": "39.2",
+      "instruction": "Complete the crossword with the correct form of words from A, B, C and D opposite.",
+      "lines": [
+        "Across",
+        "3 and 7 down one of the three key financial statements (6, 3, 4, 7)",
+        "6 what you get for lending money (8)",
+        "8 what you normally get if you own shares (9)",
+        "10 another of the three key financial statements: _____ statement (8)",
+        "12 Final information about a company's performance is found in the _____ report and accounts. (4)",
+        "14 the third of the key financial statements (7, 5)",
+        "15 information about the first part of the year (7, 7)",
+        "Down",
+        "1 the executive in charge of money: chief _____ _____ (7, 7)",
+        "2 If you think a company's shares are cheaper than they should be, they are _____. (11)",
+        "3 results that are not final (7)",
+        "4 the adjective from finance (9)",
+        "5 the owner of bonds (10)",
+        "7 see 3 across",
+        "9 abbreviation for 1 down (3)",
+        "11 people and institutions that lend money (7)",
+        "13 money borrowed from a bank is a _____. (4)"
+      ],
+      "answerKey": [
+        "Across",
+        "3 profit and loss",
+        "6 interest",
+        "8 dividends",
+        "10 cashflow",
+        "12 full",
+        "14 balance sheet",
+        "15 interim results",
+        "Down",
+        "1 finance officer",
+        "2 undervalued",
+        "3 prelims",
+        "4 financial",
+        "5 bondholder",
+        "7 account",
+        "9 CFO",
+        "11 lenders",
+        "13 loan"
+      ]
+    }
+  ],
+  "overToYou": [
+    "• Why do companies spend money on making their annual reports look attractive? Who are they intended for?",
+    "• Why might a company see its annual report as a marketing tool?"
+  ],
+  "overToYouSampleAnswer": [
+    "Companies make their reports look attractive because they want to communicate in a way that seems friendly, open, etc. Annual reports are intended for investors and potential investors including shareholders; they are also directed at financial journalists reporting on the company, and of course the company's employees themselves.",
+    "The report can be seen as a marketing tool intended to impress each of these audiences."
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "39.1",
+      "instruction": "Complete these sentences with appropriate forms of expressions from A opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "The separation between shareholders and managers allowed for firms to be _____ without further involving the _____ in the running of the corporation.",
+          "kind": "word_bank",
+          "slots": ["financed", "financiers"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "The firm helped companies that could not obtain _____ from conventional banking sources.",
+          "kind": "word_bank",
+          "slots": ["financing"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The company is in a terrible state — its _____ are in crisis and production is falling.",
+          "kind": "word_bank",
+          "slots": ["finances"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "39.2",
+      "instruction": "Complete the crossword with the correct form of words from A, B, C and D opposite.",
+      "questions": [
+        {
+          "numberLabel": "A3",
+          "prompt": "Across 3 (and 7 down): one of the three key financial statements (6, 3, 4, [7]) — _____",
+          "kind": "word_bank",
+          "slots": ["profit and loss"]
+        },
+        {
+          "numberLabel": "A6",
+          "prompt": "Across 6: what you get for lending money (8) — _____",
+          "kind": "word_bank",
+          "slots": ["interest"]
+        },
+        {
+          "numberLabel": "A8",
+          "prompt": "Across 8: what you normally get if you own shares (9) — _____",
+          "kind": "word_bank",
+          "slots": ["dividends"]
+        },
+        {
+          "numberLabel": "A10",
+          "prompt": "Across 10: another of the three key financial statements: _____ statement (8)",
+          "kind": "word_bank",
+          "slots": ["cashflow"]
+        },
+        {
+          "numberLabel": "A12",
+          "prompt": "Across 12: Final information about a company's performance is found in the _____ report and accounts. (4)",
+          "kind": "word_bank",
+          "slots": ["full"]
+        },
+        {
+          "numberLabel": "A14",
+          "prompt": "Across 14: the third of the key financial statements (7, 5) — _____",
+          "kind": "word_bank",
+          "slots": ["balance sheet"]
+        },
+        {
+          "numberLabel": "A15",
+          "prompt": "Across 15: information about the first part of the year (7, 7) — _____",
+          "kind": "word_bank",
+          "slots": ["interim results"]
+        },
+        {
+          "numberLabel": "D1",
+          "prompt": "Down 1: the executive in charge of money: chief _____ (7, 7)",
+          "kind": "word_bank",
+          "slots": ["finance officer"]
+        },
+        {
+          "numberLabel": "D2",
+          "prompt": "Down 2: If you think a company's shares are cheaper than they should be, they are _____. (11)",
+          "kind": "word_bank",
+          "slots": ["undervalued"]
+        },
+        {
+          "numberLabel": "D3",
+          "prompt": "Down 3: results that are not final (7) — _____",
+          "kind": "word_bank",
+          "slots": ["prelims"]
+        },
+        {
+          "numberLabel": "D4",
+          "prompt": "Down 4: the adjective from finance (9) — _____",
+          "kind": "word_bank",
+          "slots": ["financial"]
+        },
+        {
+          "numberLabel": "D5",
+          "prompt": "Down 5: the owner of bonds (10) — _____",
+          "kind": "word_bank",
+          "slots": ["bondholder"]
+        },
+        {
+          "numberLabel": "D7",
+          "prompt": "Down 7 (see 3 across): profit and loss _____ (7)",
+          "kind": "word_bank",
+          "slots": ["account"]
+        },
+        {
+          "numberLabel": "D9",
+          "prompt": "Down 9: abbreviation for 1 down (3) — _____",
+          "kind": "word_bank",
+          "slots": ["CFO"]
+        },
+        {
+          "numberLabel": "D11",
+          "prompt": "Down 11: people and institutions that lend money (7) — _____",
+          "kind": "word_bank",
+          "slots": ["lenders"]
+        },
+        {
+          "numberLabel": "D13",
+          "prompt": "Down 13: money borrowed from a bank is a _____. (4)",
+          "kind": "word_bank",
+          "slots": ["loan"]
+        }
+      ]
+    }
+  ]
+}

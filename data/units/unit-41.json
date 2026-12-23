@@ -1,0 +1,539 @@
+{
+  "unit": 41,
+  "category": "Company Finance",
+  "title": "Balance sheet 1",
+  "bookTheoryPage": 90,
+  "bookExercisePage": 91,
+  "pdfPages": [
+    91,
+    92
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Assets",
+      "paragraphs": [
+        "A company's balance sheet gives a 'snapshot photo' of its assets and liabilities at the end of a particular period, usually the 12-month period of its financial year. But the snapshot could be taken on any day of the year.",
+        "An asset is something that has value or the power to earn money for a business. These include:",
+        "1 current assets:",
+        "• cash at the bank",
+        "• securities — investments in other companies",
+        "• stocks of raw materials, unfinished goods, finished goods that are going to be sold, etc.",
+        "• debtors — money owed to the company by customers, not including bad debts that will probably never be paid",
+        "2 fixed, tangible or physical assets: equipment, machinery, buildings and land (see Unit 44)",
+        "3 intangible assets: for example goodwill — the value that the company thinks it has as a functioning organization with its existing customers — and in some cases brands (see Unit 28) because established brands have the power to earn money, and would have a value for any potential buyer of the company.",
+        "Items are carried — shown — on the balance sheet at particular amounts. However, there are some things of value that are never shown on a balance sheet, for example the knowledge and skills of the company's employees.",
+        "Note: BrE: stocks; AmE: inventories",
+        "Note: BrE: debtors; AmE: accounts receivable or receivables"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Depreciation",
+      "paragraphs": [
+        "Of course, some assets such as machinery and equipment lose their value over time because they wear out and become obsolete. Amounts relating to this are shown as depreciation or amortization in the accounts. For example, some computer equipment is depreciated or amortized over a very short period, perhaps as short as three years, and a charge for this is shown in the accounts. The value of the equipment is written down or reduced each year over that period and written off completely at the end.",
+        "The amount that is shown as the value of an asset at a particular time is its book value. This may or may not be its market value — the amount that it could be sold for at that time. For example, land or buildings may be worth more than shown in the accounts because they have increased in value. Equipment may be worth less than shown in the accounts because its value has not been depreciated by a realistic amount.",
+        "Note: Depreciate and depreciation are usually used in BrE, amortize and amortization in AmE."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u41-v01",
+      "term": "amortization",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Amounts relating to this are shown as depreciation or amortization in the accounts."
+    },
+    {
+      "id": "u41-v02",
+      "term": "amortize",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: Depreciate and depreciation are usually used in BrE, amortize and amortization in AmE."
+    },
+    {
+      "id": "u41-v03",
+      "term": "bad debts",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• debtors — money owed to the company by customers, not including bad debts that will probably never be paid"
+    },
+    {
+      "id": "u41-v04",
+      "term": "balance sheet",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "A company's balance sheet gives a 'snapshot photo' of its assets and liabilities at the end of a particular period, usually the 12-month period of its financial year."
+    },
+    {
+      "id": "u41-v05",
+      "term": "book value",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The amount that is shown as the value of an asset at a particular time is its book value."
+    },
+    {
+      "id": "u41-v06",
+      "term": "brand",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u41-v07",
+      "term": "carry an item",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u41-v08",
+      "term": "cash",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• cash at the bank"
+    },
+    {
+      "id": "u41-v09",
+      "term": "charge",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "For example, some computer equipment is depreciated or amortized over a very short period, perhaps as short as three years, and a charge for this is shown in the accounts."
+    },
+    {
+      "id": "u41-v10",
+      "term": "current assets",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "1 current assets:"
+    },
+    {
+      "id": "u41-v11",
+      "term": "debtor",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u41-v12",
+      "term": "finished goods",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• stocks of raw materials, unfinished goods, finished goods that are going to be sold, etc."
+    },
+    {
+      "id": "u41-v13",
+      "term": "fixed assets",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "2 fixed, tangible or physical assets: equipment, machinery, buildings and land (see Unit 44)"
+    },
+    {
+      "id": "u41-v14",
+      "term": "goodwill",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The value that the company thinks it has as a functioning organization with its existing customers",
+      "context": "3 intangible assets: for example goodwill — the value that the company thinks it has as a functioning organization with its existing customers — and in some cases brands (see Unit 28) because established brands have the power to earn money, and would have a value for any potential buyer of the company."
+    },
+    {
+      "id": "u41-v15",
+      "term": "intangible assets",
+      "section": "A",
+      "inIndex": true,
+      "definition": "For example goodwill — the value that the company thinks it has as a functioning organization with its existing customers — and in some cases brands",
+      "context": "3 intangible assets: for example goodwill — the value that the company thinks it has as a functioning organization with its existing customers — and in some cases brands (see Unit 28) because established brands have the power to earn money, and would have a value for any potential buyer of the company."
+    },
+    {
+      "id": "u41-v16",
+      "term": "market value",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The amount that it could be sold for at that time",
+      "context": "This may or may not be its market value — the amount that it could be sold for at that time."
+    },
+    {
+      "id": "u41-v17",
+      "term": "obsolete",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Of course, some assets such as machinery and equipment lose their value over time because they wear out and become obsolete."
+    },
+    {
+      "id": "u41-v18",
+      "term": "physical assets",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Fixed, tangible assets such as equipment, machinery, buildings and land",
+      "context": "2 fixed, tangible or physical assets: equipment, machinery, buildings and land (see Unit 44)"
+    },
+    {
+      "id": "u41-v19",
+      "term": "raw materials",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• stocks of raw materials, unfinished goods, finished goods that are going to be sold, etc."
+    },
+    {
+      "id": "u41-v20",
+      "term": "securities",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Investments in other companies",
+      "context": "• securities — investments in other companies"
+    },
+    {
+      "id": "u41-v21",
+      "term": "stocks",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• stocks of raw materials, unfinished goods, finished goods that are going to be sold, etc."
+    },
+    {
+      "id": "u41-v22",
+      "term": "tangible assets",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u41-v23",
+      "term": "unfinished goods",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• stocks of raw materials, unfinished goods, finished goods that are going to be sold, etc."
+    },
+    {
+      "id": "u41-v24",
+      "term": "write down",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u41-v25",
+      "term": "write off",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u41-v26",
+      "term": "asset",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Something that has value or the power to earn money for a business",
+      "context": "An asset is something that has value or the power to earn money for a business."
+    },
+    {
+      "id": "u41-v29",
+      "term": "debtors",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Money owed to the company by customers, not including bad debts that will probably never be paid",
+      "context": "• debtors — money owed to the company by customers, not including bad debts that will probably never be paid"
+    },
+    {
+      "id": "u41-v32",
+      "term": "land",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "2 fixed, tangible or physical assets: equipment, machinery, buildings and land (see Unit 44)"
+    },
+    {
+      "id": "u41-v33",
+      "term": "brands",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "3 intangible assets: for example goodwill — the value that the company thinks it has as a functioning organization with its existing customers — and in some cases brands (see Unit 28) because established brands have the power to earn money, and would have a value for any potential buyer of the company."
+    },
+    {
+      "id": "u41-v34",
+      "term": "Items",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Carried — shown — on the balance sheet at particular amounts",
+      "context": "Items are carried — shown — on the balance sheet at particular amounts."
+    },
+    {
+      "id": "u41-v35",
+      "term": "carried",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Items are carried — shown — on the balance sheet at particular amounts."
+    },
+    {
+      "id": "u41-v36",
+      "term": "inventories",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: BrE: stocks; AmE: inventories"
+    },
+    {
+      "id": "u41-v37",
+      "term": "accounts receivable or receivables",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: BrE: debtors; AmE: accounts receivable or receivables"
+    },
+    {
+      "id": "u41-v38",
+      "term": "wear out",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Of course, some assets such as machinery and equipment lose their value over time because they wear out and become obsolete."
+    },
+    {
+      "id": "u41-v39",
+      "term": "depreciation",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Amounts relating to this are shown as depreciation or amortization in the accounts."
+    },
+    {
+      "id": "u41-v40",
+      "term": "depreciated",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "For example, some computer equipment is depreciated or amortized over a very short period, perhaps as short as three years, and a charge for this is shown in the accounts."
+    },
+    {
+      "id": "u41-v41",
+      "term": "amortized",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "For example, some computer equipment is depreciated or amortized over a very short period, perhaps as short as three years, and a charge for this is shown in the accounts."
+    },
+    {
+      "id": "u41-v42",
+      "term": "written down",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The value of the equipment is written down or reduced each year over that period and written off completely at the end."
+    },
+    {
+      "id": "u41-v43",
+      "term": "Depreciate",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: Depreciate and depreciation are usually used in BrE, amortize and amortization in AmE."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "41.1",
+      "instruction": "Complete the assets table for a UK company with expressions from A opposite and the relevant figures (£ millions), using the information below. (The other half of this balance sheet is in Unit 42.)",
+      "lines": [
+        "• Paradigm has goodwill — in the form of hundreds of satisfied customers — worth an estimated £30 million. This is its only intangible asset.",
+        "• It has investments of £12 million in other companies.",
+        "• It has raw materials, unfinished goods and finished goods together worth £7 million.",
+        "• It owns equipment and machinery with a book value of £18 million.",
+        "• It owns land with a book value of £62 million.",
+        "• The company has £22 million in its accounts at the bank.",
+        "• The company owns offices and factories with a book value of £188 million.",
+        "• Various people and organizations, including customers, owe £15 million.",
+        "ASSETS (£ millions): (a) _____ £22 · (b) _____ £(c) · Stocks £7 · (d) _____ £(e) · Total current assets £56 · (f) _____ £(g) · Equipment and machinery £18 · (h) _____ £(i) · Total fixed assets (book value) £268 · (j) _____ £(k) · Total intangible assets £30 · TOTAL ASSETS £354."
+      ],
+      "answerKey": [
+        "a Cash",
+        "b Securities",
+        "c 12",
+        "d Debtors",
+        "e 15",
+        "f Buildings",
+        "g 188",
+        "h Land",
+        "i 62",
+        "j Goodwill",
+        "k 30"
+      ]
+    },
+    {
+      "exerciseRef": "41.2",
+      "instruction": "Using the information in B opposite and in the table in 41.1 above, decide if these statements about Paradigm's assets are true or false.",
+      "lines": [
+        "The figure for:",
+        "1 cash relates only to banknotes in the safe on the company's premises",
+        "2 equipment and machinery is the price it was bought for, minus amounts for depreciation",
+        "3 stocks relates only to finished goods waiting to be sold",
+        "4 land and buildings is the exact amount they could definitely be sold for",
+        "5 goodwill is an estimated value that a buyer of the company might or might not agree to pay",
+        "6 debtors is a reasonable estimate of how much it will receive from them"
+      ],
+      "answerKey": [
+        "1 false",
+        "2 true",
+        "3 false",
+        "4 false",
+        "5 true",
+        "6 true"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "41.1",
+      "instruction": "Complete the assets table for a UK company with expressions from A opposite and the relevant figures (£ millions), using the information below. (The other half of this balance sheet is in Unit 42.)",
+      "contextPassage": "• Paradigm has goodwill — in the form of hundreds of satisfied customers — worth an estimated £30 million. This is its only intangible asset.\n• It has investments of £12 million in other companies.\n• It has raw materials, unfinished goods and finished goods together worth £7 million.\n• It owns equipment and machinery with a book value of £18 million.\n• It owns land with a book value of £62 million.\n• The company has £22 million in its accounts at the bank.\n• The company owns offices and factories with a book value of £188 million.\n• Various people and organizations, including customers, owe £15 million.\n\nASSETS (£ millions):\nCurrent assets: (a) _____ 22 | (b) _____ (c) | Stocks 7 | (d) _____ (e) | Total current assets: 56\nFixed assets: (f) _____ (g) | Equipment and machinery 18 | (h) _____ (i) | Total fixed assets (book value): 268\nIntangible assets: (j) _____ (k) | Total intangible assets: 30\nTOTAL ASSETS: 354",
+      "questions": [
+        {
+          "numberLabel": "a",
+          "prompt": "Current assets — (a) _____: £22 million (money in its accounts at the bank)",
+          "kind": "word_bank",
+          "slots": ["Cash"]
+        },
+        {
+          "numberLabel": "b",
+          "prompt": "Current assets — (b) _____ (investments of £12 million in other companies)",
+          "kind": "word_bank",
+          "slots": ["Securities"]
+        },
+        {
+          "numberLabel": "c",
+          "prompt": "Current assets — Securities: £_____ million",
+          "kind": "word_bank",
+          "slots": ["12"]
+        },
+        {
+          "numberLabel": "d",
+          "prompt": "Current assets — (d) _____ (money owed to the company by customers and others)",
+          "kind": "word_bank",
+          "slots": ["Debtors"]
+        },
+        {
+          "numberLabel": "e",
+          "prompt": "Current assets — Debtors: £_____ million",
+          "kind": "word_bank",
+          "slots": ["15"]
+        },
+        {
+          "numberLabel": "f",
+          "prompt": "Fixed assets — (f) _____ (offices and factories with a book value of £188 million)",
+          "kind": "word_bank",
+          "slots": ["Buildings"]
+        },
+        {
+          "numberLabel": "g",
+          "prompt": "Fixed assets — Buildings (book value): £_____ million",
+          "kind": "word_bank",
+          "slots": ["188"]
+        },
+        {
+          "numberLabel": "h",
+          "prompt": "Fixed assets — (h) _____ (land with a book value of £62 million)",
+          "kind": "word_bank",
+          "slots": ["Land"]
+        },
+        {
+          "numberLabel": "i",
+          "prompt": "Fixed assets — Land (book value): £_____ million",
+          "kind": "word_bank",
+          "slots": ["62"]
+        },
+        {
+          "numberLabel": "j",
+          "prompt": "Intangible assets — (j) _____ (hundreds of satisfied customers worth an estimated £30 million)",
+          "kind": "word_bank",
+          "slots": ["Goodwill"]
+        },
+        {
+          "numberLabel": "k",
+          "prompt": "Intangible assets — Goodwill: £_____ million",
+          "kind": "word_bank",
+          "slots": ["30"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "41.2",
+      "instruction": "Using the information in B opposite and in the table in 41.1 above, decide if these statements about Paradigm's assets are true or false.",
+      "sharedChoices": [
+        { "label": "True", "value": "true" },
+        { "label": "False", "value": "false" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "The figure for cash relates only to banknotes in the safe on the company's premises.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "The figure for equipment and machinery is the price it was bought for, minus amounts for depreciation.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The figure for stocks relates only to finished goods waiting to be sold.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The figure for land and buildings is the exact amount they could definitely be sold for.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "The figure for goodwill is an estimated value that a buyer of the company might or might not agree to pay.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "The figure for debtors is a reasonable estimate of how much it will receive from them.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Think of a company that you're interested in. What are some of its main assets? Which of them might be shown on its balance sheet?"
+  ],
+  "overToYouSampleAnswer": [
+    "Carphone Warehouse is a retailer of mobile phones in the UK. It has a chain of outlets in strategic locations in most UK cities, but most of the sites are rented, and the rented sites do not appear on its balance sheet. It has knowledgeable staff, but employees don't appear either. It has stocks of mobile phones to sell, which do appear, and money in its bank accounts, which also appears on its balance sheet."
+  ]
+}

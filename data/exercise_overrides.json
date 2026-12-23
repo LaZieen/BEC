@@ -1,0 +1,956 @@
+{
+  "3.1": {
+    "instruction": "Look at this job advertisement. Match the underlined items (1-6) with the hygiene factors in A opposite.",
+    "lines": [
+      "DUVAL & SMITH — LEGAL TRANSLATOR (ENGLISH-FRENCH)",
+      "Paris · (1) €80,000",
+      "Large Anglo-French law firm seeks legal translator to translate and correct French and English legal documents. Legal qualifications and experience essential.",
+      "Based in the firm's busy translation department, you will work (2) under the head of translation (3) as part of a team of five translators (4) in line with the overall policies of the firm.",
+      "You will work (5) a 35-hour week, with a (6) one-year contract in the first instance.",
+      "Email CV to jmartin@duvalandsmith.fr"
+    ],
+    "answerKey": [
+      "1 salary",
+      "2 supervision",
+      "3 peer relationships",
+      "4 policy",
+      "5 working conditions",
+      "6 security"
+    ]
+  },
+  "3.2": {
+    "instruction": "Vanessa Holt got the job in the advertisement in 3.1 above. Three months later, she writes an email to a friend. Complete the gaps in the email using expressions from B opposite.",
+    "lines": [
+      "From: vanessaholt@aol.com",
+      "To: jane.rourke@hotmail.com",
+      "Subject: Back to the UK?",
+      "Date: 14 November",
+      "Hi Jane, How are you? I've been at Duval and Smith, an Anglo-French law firm in Paris, for three months now.",
+      "I've had experience of translating a lot of different documents, so (1) _____ is interesting enough, but I don't get any (2) _____ for the work I do — my boss never says anything.",
+      "He never gives us any (3) _____ — for example, he never lets us deal with clients directly. I never get a sense of (4) _____ — my boss takes all the credit for the work we do.",
+      "There are quite good opportunities for promotion and (5) _____ at Duval and Smith, but I'm not sure I want to stay. I think there must be better opportunities elsewhere for me to develop, and as (6) _____ is important to me, I've decided to move back to the UK and look for a job there.",
+      "So hope to see you in London soon — I'll give you a call.",
+      "All the best, Vanessa"
+    ],
+    "answerKey": [
+      "1 the work itself",
+      "2 recognition",
+      "3 responsibility",
+      "4 achievement",
+      "5 advancement",
+      "6 personal growth"
+    ]
+  },
+  "3.3": {
+    "instruction": "Complete this table with words from C opposite.",
+    "lines": [
+      "Verb | Noun | Adjective",
+      "empower | _____ | empowered",
+      "consult | consultation | consulted",
+      "— | hierarchy | hierarchical",
+      "delegate | _____ | delegated"
+    ],
+    "answerKey": [
+      "Verb | Noun | Adjective",
+      "empower | empowerment | empowered",
+      "consult | consultation | consulted",
+      "— | hierarchy | hierarchical",
+      "delegate | delegation | delegated"
+    ]
+  },
+  "5.2": {
+    "instruction": "Two American managers working in France, Melinda and Nat, are talking about the issues in B and C opposite. Replace the numbered expressions with items from those sections. Pay attention to the grammatical context.",
+    "lines": [
+      "Melinda: It's ridiculous! We can't (1) get rid of people without a lot of (2) meetings and discussion with (3) employee organizations, government officials, and so on. We have to keep even the laziest, most incompetent people.",
+      "Nat: I know what you mean. I don't have the opportunity to (4) recruit and get rid of people as I want! This sort of (5) rigidity must be bad for the job market. (6) The number of people without jobs in this country is very high.",
+      "Melinda: It's a nightmare! If you do want to get rid of people, you have to (7) tell them three months in advance.",
+      "Nat: Yes, and you should see the (8) amount of tax I have to pay for each of my employees just so they can get (9) money when they fall ill, and so on.",
+      "Melinda: We should move back to the US. There the job market is (10) one that gives employers a lot of freedom. When the economy is going well, the level of (11) new jobs that can be created there is incredible."
+    ],
+    "answerKey": [
+      "1 make people redundant",
+      "2 consultation",
+      "3 trade unions",
+      "4 hire and fire",
+      "5 inflexibility",
+      "6 Unemployment",
+      "7 give them three months' notice",
+      "8 social charges",
+      "9 sick pay",
+      "10 flexible",
+      "11 job creation"
+    ]
+  },
+  "6.2": {
+    "instruction": "Which of the causes of stress in B opposite are each of these people (1-5) referring to?",
+    "lines": [
+      "1 Managers just don't seem to care about the stress we are under.",
+      "2 I thought I was in charge of this, but Leila thinks she's responsible.",
+      "3 I left the office at eleven o'clock last night and I was back here at eight this morning — I can't go on like this.",
+      "4 It's not so much the work hours — it's the intensity of the work and the pressure we are all under.",
+      "5 He's not interested in finding the best solution to problems — he's just interested in scoring points."
+    ],
+    "answerKey": [
+      "1 lack of management support",
+      "2 role ambiguity",
+      "3 home-work imbalance",
+      "4 heavy workloads",
+      "5 office politics"
+    ]
+  },
+  "7.2": {
+    "instruction": "Match the examples (1-8) with the topics (a-h) in B and C opposite.",
+    "lines": [
+      "1 So the CHRO must also be able to explain to people, 'Here's what's in it for you.' The CHRO must be the best salesperson for the idea of the exchange between the person and the firm.",
+      "2 Workers are told what their job entails, what is expected from them and how it fits in with what the company is doing.",
+      "3 It requires managers to identify, for example, their bottom 10 per cent and top 20 per cent of performers.",
+      "4 The private banking division of a global financial services organization discovered that it lacked succession candidates to meet the needs of its growth strategy, based on a new business model for private banking for very rich people. Thus it selected, based on specific leadership and performance criteria, a pool of high-potential managers.",
+      "5 The method must reliably assess past short-term performance, the individual's agility to rotate to new assignments, and medium-term capacity and calibre to take on wider and higher levels of responsibility.",
+      "6 In an international airline, the quality of customer care was found to be directly influenced by the technical knowledge and pleasant attitudes of front-line employees. This in turn was influenced by the quality of supervision. As a result, all supervisors were systematically trained in an in-house programme designed to improve their employee management skills.",
+      "7 A pharmaceutical company observed that one division was growing only at market average, despite product quality superior to competitors. All sales leaders and candidates for sales leadership positions around the world were put through a programme involving assessment centres, 360-degree feedback and leadership training. The results were evaluated and used to reorganize and focus the sales leader on key tasks. Subsequently sales/market share rose by 20 per cent.",
+      "8 A low-cost airline has a team-based culture, which is fundamental to the success of its business model. The leaders and key professionals in this company take care of business by taking care of relationships. People need to help at all levels to solve problems when they arise. The company carefully selects new individuals to fit this culture."
+    ],
+    "answerKey": [
+      "1 h 2 b 3 d 4 g 5 a 6 c 7 e 8 f"
+    ]
+  },
+  "8.1": {
+    "instruction": "Look at A opposite. Then complete the article with these expressions. You can use some expressions more than once.",
+    "lines": [
+      "Expressions: ABC approach · core competents · super-talent · talent management · talent manager · talent pool",
+      "If the talent manager makes sure it is operated in a way that is consistent with motivation, the ABC approach seems to offer a way to discriminate within the pool of talented people those with (1) _____ from the (2) _____ .",
+      "It might well be useful for the (3) _____ periodically to review the talent pool and decide who are the core competents and who, perhaps, should not really be in the (4) _____ .",
+      "On the other hand, the ABC approach seems less generally useful as a way of identifying the broader talent. (5) _____ is essentially about identifying talented people, finding out what they want and being prepared to give it to them.",
+      "The idea of identifying the 10 or 20 per cent of (6) _____ suffers from the immediate problem of deciding 10 or 20 per cent of what? Clearly, not the entire organization or we would be comparing the receptionist with the finance director. So it has to be a percentage of the managerial or professional staff.",
+      "For some organizations, it might make sense to say that about 10 to 20 per cent of managerial-grade staff are potential future leaders and therefore the (7) _____ . For other organizations, such as professional service firms, one would imagine that a far greater percentage are to be managed as 'the talent', albeit perhaps with a small number identified as future key executives. So the (8) _____ does not seem generally applicable as a way of defining the talent pool."
+    ],
+    "answerKey": [
+      "1 super-talent",
+      "2 core competents",
+      "3 talent manager",
+      "4 talent pool",
+      "5 Talent management",
+      "6 core competents",
+      "7 talent pool",
+      "8 ABC approach"
+    ]
+  },
+  "11.1": {
+    "instruction": "Complete the table with words from A and B opposite.",
+    "lines": [
+      "Noun | Adjective | Related noun",
+      "age | _____ | _____",
+      "_____ | racist | _____",
+      "sex | _____ | _____",
+      "stereotype | _____ | _____",
+      "_____ | diverse | —",
+      "discrimination | _____ | —",
+      "_____ | equal | —",
+      "_____ | ethnic | —"
+    ],
+    "answerKey": [
+      "Noun | Adjective | Related noun",
+      "age | ageist | ageism",
+      "race | racist | racism",
+      "sex | sexist | sexism",
+      "stereotype | stereotypical | stereotyping",
+      "diversity | diverse | —",
+      "discrimination | discriminatory | —",
+      "equality | equal | —",
+      "ethnicity | ethnic | —"
+    ]
+  },
+  "12.3": {
+    "instruction": "Match the sentences (1-8) with the points in C opposite (a-h).",
+    "lines": [
+      "1 We guarantee five years or 200,000 kilometres of trouble-free motoring.",
+      "2 No other brand gives better performance in this price category.",
+      "3 It only requires servicing every 40,000 kilometres.",
+      "4 It has beautiful lines.",
+      "5 It has heated seats for the driver and the passenger.",
+      "6 It has the latest engine technology.",
+      "7 It goes from zero to 100 kilometres per hour in four seconds.",
+      "8 Customer surveys give us top marks for quality compared to other leading car makes."
+    ],
+    "answerKey": [
+      "1 c 2 h 3 e 4 f 5 b 6 d 7 a 8 g"
+    ]
+  },
+  "13.1": {
+    "instruction": "Complete the table with the missing verb, noun(s), and adjective forms from the unit.",
+    "lines": [
+      "Verb | Noun(s) | Adjective",
+      "_____ | application | applied",
+      "certify | certificate, _____ | certified",
+      "standardize | _____ | standardized"
+    ],
+    "answerKey": [
+      "Verb | Noun(s) | Adjective",
+      "apply | application | applied",
+      "certify | certificate, certification | certified",
+      "standardize | standard(s), standardization | standardized"
+    ]
+  },
+  "14.1": {
+    "instruction": "A firm decided to introduce Investors in People principles. Look at the reports from the management and match them with the four principles in A opposite (a-d). There are two statements relating to each principle.",
+    "lines": [
+      "1 We have a committee of managers to work on the planning of skills development for individuals and teams in their departments.",
+      "2 We've announced in the internal company newspaper that we are going to apply the principles.",
+      "4 We sent all employees on a three-day quality training course.",
+      "5 We asked groups of employees to contribute ideas on ways of improving their skills.",
+      "6 I've asked all our managers to report verbally on the progress of their employees in working towards the goals.",
+      "7 I was sent on a training course with the other managers. We learned how to improve our management techniques.",
+      "8 We've announced on our customer website that we're going to apply the Investors in People principles."
+    ],
+    "answerKey": [
+      "1 b 2 a 4 c 5 b 6 d 7 c 8 a"
+    ]
+  },
+  "14.2": {
+    "instruction": "Complete the EFQM Excellence Model using the factors in B opposite.",
+    "lines": [
+      "Enablers: (1) people management, (2) policy & strategy, (3) resources, leadership, processes.",
+      "Results: (4) people satisfaction, (5) customer satisfaction, (6) impact on society, business results.",
+      "Describe your own organization, or one you know, in terms of the EFQM model."
+    ],
+    "answerKey": [
+      "1 people management",
+      "2 policy & strategy",
+      "3 resources",
+      "4 people satisfaction",
+      "5 customer satisfaction",
+      "6 impact on society"
+    ]
+  },
+  "16.3": {
+    "instruction": "Rewrite this article, replacing the numbered phrases with appropriate forms of expressions from C opposite. You can use some expressions more than once.",
+    "lines": [
+      "McDonald's arrived in China quite early and (1) was the biggest competitor by the time Burger King decided to (2) open restaurants there.",
+      "Burger King did not have the resources to (3) aggressively enter the market, so it (4) occupied a small part of the market by opening just a small restaurant in Shanghai in order to test it.",
+      "This was successful, so Burger King decided to open restaurants in cities all over China. Five years later, McDonald's (5) was still the biggest company in the market, with a 20 per cent market share.",
+      "Meanwhile, one of their competitors, Schlotzsky's Deli, had already given up and decided to (6) leave the market."
+    ],
+    "answerKey": [
+      "1 dominated the market",
+      "2 attack the market",
+      "3 invade",
+      "4 established a foothold/toehold",
+      "5 still dominated",
+      "6 withdraw from"
+    ]
+  },
+  "18.2": {
+    "instruction": "The head of a UK university is presenting a SWOT analysis of his institution in relation to its attractiveness to foreign students. Complete the table below with the expressions in note form. Item 1 is an example.",
+    "lines": [
+      "1 'We have some very good lecturers, especially in science and engineering.' (Example → Strengths: very good lecturers)",
+      "2 'There may be an economic slowdown next year, with fewer students able to afford to come here.'",
+      "3 'We are situated in one of the UK's most attractive cities.'",
+      "4 'We need to improve our facilities — students these days expect very high-class accommodation, restaurants, etc.'",
+      "5 'The English language is a key asset. Everyone wants to study in English.'",
+      "6 'There are some excellent universities in the US that are also strong in the subjects that we teach. They may challenge our position.'",
+      "7 'In the long term, there are potentially more and more students from abroad looking to study in the UK.'"
+    ],
+    "answerKey": [
+      "Category | Key points",
+      "Strengths | very good lecturers · situated in one of the UK's most attractive cities · the English language",
+      "Weaknesses | need to improve our facilities",
+      "Opportunities | potentially more and more students from abroad",
+      "Threats | economic slowdown next year · excellent universities in the US"
+    ]
+  },
+  "19.2": {
+    "instruction": "An executive in a consumer goods company is talking. Complete what she says with expressions from A and B opposite.",
+    "lines": [
+      "We make a wide range of consumer goods. Over the years we have made a number of (1) _____, buying companies that fit in with our long-term plan of being the number one consumer goods company in Europe.",
+      "These (2) _____ (2 expressions) mean that we now own a large number of (3) _____, each with its own brands.",
+      "We have become an (4) _____, and all this is very difficult to manage. So we are now reducing the number of brands from 300 to 100, and getting each unit of the company to concentrate on our long-term goal — increased (5) _____, which means better results for our shareholders.",
+      "And our increased power will certainly dissuade new (6) _____ from coming into the industry, so our position will be further strengthened."
+    ],
+    "answerKey": [
+      "1 strategic acquisitions",
+      "2 acquisitions/takeovers",
+      "3 subsidiaries",
+      "4 unwieldy conglomerate",
+      "5 profitability",
+      "6 entrants"
+    ]
+  },
+  "20.1": {
+    "instruction": "Complete the table with the appropriate form of words from A and B opposite, and related words.",
+    "lines": [
+      "Nouns (things) | Nouns (people/organizations) | Adjectives and -ed/-ing forms",
+      "creativity, creativeness | _____ | creative",
+      "innovation, _____ | _____ | innovative",
+      "_____ | _____ | bureaucratic",
+      "_____ | — | ingenious",
+      "— | pioneers | _____",
+      "_____ | disruptors | _____"
+    ],
+    "answerKey": [
+      "Nouns (things) | Nouns (people/organizations) | Adjectives and -ed/-ing forms",
+      "creativity, creativeness | creators | creative",
+      "innovation, innovativeness | innovators | innovative",
+      "bureaucracy | bureaucrats | bureaucratic",
+      "ingenuity | — | ingenious",
+      "— | pioneers | pioneering",
+      "disruption | disruptors | disruptive"
+    ]
+  },
+  "21.2": {
+    "instruction": "Look at C opposite. Match the shareholder questions (1-5) with the chief executive's answers (a-e).",
+    "lines": [
+      "1 'Would you be prepared if the company's executives were kidnapped when working abroad?'",
+      "2 'Do you approve of the government's initiative on preventing children under 16 from smoking?'",
+      "3 'What are you doing to protect the company's image in health issues generally?'",
+      "4 'Is there a risk of nationalization of the company's assets by foreign governments?'",
+      "5 'Are you sure that you have done everything to prevent damage to the company's reputation in extreme or unusual situations?'",
+      "Options:",
+      "a 'Yes, we are fully aware of our social responsibility in this area.'",
+      "b 'Protecting the image of any tobacco company is difficult, but we support, for example, the European Union's plans for stricter health warnings on cigarette packets. We know our image will suffer if we don't.'",
+      "c 'Yes, we have the best public relations firm in the business who know exactly what to do to prevent public relations disasters.'",
+      "d 'No, the trend now is for governments to sell state-owned assets in the tobacco industry, rather than buy them!'",
+      "e 'Yes, we have contingency plans to deal with that. A special crisis management team will meet to deal with the situation.'"
+    ],
+    "answerKey": [
+      "1 e 2 a 3 b 4 d 5 c"
+    ]
+  },
+  "23.2": {
+    "instruction": "Look at B opposite. Complete the gaps (1-7) with expressions from B. Use some expressions more than once.",
+    "lines": [
+      "a Physical evidence: A service can't be experienced before it is delivered. This means that choosing to use a service can be perceived as a risky business because you are buying something (1) _____. This uncertainty can be reduced by helping customers to 'see' what they are buying. Facilities such as a clean, tidy reception area can help to reassure them.",
+      "b People: Anyone who comes into (2) _____ with your customers will make an impression, and that can have a profound effect, positive or negative, on customer satisfaction. It is essential that all employees who work with customers are the right kind of people for the job. They must be highly informed and (3) _____, be appropriately trained, and have the right (4) _____ in dealing with customers. The level of after-sales (5) _____ and advice provided by a business is one way of adding value to what you offer, and can give you an important edge over your competitors.",
+      "c Process: The (6) _____ of giving a service, and the behaviour of those who deliver it, are crucial to customer satisfaction. Issues such as waiting times, the information given to customers and (7) _____ staff are all vital to keep customers happy. Customers are not interested in the details of how your business runs. What matters to them is that the business works for them."
+    ],
+    "answerKey": [
+      "1 intangible",
+      "2 contact",
+      "3 motivated",
+      "4 attitude",
+      "5 service",
+      "6 process",
+      "7 helpful"
+    ]
+  },
+  "26.3": {
+    "instruction": "Use expressions, and expressions grammatically related to them, from C opposite to complete the text.",
+    "lines": [
+      "Google Analytics now makes the features that experts demand easy to use for everyone. Gain rich insights into your website (1) _____, with Advanced Segmentation, Custom Reporting, Motion Charts and more.",
+      "Learn more about where your (2) _____ come from and how they (3) _____ with your site.",
+      "You'll get the information that you need to write better ads, strengthen your marketing initiatives and (4) _____ create higher-converting websites.",
+      "You can now use your Google Analytics login to access Website Optimiser. Find out which page designs, headlines and graphics (5) _____ the most visitors."
+    ],
+    "answerKey": [
+      "1 traffic",
+      "2 visitors",
+      "3 interact",
+      "4 conversion",
+      "5 convert"
+    ]
+  },
+  "30.2": {
+    "instruction": "Complete the article with these expressions from A and B opposite. Use one expression twice.",
+    "lines": [
+      "Expressions: captive plants · integrated · just-in-time · process · suppliers · warehouse",
+      "When Western businesspeople first went to Japan, they discovered the interlocking relationships between companies and their (1) _____, often funded or owned by a common umbrella organization, the Keiretsu.",
+      "These company partnerships were quite natural, and as the geniuses at Toyota carried out decades of warfare on waste in every part and (2) _____ of their business, what could be more wasteful than supplies on (3) _____ shelves for eventual use?",
+      "Out of Japan came (4) _____ supplies, nerve-racking for traditional Western factory managers. It is still exciting to see less than an hour's supply of car seats stored in a Japanese auto plant, already stacked to match the colour of the cars that are on the production line.",
+      "Behind the handshake between need and supply was something more than (5) _____ computer systems. When Japanese auto companies started manufacturing in Britain, they trained some local UK suppliers to their rigorous needs. But the vital components were made in new (6) _____ built by their usual Japanese (7) _____ close to the British plant."
+    ],
+    "answerKey": [
+      "1 suppliers",
+      "2 process",
+      "3 warehouse",
+      "4 just-in-time",
+      "5 integrated",
+      "6 captive plants",
+      "7 suppliers"
+    ]
+  },
+  "31.3": {
+    "instruction": "Look at C opposite. Then use the words below to complete the article.",
+    "lines": [
+      "Words: dismantle · disposal · recycle · refurbishment · remanufacturing · waste",
+      "XEROX EQUIPMENT RECOVERY",
+      "Xerox was a pioneer in the (1) _____ of retired copying equipment into new products for sale to customers. As part of the company's (2) _____ initiative, Xerox established a customer-product take-back process.",
+      "The initiative included designing new products with (3) _____ in mind and creating a remanufacture and parts reuse production capability and marketing effort.",
+      "Taking back end-of-life equipment relieved the customer of the cost of (4) _____. Xerox received equipment that had been in use and could study the implications and impacts of earlier design and production decisions.",
+      "Xerox designers also received the insights they needed to make their products easier to (5) _____, refurbish and (6) _____. Solutions to the end-of-life consideration have to be built in during front-end design and production."
+    ],
+    "answerKey": [
+      "1 refurbishment",
+      "2 waste",
+      "3 remanufacturing",
+      "4 disposal",
+      "5 dismantle",
+      "6 recycle"
+    ]
+  },
+  "34.2": {
+    "instruction": "Complete the table of adjective and noun forms from C opposite.",
+    "lines": [
+      "Adjective | Noun",
+      "attractive | _____",
+      "_____ | interactivity",
+      "user-friendly | _____",
+      "sticky | _____"
+    ],
+    "answerKey": [
+      "Adjective | Noun",
+      "attractive | attractiveness",
+      "interactive | interactivity",
+      "user-friendly | user-friendliness",
+      "sticky | stickiness"
+    ]
+  },
+  "34.3": {
+    "instruction": "Replace the numbered expressions in this dialogue between two company managers with appropriate forms of expressions from C opposite and the table in 34.2 above.",
+    "lines": [
+      "Amar: People say that our website isn't very attractive.",
+      "Britt: I know. We must do something about it. The number of (1) different visitors is relatively high, but (2) overall number of visits to the site is very low, and so is the number of (3) pages visited.",
+      "Amar: Another problem is that the site is not (4) one where visitors stay a long time.",
+      "Britt: Yes, and people say it's not very (5) easy to use.",
+      "Amar: Yes, and we must find ways of (6) making more profit from it.",
+      "Britt: Yes, we must find ways of making sure that we come near the top of the (7) list when people search on the internet for the names of the types of products that we sell.",
+      "Amar: Yes, time to change the (8) firm that takes care of our website, I think.",
+      "Britt: Right!"
+    ],
+    "answerKey": [
+      "1 unique users",
+      "2 traffic",
+      "3 page views",
+      "4 sticky",
+      "5 user-friendly",
+      "6 generating revenue",
+      "7 rankings",
+      "8 website management company"
+    ]
+  },
+  "35.3": {
+    "instruction": "Look at C opposite. Read the article and answer the questions.",
+    "lines": [
+      "The World Community Grid (WCG) is a virtual supercomputer, created by millions of home computers worldwide. It is tackling problems from childhood brain cancer to AIDS, water purification to more efficient solar power. Now, the grid is helping to find a cure for Ebola.",
+      "And anyone can take part by signing up and creating an account for their PC or mobile phone, choosing projects and downloading the relevant software.",
+      "Stanley Litow, president of the IBM International Foundation, was part of the team who came up with the WCG concept 10 years ago. \"When it was launched at IBM, it was very new technology. Even now, when people donate power on their computer, they're surprised it's possible. The technology only works if there are massive numbers of people involved. There are now more than three million devices involved, and 700,000 people donating processing power.\"",
+      "Whenever a computer is dormant, it will start running research. This means that scientists searching for cures, who are faced with millions of compounds — one of which may be the key to disabling a disease — can accelerate their research. It would take years to examine each compound in a laboratory. Computer modelling accelerates this process by identifying the most likely compounds for lab testing. This either requires access to a supercomputer — which can cost a million pounds, a sum that's inconceivable to underfunded research teams — or they can partner with the World Community Grid virtual supercomputer.",
+      "1 In which general areas does WCG undertake research?",
+      "2 What form does crowdsourcing take?"
+    ],
+    "answerKey": [
+      "1 cancer, AIDS, water purification, solar power",
+      "2 People donate processing time on their computers to perform very complex calculations."
+    ]
+  },
+  "37.3": {
+    "instruction": "Complete the article with words and expressions from C opposite. (Some occur more than once.)",
+    "lines": [
+      "Meet the crowdfunding consultants: 'We live or die by success'",
+      "Last year, Iris Anson was looking at ways to get funding to grow her shoe manufacturer, Solely Original. \"To me it was all very new,\" she says. \"I was looking at lots of different ways, including (1) _____. Obviously a (2) _____ was out of the question because we're just too young.\"",
+      "After attending a workshop on alternative funding, Anson enlisted the help of adviser Paul Grant, who guided her through the process of raising £70,000 on a Crowdcube campaign in December.",
+      "(3) _____ is an increasingly common route for startups and small businesses to raise capital. They can opt for equity crowdfunding (Crowdcube's model) where (4) _____ make capital investment in exchange for a (5) _____ in the business. The other main (6) _____ model, used by Kickstarter and Crowdfunder, is (7) _____ where (8) _____ are offered a range of (9) _____ by how much they invest.",
+      "Crowdcube alone has raised more than £21m for organizations through its platform since it launched. \"Crowdfunding consultancy has a number of different aspects to it,\" says Tim Wright, who runs crowdfunding management consultancy Twintangibles. The consultancy runs workshops for small businesses that provide an introduction to (10) _____ — \"the practicalities of building and executing a campaign\"."
+    ],
+    "answerKey": [
+      "1 crowdfunding",
+      "2 bank loan",
+      "3 Crowdfunding",
+      "4 backers",
+      "5 stake",
+      "6 crowdfunding",
+      "7 rewards-based",
+      "8 backers",
+      "9 rewards",
+      "10 crowdfunding"
+    ]
+  },
+  "39.2": {
+    "instruction": "Complete the crossword with the correct form of words from A, B, C and D opposite.",
+    "lines": [
+      "Across",
+      "3 and 7 down one of the three key financial statements (6, 3, 4, 7)",
+      "6 what you get for lending money (8)",
+      "8 what you normally get if you own shares (9)",
+      "10 another of the three key financial statements: _____ statement (8)",
+      "12 Final information about a company's performance is found in the _____ report and accounts. (4)",
+      "14 the third of the key financial statements (7, 5)",
+      "15 information about the first part of the year (7, 7)",
+      "Down",
+      "1 the executive in charge of money: chief _____ _____ (7, 7)",
+      "2 If you think a company's shares are cheaper than they should be, they are _____. (11)",
+      "3 results that are not final (7)",
+      "4 the adjective from finance (9)",
+      "5 the owner of bonds (10)",
+      "7 see 3 across",
+      "9 abbreviation for 1 down (3)",
+      "11 people and institutions that lend money (7)",
+      "13 money borrowed from a bank is a _____."
+    ],
+    "answerKey": [
+      "Across",
+      "3 profit and loss",
+      "6 interest",
+      "8 dividends",
+      "10 cashflow",
+      "12 full",
+      "14 balance sheet",
+      "15 interim results",
+      "Down",
+      "1 finance officer",
+      "2 undervalued",
+      "3 prelims",
+      "4 financial",
+      "5 bondholder",
+      "7 account",
+      "9 CFO",
+      "11 lenders",
+      "13 loan"
+    ]
+  },
+  "41.1": {
+    "instruction": "Complete the assets table for a UK company with expressions from A opposite and the relevant figures (£ millions), using the information below.",
+    "lines": [
+      "• Paradigm has goodwill — in the form of hundreds of satisfied customers — worth an estimated £30 million. This is its only intangible asset.",
+      "• It has investments of £12 million in other companies.",
+      "• It has raw materials, unfinished goods and finished goods together worth £7 million.",
+      "• It owns equipment and machinery with a book value of £18 million.",
+      "• It owns land with a book value of £62 million.",
+      "• The company has £22 million in its accounts at the bank.",
+      "• The company owns offices and factories with a book value of £188 million.",
+      "• Various people and organizations, including customers, owe £15 million.",
+      "ASSETS (£ millions): (a) _____ £22 · (b) _____ £(c) · Stocks £7 · (d) _____ £(e) · (f) _____ £(g) · Equipment and machinery £18 · (h) _____ £(i) · (j) _____ £(k)."
+    ],
+    "answerKey": [
+      "a Cash",
+      "b Securities",
+      "c 12",
+      "d Debtors",
+      "e 15",
+      "f Buildings",
+      "g 188",
+      "h Land",
+      "i 62",
+      "j Goodwill",
+      "k 30"
+    ]
+  },
+  "42.1": {
+    "instruction": "This is the other half of the balance sheet in Unit 41. Complete the liabilities and shareholders' equity table with expressions from A and B opposite and the relevant figures (£ millions).",
+    "lines": [
+      "• Paradigm has a bank loan of £40 million to be repaid in five years.",
+      "• It has issued £200 million worth of shares.",
+      "• It has issued bonds for £60 million that it will have to repay in seven years.",
+      "• It has retained earnings of £21 million.",
+      "• It has to pay £7 million in interest on its bank borrowing and bonds.",
+      "• It owes £10 million in tax.",
+      "• It owes £12 million to suppliers and others.",
+      "• On one of its bank accounts, Paradigm has spent £4 million more than it had in the account.",
+      "LIABILITIES & SHAREHOLDERS' EQUITY (£ millions): (a) _____ £(b) · Creditors £12 · (c) _____ £7 · (d) _____ £(e) · Bank loan repayable in five years £(f) · (g) _____ £60 · (h) _____ £(i) · (j) _____ £(k)."
+    ],
+    "answerKey": [
+      "a Overdraft",
+      "b 4",
+      "c Interest payable",
+      "d Tax payable",
+      "e 10",
+      "f 40",
+      "g Bonds repayable in seven years",
+      "h Shareholders' equity",
+      "i 200",
+      "j Retained earnings",
+      "k 21"
+    ]
+  },
+  "44.1": {
+    "instruction": "Complete the extract with these expressions from A opposite. Use one of the expressions twice.",
+    "lines": [
+      "Expressions: amortization and depreciation · cashflow · EBITDA · net income",
+      "Sequoia has received investor inquiries as to why our cashflow has been so much better than reported net income.",
+      "This is partly accounted for by non-cash factors such as (1) _____.",
+      "If we look at Sequoia's (2) _____, our excellent (3) _____ is understandable.",
+      "Our (4) _____ in the quarter was $93,000, but our (5) _____ was $253,000 for the same period, or $160,000 higher."
+    ],
+    "answerKey": [
+      "1 amortization and depreciation",
+      "2 net income",
+      "3 EBITDA",
+      "4 cashflow",
+      "5 EBITDA"
+    ]
+  },
+  "45.1": {
+    "instruction": "Complete the crossword with the correct form of words from A, B and C opposite.",
+    "lines": [
+      "Across",
+      "2 see 12 across",
+      "6 The number of a company's shares in existence is the number _____. (11)",
+      "7 the share price divided by the profit 'belonging' to that share (2, 5)",
+      "8 A company may keep these for a rainy day. (8, 8)",
+      "10 Some profits are _____ to shareholders, some not. (11)",
+      "12 and 2 what many investors want companies to do (8, 11, 5)",
+      "13 occasions when one company buys another, or the companies bought (12)",
+      "14 abbreviation relating to profit per share (3)",
+      "15 and 9 down choice that a company makes hoping to become more profitable (9, 8)",
+      "Down",
+      "1 and 3 companies' profitability in relation to what investors have put in (7, 2, 10)",
+      "4 If a company doesn't keep all the profit from a particular period, there's a _____. (8, 6)",
+      "5 describing shares that increase in value (6)",
+      "8 an abbreviation relating to what you get back (3)",
+      "11 describing shares that produce good dividends (6)"
+    ],
+    "answerKey": [
+      "Across",
+      "2 shareholder value",
+      "6 outstanding",
+      "7 PE ratio",
+      "8 retained earnings",
+      "10 distributed",
+      "12 maximize",
+      "13 acquisitions",
+      "14 EPS",
+      "15 strategic",
+      "Down",
+      "1 returns",
+      "3 on investment",
+      "4 dividend payout",
+      "5 growth",
+      "8 ROI",
+      "9 decision",
+      "11 income"
+    ]
+  },
+  "46.1": {
+    "instruction": "Complete the article with these expressions from A opposite. Use two of the expressions twice.",
+    "lines": [
+      "Expressions: auditor rotation · auditors · collapsed · cooking the books · fraud · irregularities · overstated · regulator · transparency · understated",
+      "US audit regulator imposes record fine",
+      "A US audit (1) _____ has fined (2) _____ Heath Berwick (HB) a record $9.5 million for unreliable audit reports. The claim centred around HB's auditing of US agricultural products firm Mataymeats, which (3) _____ last year.",
+      "Its financial reports were found to contain accounting (4) _____ and misleading financial statements — its accountants had been (5) _____, with external auditors HB failing to spot the (6) _____. Values of its land assets in Argentina had been (7) _____ over a long period, and costs relating to the Mataymeats wholesale operations were hugely (8) _____.",
+      "Investors in the bankrupt company are now suing Mataymeats' directors for (9) _____. A spokesman for HB said that the conduct described by the (10) _____ was \"not part of HB's culture\" and \"did not represent the professionalism for which HB is known throughout the auditing industry\". He added that those involved had since left the firm.",
+      "HB audited Mataymeats throughout the company's 40-year history. The case will no doubt intensify calls for obligatory (11) _____. Relationships between businesses and their auditors often become too cosy, and a regular change of auditor would hopefully lead to more (12) _____ for investors."
+    ],
+    "answerKey": [
+      "1 regulator",
+      "2 auditors",
+      "3 collapsed",
+      "4 irregularities",
+      "5 cooking the books",
+      "6 irregularities",
+      "7 overstated",
+      "8 understated",
+      "9 fraud",
+      "10 regulator",
+      "11 auditor rotation",
+      "12 transparency"
+    ]
+  },
+  "47.1": {
+    "instruction": "Match these headlines (1-9) with the issues that they relate to (a-i) in A opposite.",
+    "lines": [
+      "1 Shares in biggest one-day rise for 10 years",
+      "2 Average house price now €300,000",
+      "3 Jobless at lowest for 12 years",
+      "4 CONSUMERS IN RUSH TO MALLS",
+      "5 Dollar falls to 15-year low against yen",
+      "6 Average pay rises 3 per cent — gas, electricity fall",
+      "7 TRADE GAP WIDENS BY RECORD £500 MILLION",
+      "8 Government borrowing rises to unprecedented levels",
+      "9 Consumers and firms hit by price jump shock",
+      "Options:",
+      "a the jobs market",
+      "b disposable incomes",
+      "c retail sales / consumer spending",
+      "d the property or housing market",
+      "e inflation",
+      "f financial markets",
+      "g the trade balance",
+      "h exchange rate",
+      "i government spending"
+    ],
+    "answerKey": [
+      "1 f 2 d 3 a 4 c 5 h 6 b 7 g 8 i 9 e"
+    ]
+  },
+  "48.1": {
+    "instruction": "Match the two parts of these sentences containing expressions from A opposite.",
+    "lines": [
+      "1 During the real estate",
+      "2 One striking difference between the current crisis and recent financial",
+      "3 Students and factory workers were putting much of their savings into stocks, threatening to create a speculative",
+      "4 The bursting of the housing",
+      "5 No-proof loans fed the mortgage",
+      "6 When Hong Kong's property",
+      "7 Yubari continued building tourist sites even after the collapse of Japan's economic",
+      "Options:",
+      "a bubble because buyers listed incomes much higher than what they really earned.",
+      "b bubble also represents a period of lost wealth, even for people who keep their homes.",
+      "c bubble burst, revenue was slashed and the government incurred a budget deficit of HK$32 billion.",
+      "d bubble, as the nation tried to spend its way to recovery.",
+      "e bubble that could end in a damaging and politically explosive crash.",
+      "f bubble, lenders and mortgage brokers sometimes encouraged homeowners to borrow more based on inflated home values.",
+      "g bubbles is that this time it is the developing world that is best positioned to weather the current storm."
+    ],
+    "answerKey": [
+      "1 f 2 g 3 e 4 b 5 a 6 c 7 d"
+    ]
+  },
+  "49.3": {
+    "instruction": "Match the ideas (1-5) in the article with the points (a-c) in C opposite.",
+    "lines": [
+      "CSR: MORE THAN PUBLIC RELATIONS",
+      "(1) Global greenhouse gas emissions continue to rise. (2) Disease wreaks havoc across entire continents. A host of seemingly intractable issues confront governments around the world, who are sometimes unable to effect positive changes.",
+      "With the emergence of companies as some of the most powerful institutions for innovation and social change, more (3) shareholders, regulators, customers and corporate partners are increasingly interested in understanding the impact of these organizations' regular activities upon the community and its natural resources.",
+      "With the world's largest 800 non-financial companies accounting for as much economic output as the world's poorest 144 countries, the importance of these organizations in addressing (4) trade imbalances and income inequality is key.",
+      "In public opinion surveys, consumers admit they prefer to buy products and services from companies they feel are socially responsible (72 per cent), and that they sell the shares of companies that are not (27 per cent). Challenging the notion that companies' only responsibility is to make a profit, executives are increasingly seeking ways to combine (5) economic gain with social well-being in ways that will produce more customer loyalty, better relationships with regulators, and many other advantages. CSR practices may, in fact, prove pivotal to the success of a company.",
+      "Options:",
+      "a Social and environmental issues",
+      "b Climate change / global challenges",
+      "c Combining profit with social well-being"
+    ],
+    "answerKey": [
+      "1 b 2 a 3 a 4 a 5 c"
+    ]
+  },
+  "51.1": {
+    "instruction": "Complete the table with words from A, B and C opposite.",
+    "lines": [
+      "Noun | Verb | Adjective",
+      "carcinogen | — | _____",
+      "discharge | _____ | —",
+      "disposal | _____ | —",
+      "environment | — | _____",
+      "pollution | pollute | _____",
+      "recycling | _____ | _____"
+    ],
+    "answerKey": [
+      "Noun | Verb | Adjective",
+      "carcinogen | — | carcinogenic",
+      "discharge | discharge | —",
+      "disposal | dispose (of) | —",
+      "environment | — | environmental",
+      "pollution | pollute | polluting / pollutant",
+      "recycling | recycle | recycled / recyclable"
+    ]
+  },
+  "52.1": {
+    "instruction": "Complete the article, using expressions from A opposite. Use some expressions more than once.",
+    "lines": [
+      "NATIONS MUST 'ACT NOW' ON CLIMATE CHANGE",
+      "Countries must begin adapting to the effects of climate change as a matter of urgency or face serious effects from (1) _____, a leading industry group warned on Thursday.",
+      "Water and sewage infrastructure, the electricity network and transport were all at risk from the effects of (2) _____ gases, including droughts, floods and severe (3) _____, said the Institution of Mechanical Engineers, an international body for the engineering industry.",
+      "It urged governments around the world to face up to the challenge of adapting to the effects of climate change, rather than putting all their efforts into cutting (4) _____.",
+      "Environmental groups have been reluctant in the past to support the cause of adaptation in developed countries, out of concern that it would be seen as a fallback option that would remove the need for them to cut greenhouse gas (5) _____."
+    ],
+    "answerKey": [
+      "1 global warming",
+      "2 greenhouse",
+      "3 storms",
+      "4 emissions",
+      "5 emissions"
+    ]
+  },
+  "52.2": {
+    "instruction": "Relate the numbered expressions to nouns in B, C and D opposite.",
+    "lines": [
+      "1 I'm trying to reduce mine by taking the train more and flying less.",
+      "2 They are already much higher than predicted ten years ago.",
+      "3 Critics say that these agreements are useless while coal is still being used as a fuel.",
+      "4 This is very expensive, but removing carbon from the atmosphere can be done. (2 expressions)",
+      "5 It needed to be replaced by a stricter agreement, limiting emissions even further.",
+      "6 Land Rover has a scheme for these, whereby the emissions during a car's first 40,000 miles are compensated for by projects reducing the use of burning wood as fuel in East Africa.",
+      "7 Companies can trade these so that some companies emit more carbon dioxide and some less, but the overall level is the same."
+    ],
+    "answerKey": [
+      "1 my carbon footprint",
+      "2 Carbon levels",
+      "3 climate treaties",
+      "4 Carbon capture / Carbon sequestration",
+      "5 The Kyoto Protocol",
+      "6 carbon offsets",
+      "7 carbon credits"
+    ]
+  },
+  "53.2": {
+    "instruction": "Complete the table with words from C opposite.",
+    "lines": [
+      "Verb | Noun",
+      "remunerate | _____",
+      "compensate | _____",
+      "reward | _____",
+      "incentivize | _____",
+      "pay out | _____",
+      "pay off | _____",
+      "bail out | _____"
+    ],
+    "answerKey": [
+      "Verb | Noun",
+      "remunerate | remuneration",
+      "compensate | compensation",
+      "reward | reward",
+      "incentivize | incentive",
+      "pay out | payout",
+      "pay off | payoff",
+      "bail out | bailout"
+    ]
+  },
+  "53.3": {
+    "instruction": "Now replace the underlined expressions in the sentences with appropriate forms of expressions from the table in 53.2 above.",
+    "lines": [
+      "1 In these, such as the ones in 2008, governments have to lend vast amounts of money to the banks to prevent them from collapsing.",
+      "2 The average CEO in the US is now paid 500 times more than the average employee, so this is very controversial. (2 expressions)",
+      "3 Everyone agrees that executives should have these as motivation to produce good results, but when they are given bonuses just for average performance, there is anger.",
+      "4 There is also anger when executives leave their organizations following poor performance, but they receive huge ones even so. (2 expressions)"
+    ],
+    "answerKey": [
+      "1 bailouts",
+      "2 compensation, remuneration",
+      "3 incentives",
+      "4 payoffs, payouts"
+    ]
+  },
+  "59.1": {
+    "instruction": "Match these issues from A opposite with the newspaper headlines. Match some headlines with more than one issue.",
+    "lines": [
+      "Issues: depletion of natural resources · environmental damage · short-term profit · sustainability · renewable energy",
+      "1 SAHARA SOLAR PANEL HOPES",
+      "2 BOOKS AND NEWSPAPERS 'DO NOT DEPLETE' FORESTS",
+      "3 SHAREHOLDERS LOOK AT ONE-YEAR HORIZON",
+      "4 CHEMICALS FROM PLANT FOUND IN RIVER 'WILL NEVER DISAPPEAR'"
+    ],
+    "answerKey": [
+      "1 renewable energy",
+      "2 depletion of natural resources, sustainability, environmental damage",
+      "3 short-term profit",
+      "4 environmental damage"
+    ]
+  },
+  "63.2": {
+    "instruction": "Look at B opposite. Then look at the email below. In some of the lines (1-11), there is one extra unnecessary word; other lines are correct. Write the extra word, or \"correct\" if the line has no error.",
+    "lines": [
+      "From: ramesh.patel@googlemail.com",
+      "To: hr@abc.net.au",
+      "1 Hello. I have visited your company's website and like the look of what you do! I am writing",
+      "2 specifically with a reference to the section on your website about working for your organization.",
+      "3 Would you have an openings for someone with my background?",
+      "4 As the attached my CV relates, I have a Master's degree in Journalism from New York",
+      "5 University, and I have worked for above three years for Star TV, based at their Mumbai office,",
+      "6 where I was an assistant to news reporters. I would now like to be relocate to Australia, and",
+      "7 hopefully become a news reporter myself.",
+      "8 I will be in Australia next month on the vacation and available for a discussion — I would be happy",
+      "9 to visit your office in Sydney at my own on expense — I believe I have a lot to offer a company",
+      "10 such as the yours.",
+      "11 Looking forward to about hearing from you.",
+      "Best regards, Ramesh Patel"
+    ],
+    "answerKey": [
+      "1 correct",
+      "2 a",
+      "3 an",
+      "4 my",
+      "5 above",
+      "6 be",
+      "7 correct",
+      "8 the",
+      "9 on",
+      "10 the",
+      "11 about"
+    ]
+  },
+  "26.1": {
+    "instruction": "Use expressions from A and B opposite to complete these statements by people working for different organizations. You can use some expressions more than once.",
+    "lines": [
+      "1 'I work for a food products company. We make a powder that can be added to hot milk to make a nutritious drink. It is used to make two different products and sold under two different names - to mothers who feed it to their babies and to old people who drink it to get important vitamins. This is the basis of our _____. Of course, these are two entirely different _____.",
+      "2 'We sell car insurance. We calculate the premiums using applicants' postcodes because this tells us about the areas our customers live in and their _____. We are great believers in _____.",
+      "3 'I work for a political party. When we knock on people's doors and ask them to vote for us, we never try to persuade people who are hostile to us. We concentrate on those who are favourable to us in some way, even if they haven't voted for us before. This allows us to target our resources better.'",
+      "4 'I work on health campaigns to discourage people from smoking. One of the most important _____ is young people from 12 to 18. We want to discourage them from taking up smoking in the first place.'"
+    ],
+    "answerKey": [
+      "1 segmentation, segments",
+      "2 social class, demographic segmentation",
+      "3 behavioural segmentation",
+      "4 target groups"
+    ]
+  },
+  "47.2": {
+    "instruction": "Use correct forms of expressions from C opposite to complete these sentences.",
+    "lines": [
+      "1 Britain's economy for most of the 'Blair decade', growing by 3 or 4 per cent per year.",
+      "2 The Central Bank raised interest rates, a move aimed at reducing the risk of _____ _____ in an economy that is growing at more than 11 per cent per year.",
+      "3 The president said he is concerned but believes the market will find a _____ _____ without substantial government intervention, and will not go into a recession.",
+      "4 Government spending went well beyond sustainable levels during the boom and this threatened _____.",
+      "5 The economy had a sudden reversal and experienced a severe _____ _____ following growth of 8 per cent the previous year.",
+      "6 In the gold industry, cycles last an average of ten years."
+    ],
+    "answerKey": [
+      "1 recovery",
+      "2 prosperity",
+      "3 peak",
+      "4 trough",
+      "5 contraction",
+      "6 expansion"
+    ]
+  },
+  "51.3": {
+    "instruction": "Complete these extracts with appropriate forms of expressions from B and C opposite.",
+    "lines": [
+      "1 Illegal _____ _____ around the world robs US companies of millions of dollars a year in lost sales, according to a study by the American Forest & Paper Association.",
+      "2 Haiti has begun importing wood directly from Delaware because extreme _____ has eliminated 95 per cent of its trees.",
+      "3 _____ _____ _____ in deep waters is putting at risk the least sustainable of all fish stocks ? their numbers are declining rapidly.",
+      "4 The Chinese government has set itself ambitious targets for producing a significant proportion of its energy needs from _____ sources.",
+      "5 Critics call the ads _____, a thin attempt to make companies' activities more eco-conscious than they are.",
+      "What steps have been taken in your area to help the environment? What else should be done?"
+    ],
+    "answerKey": [
+      "1 logging",
+      "2 deforestation",
+      "3 Overfishing",
+      "4 renewable",
+      "5 greenwash"
+    ]
+  },
+  "22.1": {
+    "instruction": "Match these situations for the different companies below with the types of risk a-f in A opposite.",
+    "lines": [
+      "Options:",
+      "(a) economic",
+      "(b) financial",
+      "(c) human",
+      "(d) regulatory",
+      "(e) environmental",
+      "(f) reputational",
+      "1 The government tells housebuilders that houses will have to be better able to resist fire.",
+      "2 A retailer sees reports that activity across the economy as a whole might decrease.",
+      "3 A waste recycling plant fears that poisonous chemicals will leak into nearby rivers.",
+      "4 A travel company's cruise ship is involved in a collision and lots of people see this on TV.",
+      "5 A power company finds that workers have been falsifying safety reports.",
+      "6 Shares in a car company fall when sales of its new models are disappointing."
+    ],
+    "answerKey": [
+      "1 d 2 a 3 e",
+      "4 f 5 c 6 b"
+    ]
+  },
+  "7.2": {
+    "choiceOptions": {
+      "a": "Spot and recruit the raw talent",
+      "b": "Induction",
+      "c": "Training and development",
+      "d": "Performance assessment",
+      "e": "Performance improvement interventions",
+      "f": "Culture or fit interventions",
+      "g": "Succession planning",
+      "h": "Compensation for contribution"
+    }
+  },
+  "62.1": {
+    "choiceOptions": {
+      "a": "Be visible, proactive and friendly",
+      "b": "Not sure what to talk about?",
+      "c": "Create a dialogue",
+      "d": "Manage the business cards",
+      "e": "Follow up with people",
+      "f": "Be a resource",
+      "g": "Be adaptable",
+      "h": "Have fun!"
+    }
+  }
+}

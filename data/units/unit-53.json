@@ -1,0 +1,654 @@
+{
+  "unit": 53,
+  "category": "Corporate Responsibility",
+  "title": "Corporate governance",
+  "bookTheoryPage": 114,
+  "bookExercisePage": 115,
+  "pdfPages": [
+    115,
+    116
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Board organization",
+      "paragraphs": [
+        "Corporate governance is the way a company is organized and managed at the highest level. This can have a critical influence on the company's performance.",
+        "A company's board of directors or corporate board includes the following board members:",
+        "• executive directors, the chief executive officer (CEO) and other senior managers such as the finance director.",
+        "• non-executive directors, non-execs or independent board members — outsiders with relevant management experience who are invited to sit on the board, bringing their expertise and an external view. Large investors in a company like pension funds may also have seats on the board so that they can influence how the company is run.",
+        "In some countries such as Germany, there are two boards. Above the management board is a more senior supervisory board, some of whose members are not shareholders. These boards are a company's governance bodies.",
+        "Commentators talk about the quality of a company's stewardship — the way that it is guided, managed and protected.",
+        "In the banking crisis of 2007-9, there were complaints that banks' board members had not been active enough in questioning the actions of banks' CEOs, actions that led to the collapse of their institutions."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Separation of roles",
+      "paragraphs": [
+        "Another key issue in corporate governance is whether the most senior job in a company should be split into two or not. Should the roles of chairman or chairwoman and chief executive officer be held by one person, or should there be a separation of roles?",
+        "Some people say that these two functions should be separated in order to avoid concentrating too much power in one person's hands. Supporters of combining the two roles, however, say that this gives the company stronger leadership."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Rewards for success (and failure)",
+      "paragraphs": [
+        "Executive pay — or, more formally, executive remuneration or compensation — has become an increasingly sensitive issue. Top executives are rewarded for success in the form of high salaries and share options (BrE) or stock options (AmE) — the chance to buy shares in the company cheaply. Executives say in their defence that share options are one of the incentives that can make them perform better. Company boards may appoint a remuneration committee to make decisions in this area. Remuneration consultants are brought in to advise on remuneration packages for senior managers.",
+        "Executives may also be seen as being 'rewarded' for failure, with high payouts or payoffs when they leave the company following poor performance.",
+        "And there is increasing anger about the senior managers of banks receiving bonuses — extra payments — when their institutions have had to be bailed out — rescued — by governments. Following the banking crisis of 2007-9, senior bankers especially have been described, informally, as fat cats, implying that they do not deserve their continued high salaries and bonuses following the damage they have done to the institutions that they lead."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u53-v01",
+      "term": "bail (someone) out",
+      "section": "C",
+      "inIndex": true,
+      "definition": "To rescue",
+      "context": "And there is increasing anger about the senior managers of banks receiving bonuses — extra payments — when their institutions have had to be bailed out — rescued — by governments."
+    },
+    {
+      "id": "u53-v02",
+      "term": "board member",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "A company's board of directors or corporate board includes the following board members:"
+    },
+    {
+      "id": "u53-v03",
+      "term": "board of directors",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "A company's board of directors or corporate board includes the following board members:"
+    },
+    {
+      "id": "u53-v04",
+      "term": "bonus",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Extra payment",
+      "context": "And there is increasing anger about the senior managers of banks receiving bonuses — extra payments — when their institutions have had to be bailed out — rescued — by governments."
+    },
+    {
+      "id": "u53-v05",
+      "term": "CEO (chief executive officer)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• executive directors, the chief executive officer (CEO) and other senior managers such as the finance director."
+    },
+    {
+      "id": "u53-v06",
+      "term": "chairman",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Should the roles of chairman or chairwoman and chief executive officer be held by one person, or should there be a separation of roles?"
+    },
+    {
+      "id": "u53-v07",
+      "term": "chairwoman",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Should the roles of chairman or chairwoman and chief executive officer be held by one person, or should there be a separation of roles?"
+    },
+    {
+      "id": "u53-v08",
+      "term": "chief executive officer (CEO)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• executive directors, the chief executive officer (CEO) and other senior managers such as the finance director."
+    },
+    {
+      "id": "u53-v09",
+      "term": "corporate board",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "A company's board of directors or corporate board includes the following board members:"
+    },
+    {
+      "id": "u53-v10",
+      "term": "corporate collapse",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u53-v11",
+      "term": "corporate governance",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The way a company is organized and managed at the highest level",
+      "context": "Corporate governance is the way a company is organized and managed at the highest level."
+    },
+    {
+      "id": "u53-v12",
+      "term": "fat cat",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Following the banking crisis of 2007-9, senior bankers especially have been described, informally, as fat cats, implying that they do not deserve their continued high salaries and bonuses following the damage they have done to the institutions that they lead."
+    },
+    {
+      "id": "u53-v13",
+      "term": "good corporate governance",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u53-v14",
+      "term": "governance body",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These boards are a company's governance bodies."
+    },
+    {
+      "id": "u53-v15",
+      "term": "incentive",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Executives say in their defence that share options are one of the incentives that can make them perform better."
+    },
+    {
+      "id": "u53-v16",
+      "term": "independent board member",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Outsider with relevant management experience who is invited to sit on the board, bringing their expertise and an external view",
+      "context": "• non-executive directors, non-execs or independent board members — outsiders with relevant management experience who are invited to sit on the board, bringing their expertise and an external view."
+    },
+    {
+      "id": "u53-v17",
+      "term": "leadership",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Supporters of combining the two roles, however, say that this gives the company stronger leadership."
+    },
+    {
+      "id": "u53-v18",
+      "term": "management board",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Above the management board is a more senior supervisory board, some of whose members are not shareholders."
+    },
+    {
+      "id": "u53-v19",
+      "term": "non-exec",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• non-executive directors, non-execs or independent board members — outsiders with relevant management experience who are invited to sit on the board, bringing their expertise and an external view."
+    },
+    {
+      "id": "u53-v20",
+      "term": "non-executive director",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• non-executive directors, non-execs or independent board members — outsiders with relevant management experience who are invited to sit on the board, bringing their expertise and an external view."
+    },
+    {
+      "id": "u53-v21",
+      "term": "payoff",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Executives may also be seen as being 'rewarded' for failure, with high payouts or payoffs when they leave the company following poor performance."
+    },
+    {
+      "id": "u53-v22",
+      "term": "payout",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Executives may also be seen as being 'rewarded' for failure, with high payouts or payoffs when they leave the company following poor performance."
+    },
+    {
+      "id": "u53-v23",
+      "term": "remuneration",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Executive pay — or, more formally, executive remuneration or compensation — has become an increasingly sensitive issue."
+    },
+    {
+      "id": "u53-v24",
+      "term": "remuneration committee",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Company boards may appoint a remuneration committee to make decisions in this area."
+    },
+    {
+      "id": "u53-v25",
+      "term": "remuneration consultant",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Remuneration consultants are brought in to advise on remuneration packages for senior managers."
+    },
+    {
+      "id": "u53-v26",
+      "term": "remuneration package",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Remuneration consultants are brought in to advise on remuneration packages for senior managers."
+    },
+    {
+      "id": "u53-v27",
+      "term": "reward (v)",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Top executives are rewarded for success in the form of high salaries and share options (BrE) or stock options (AmE) — the chance to buy shares in the company cheaply."
+    },
+    {
+      "id": "u53-v28",
+      "term": "seat on the board",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Large investors in a company like pension funds may also have seats on the board so that they can influence how the company is run."
+    },
+    {
+      "id": "u53-v29",
+      "term": "separation of roles",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Should the roles of chairman or chairwoman and chief executive officer be held by one person, or should there be a separation of roles?"
+    },
+    {
+      "id": "u53-v30",
+      "term": "share option",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The chance to buy shares in the company cheaply",
+      "context": "Top executives are rewarded for success in the form of high salaries and share options (BrE) or stock options (AmE) — the chance to buy shares in the company cheaply."
+    },
+    {
+      "id": "u53-v31",
+      "term": "stewardship",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The way that it is guided, managed and protected",
+      "context": "Commentators talk about the quality of a company's stewardship — the way that it is guided, managed and protected."
+    },
+    {
+      "id": "u53-v32",
+      "term": "stock option",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The chance to buy shares in the company cheaply",
+      "context": "Top executives are rewarded for success in the form of high salaries and share options (BrE) or stock options (AmE) — the chance to buy shares in the company cheaply."
+    },
+    {
+      "id": "u53-v33",
+      "term": "supervisory board",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Above the management board is a more senior supervisory board, some of whose members are not shareholders."
+    },
+    {
+      "id": "u53-v37",
+      "term": "executive directors",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• executive directors, the chief executive officer (CEO) and other senior managers such as the finance director."
+    },
+    {
+      "id": "u53-v40",
+      "term": "non-executive directors, non-execs",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• non-executive directors, non-execs or independent board members — outsiders with relevant management experience who are invited to sit on the board, bringing their expertise and an external view."
+    },
+    {
+      "id": "u53-v41",
+      "term": "independent board members",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Outsiders with relevant management experience who are invited to sit on the board, bringing their expertise and an external view",
+      "context": "• non-executive directors, non-execs or independent board members — outsiders with relevant management experience who are invited to sit on the board, bringing their expertise and an external view."
+    },
+    {
+      "id": "u53-v42",
+      "term": "seats on the board",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Large investors in a company like pension funds may also have seats on the board so that they can influence how the company is run."
+    },
+    {
+      "id": "u53-v43",
+      "term": "governance bodies",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "These boards are a company's governance bodies."
+    },
+    {
+      "id": "u53-v44",
+      "term": "chairman or chairwoman",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Should the roles of chairman or chairwoman and chief executive officer be held by one person, or should there be a separation of roles?"
+    },
+    {
+      "id": "u53-v45",
+      "term": "Executive pay",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Executive remuneration or compensation",
+      "context": "Executive pay — or, more formally, executive remuneration or compensation — has become an increasingly sensitive issue."
+    },
+    {
+      "id": "u53-v46",
+      "term": "executive remuneration or compensation",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Executive pay — or, more formally, executive remuneration or compensation — has become an increasingly sensitive issue."
+    },
+    {
+      "id": "u53-v47",
+      "term": "rewarded",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Top executives are rewarded for success in the form of high salaries and share options (BrE) or stock options (AmE) — the chance to buy shares in the company cheaply."
+    },
+    {
+      "id": "u53-v48",
+      "term": "share options",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Top executives are rewarded for success in the form of high salaries and share options (BrE) or stock options (AmE) — the chance to buy shares in the company cheaply."
+    },
+    {
+      "id": "u53-v49",
+      "term": "stock options",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Top executives are rewarded for success in the form of high salaries and share options (BrE) or stock options (AmE) — the chance to buy shares in the company cheaply."
+    },
+    {
+      "id": "u53-v50",
+      "term": "incentives",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Executives say in their defence that share options are one of the incentives that can make them perform better."
+    },
+    {
+      "id": "u53-v51",
+      "term": "Remuneration consultants",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Specialists brought in to advise on remuneration packages for senior managers",
+      "context": "Remuneration consultants are brought in to advise on remuneration packages for senior managers."
+    },
+    {
+      "id": "u53-v52",
+      "term": "remuneration packages",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Remuneration consultants are brought in to advise on remuneration packages for senior managers."
+    },
+    {
+      "id": "u53-v53",
+      "term": "payouts or payoffs",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Executives may also be seen as being 'rewarded' for failure, with high payouts or payoffs when they leave the company following poor performance."
+    },
+    {
+      "id": "u53-v54",
+      "term": "bonuses",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Extra payments",
+      "context": "And there is increasing anger about the senior managers of banks receiving bonuses — extra payments — when their institutions have had to be bailed out — rescued — by governments."
+    },
+    {
+      "id": "u53-v55",
+      "term": "bailed out",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "And there is increasing anger about the senior managers of banks receiving bonuses — extra payments — when their institutions have had to be bailed out — rescued — by governments."
+    },
+    {
+      "id": "u53-v56",
+      "term": "fat cats",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Following the banking crisis of 2007-9, senior bankers especially have been described, informally, as fat cats, implying that they do not deserve their continued high salaries and bonuses following the damage they have done to the institutions that they lead."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "53.1",
+      "instruction": "Complete the sentences with appropriate forms of expressions from A and B opposite.",
+      "lines": [
+        "1 Under Terry Semel's _____, Yahoo increased its revenue ninefold and more than tripled the number of employees to 12,000.",
+        "2 It's obligatory for corporations in Germany to separate _____ into a, more senior, _____ board (Aufsichtsrat) and a _____ board (Vorstand), with the requirement that a third of the members of the _____ are not shareholders.",
+        "3 The reform of the corporate _____ has three aims: the emphasis on _____ (non-executive directors); the focus on evaluating the activity of all board members; and the drive to separate the functions of chairman and CEO."
+      ],
+      "answerKey": [
+        "1 stewardship",
+        "2 governance bodies, supervisory, management, supervisory board",
+        "3 board, non-execs"
+      ]
+    },
+    {
+      "exerciseRef": "53.2",
+      "instruction": "Complete the table with words from C opposite.",
+      "lines": [
+        "Verb | Noun",
+        "remunerate | _____",
+        "compensate | _____",
+        "reward | _____",
+        "incentivize | _____",
+        "pay out | _____",
+        "pay off | _____",
+        "bail out | _____"
+      ],
+      "answerKey": [
+        "Verb | Noun",
+        "remunerate | remuneration",
+        "compensate | compensation",
+        "reward | reward",
+        "incentivize | incentive",
+        "pay out | payout",
+        "pay off | payoff",
+        "bail out | bailout"
+      ]
+    },
+    {
+      "exerciseRef": "53.3",
+      "instruction": "Now replace the underlined expressions in the sentences with appropriate forms of expressions from the table in 53.2 above.",
+      "lines": [
+        "1 In these, such as the ones in 2008, governments have to lend vast amounts of money to the banks to prevent them from collapsing.",
+        "2 The average CEO in the US is now paid 500 times more than the average employee, so this is very controversial. (2 expressions)",
+        "3 Everyone agrees that executives should have these as motivation to produce good results, but when they are given bonuses just for average performance, there is anger.",
+        "4 There is also anger when executives leave their organizations following poor performance, but they receive huge ones even so. (2 expressions)"
+      ],
+      "answerKey": [
+        "1 bailouts",
+        "2 compensation, remuneration",
+        "3 incentives",
+        "4 payoffs, payouts"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "53.1",
+      "instruction": "Complete the sentences with appropriate forms of expressions from A and B opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Under Terry Semel's _____, Yahoo increased its revenue ninefold and more than tripled the number of employees to 12,000.",
+          "kind": "word_bank",
+          "slots": [
+            "stewardship"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "It's obligatory for corporations in Germany to separate _____ into a, more senior, _____ board (Aufsichtsrat) and a _____ board (Vorstand), with the requirement that a third of the members of the _____ are not shareholders.",
+          "kind": "word_bank",
+          "slots": [
+            "governance bodies",
+            "supervisory",
+            "management",
+            "supervisory board"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The reform of the corporate _____ has three aims: the emphasis on _____ (non-executive directors); the focus on evaluating the activity of all board members; and the drive to separate the functions of chairman and CEO.",
+          "kind": "word_bank",
+          "slots": [
+            "board",
+            "non-execs"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "53.2",
+      "instruction": "Complete the table with words from C opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Complete the missing noun forms in the table.",
+          "kind": "table_fill",
+          "tableHeaders": [
+            "Verb",
+            "Noun"
+          ],
+          "tableRows": [
+            [
+              "remunerate",
+              "_____"
+            ],
+            [
+              "compensate",
+              "_____"
+            ],
+            [
+              "reward",
+              "_____"
+            ],
+            [
+              "incentivize",
+              "_____"
+            ],
+            [
+              "pay out",
+              "_____"
+            ],
+            [
+              "pay off",
+              "_____"
+            ],
+            [
+              "bail out",
+              "_____"
+            ]
+          ],
+          "slots": [
+            "remuneration",
+            "compensation",
+            "reward",
+            "incentive",
+            "payout",
+            "payoff",
+            "bailout"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "53.3",
+      "instruction": "Now replace the highlighted expressions in the sentences with appropriate forms of expressions from the table in 53.2 above.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "In **these**, such as the ones in 2008, governments have to lend vast amounts of money to the banks to prevent them from collapsing.",
+          "kind": "word_bank",
+          "slots": [
+            "bailouts"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "The average CEO in the US is now paid 500 times more than the average employee, so **this** is very controversial. (2 expressions)",
+          "kind": "word_bank",
+          "slots": [
+            "compensation"
+          ],
+          "acceptedAnswers": [
+            "compensation",
+            "remuneration"
+          ],
+          "displayAnswer": "compensation / remuneration"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Everyone agrees that executives should have **these** as motivation to produce good results, but when they are given bonuses just for average performance, there is anger.",
+          "kind": "word_bank",
+          "slots": [
+            "incentives"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "There is also anger when executives leave their organizations following poor performance, but they receive huge **ones** even so. (2 expressions)",
+          "kind": "word_bank",
+          "slots": [
+            "payoffs"
+          ],
+          "acceptedAnswers": [
+            "payoffs",
+            "payouts"
+          ],
+          "displayAnswer": "payoffs / payouts"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "What are the governance bodies of your company or one that you would like to work for?"
+  ],
+  "overToYouSampleAnswer": [
+    "I work for a German company that has a supervisory board, of whom a third are not shareholders, and an executive board responsible for the day-to-day running of the company."
+  ]
+}

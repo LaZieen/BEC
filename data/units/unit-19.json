@@ -1,0 +1,598 @@
+{
+  "unit": 19,
+  "category": "Competitive Strategy",
+  "title": "Key strategic issues",
+  "bookTheoryPage": 46,
+  "bookExercisePage": 47,
+  "pdfPages": [
+    47,
+    48
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Industries and their players",
+      "paragraphs": [
+        "In some industries, like steel or tyres, there are few companies: these industries are concentrated. These are industries with just a few key players (see Unit 17). Other industries are fragmented; for example, there are millions of restaurants worldwide, and even the largest chain, McDonald's, only has a market share of less than 1 per cent in terms of all restaurant meals served worldwide. Some industries have low entry barriers — anyone with a small amount of capital can open a restaurant.",
+        "If an industry has low entry barriers and is attractive because of its high potential profitability, there may be new entrants. This was the case for internet service providers a few years ago; a lot of companies offered this service at first.",
+        "Other industries, like steel, require massive investment in equipment, know-how, etc. Such investments are high entry barriers, and new entrants to the industry are rare."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Mergers and acquisitions (M&A)",
+      "paragraphs": [
+        "Some companies are very acquisitive — buying competitors in their industry or companies in other industries in a series of acquisitions or takeovers, which they may refer to as strategic acquisitions. Or a company may merge — combine as an equal — with another company of similar size.",
+        "A company may also own or buy its suppliers and customer companies in a situation or process of vertical integration.",
+        "The result of this may be an unwieldy conglomerate — a holding company with a large number of subsidiaries which may not be easy to manage profitably as a group."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Make or buy?",
+      "paragraphs": [
+        "Supporters of conglomerates pointed to portfolio theory — the idea that when demand for goods or services of one of the companies in the group was weak, it would be compensated by stronger demand for those of other companies in the group. This meant that overall profitability would be regular despite variations in profit from the different companies.",
+        "Recent strategic thinking, especially in the West, holds that conglomerates are not good. Many conglomerates have disposed of or divested their non-core businesses, selling them off in order to concentrate on their core business. This is related to the make or buy decision where companies decide whether to produce particular components or perform particular functions in-house or, on the other hand, to buy them in from an outside supplier (see Unit 32).",
+        "However, many conglomerates continue to exist. For example, in South Korea, there are chaebols. They were often started as family(-owned) businesses, where different members of the same family each owned and managed companies dealing with different parts of the industrial process in a situation of vertical integration (see above).",
+        "Note: The nouns relating to dispose and divest are disposal and divestment. They can be both countable and uncountable nouns. Compare divestment with investment."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u19-v01",
+      "term": "acquisition",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u19-v02",
+      "term": "acquisitive",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some companies are very acquisitive — buying competitors in their industry or companies in other industries in a series of acquisitions or takeovers, which they may refer to as strategic acquisitions."
+    },
+    {
+      "id": "u19-v03",
+      "term": "attractive",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "If an industry has low entry barriers and is attractive because of its high potential profitability, there may be new entrants."
+    },
+    {
+      "id": "u19-v04",
+      "term": "chaebol",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u19-v05",
+      "term": "concentrate on",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Many conglomerates have disposed of or divested their non-core businesses, selling them off in order to concentrate on their core business."
+    },
+    {
+      "id": "u19-v06",
+      "term": "concentrated",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "In some industries, like steel or tyres, there are few companies: these industries are concentrated."
+    },
+    {
+      "id": "u19-v07",
+      "term": "core business",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Many conglomerates have disposed of or divested their non-core businesses, selling them off in order to concentrate on their core business."
+    },
+    {
+      "id": "u19-v08",
+      "term": "disposal",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: The nouns relating to dispose and divest are disposal and divestment."
+    },
+    {
+      "id": "u19-v09",
+      "term": "dispose of",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u19-v10",
+      "term": "divest",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: The nouns relating to dispose and divest are disposal and divestment."
+    },
+    {
+      "id": "u19-v11",
+      "term": "divestment",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: The nouns relating to dispose and divest are disposal and divestment."
+    },
+    {
+      "id": "u19-v12",
+      "term": "entrant",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u19-v13",
+      "term": "family-owned businesses",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u19-v14",
+      "term": "fragmented",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Other industries are fragmented; for example, there are millions of restaurants worldwide, and even the largest chain, McDonald's, only has a market share of less than 1 per cent in terms of all restaurant meals served worldwide."
+    },
+    {
+      "id": "u19-v15",
+      "term": "high entry barriers",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Such investments are high entry barriers, and new entrants to the industry are rare."
+    },
+    {
+      "id": "u19-v16",
+      "term": "in-house",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is related to the make or buy decision where companies decide whether to produce particular components or perform particular functions in-house or, on the other hand, to buy them in from an outside supplier (see Unit 32)."
+    },
+    {
+      "id": "u19-v17",
+      "term": "key player",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u19-v18",
+      "term": "low entry barriers",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Anyone with a small amount of capital can open a restaurant",
+      "context": "Some industries have low entry barriers — anyone with a small amount of capital can open a restaurant."
+    },
+    {
+      "id": "u19-v19",
+      "term": "make or buy decision",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is related to the make or buy decision where companies decide whether to produce particular components or perform particular functions in-house or, on the other hand, to buy them in from an outside supplier (see Unit 32)."
+    },
+    {
+      "id": "u19-v20",
+      "term": "market share",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Other industries are fragmented; for example, there are millions of restaurants worldwide, and even the largest chain, McDonald's, only has a market share of less than 1 per cent in terms of all restaurant meals served worldwide."
+    },
+    {
+      "id": "u19-v21",
+      "term": "merge",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Combine as an equal",
+      "context": "Or a company may merge — combine as an equal — with another company of similar size."
+    },
+    {
+      "id": "u19-v22",
+      "term": "mergers and acquisitions",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u19-v23",
+      "term": "non-core business",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u19-v24",
+      "term": "portfolio theory",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Supporters of conglomerates pointed to portfolio theory — the idea that when demand for goods or services of one of the companies in the group was weak, it would be compensated by stronger demand for those of other companies in the group."
+    },
+    {
+      "id": "u19-v25",
+      "term": "profitability",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "If an industry has low entry barriers and is attractive because of its high potential profitability, there may be new entrants."
+    },
+    {
+      "id": "u19-v26",
+      "term": "strategic acquisition",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u19-v27",
+      "term": "subsidiary",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u19-v28",
+      "term": "takeover",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u19-v29",
+      "term": "unwieldy conglomerate",
+      "section": "B",
+      "inIndex": true,
+      "definition": "A holding company with a large number of subsidiaries which may not be easy to manage profitably as a group",
+      "context": "The result of this may be an unwieldy conglomerate — a holding company with a large number of subsidiaries which may not be easy to manage profitably as a group."
+    },
+    {
+      "id": "u19-v30",
+      "term": "vertical integration",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "A company may also own or buy its suppliers and customer companies in a situation or process of vertical integration."
+    },
+    {
+      "id": "u19-v31",
+      "term": "key players",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "These are industries with just a few key players (see Unit 17)."
+    },
+    {
+      "id": "u19-v32",
+      "term": "entrants",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "If an industry has low entry barriers and is attractive because of its high potential profitability, there may be new entrants."
+    },
+    {
+      "id": "u19-v33",
+      "term": "acquisitions or takeovers",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Some companies are very acquisitive — buying competitors in their industry or companies in other industries in a series of acquisitions or takeovers, which they may refer to as strategic acquisitions."
+    },
+    {
+      "id": "u19-v34",
+      "term": "strategic acquisitions",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Some companies are very acquisitive — buying competitors in their industry or companies in other industries in a series of acquisitions or takeovers, which they may refer to as strategic acquisitions."
+    },
+    {
+      "id": "u19-v37",
+      "term": "subsidiaries",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The result of this may be an unwieldy conglomerate — a holding company with a large number of subsidiaries which may not be easy to manage profitably as a group."
+    },
+    {
+      "id": "u19-v38",
+      "term": "disposed of or divested",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Many conglomerates have disposed of or divested their non-core businesses, selling them off in order to concentrate on their core business."
+    },
+    {
+      "id": "u19-v39",
+      "term": "non-core businesses",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Many conglomerates have disposed of or divested their non-core businesses, selling them off in order to concentrate on their core business."
+    },
+    {
+      "id": "u19-v40",
+      "term": "chaebols",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "For example, in South Korea, there are chaebols."
+    },
+    {
+      "id": "u19-v41",
+      "term": "family(-owned) businesses",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "They were often started as family(-owned) businesses, where different members of the same family each owned and managed companies dealing with different parts of the industrial process in a situation of vertical integration (see above)."
+    },
+    {
+      "id": "u19-v42",
+      "term": "dispose",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: The nouns relating to dispose and divest are disposal and divestment."
+    },
+    {
+      "id": "u19-v43",
+      "term": "investment",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Other industries, like steel, require massive investment in equipment, know-how, etc."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "19.1",
+      "instruction": "Complete the crossword with the correct form of words from A, B and C opposite.",
+      "lines": [
+        "Across",
+        "8 and 5 things that make it difficult to get into an industry (5, 8)",
+        "9 a type of large Korean group of companies (7)",
+        "11 when a company sells a business activity (10)",
+        "13 see 12 down",
+        "15 If an industry is difficult to get into, entry barriers are _____. (4)",
+        "17 a large group of different businesses (12)",
+        "Down",
+        "1 the idea used by believers in conglomerates (9, 6)",
+        "2 A large industry with not many companies is _____. (12)",
+        "3 When two companies join as equal partners, they _____. (5)",
+        "4 a company's most important business activity: its _____ business (4)",
+        "6 A company that buys lots of other companies is _____. (11)",
+        "7 A large industry with lots of small competitors is _____. (10)",
+        "10 A profitable industry that companies want to get into is _____. (10)",
+        "12 and 13 across when a company owns or buys its suppliers or customers (8, 11)",
+        "14 In a fragmented industry, each competitor only has a small market _____. (5)",
+        "16 If an industry is easy to get into, entry barriers are _____. (3)"
+      ],
+      "answerKey": [
+        "Across",
+        "5 barriers",
+        "8 entry",
+        "9 chaebol",
+        "11 divestment",
+        "13 integration",
+        "15 high",
+        "17 conglomerate",
+        "Down",
+        "1 portfolio theory",
+        "2 concentrated",
+        "3 merge",
+        "4 core",
+        "6 acquisitive",
+        "7 fragmented",
+        "10 attractive",
+        "12 vertical",
+        "14 share",
+        "16 low"
+      ]
+    },
+    {
+      "exerciseRef": "19.2",
+      "instruction": "An executive in a consumer goods company is talking. Complete what she says with expressions from A and B opposite.",
+      "lines": [
+        "We make a wide range of consumer goods. Over the years we have made a number of (1) _____, buying companies that fit in with our long-term plan of being the number one consumer goods company in Europe.",
+        "These (2) _____ (2 expressions) mean that we now own a large number of (3) _____, each with its own brands.",
+        "We have become an (4) _____, and all this is very difficult to manage. So we are now reducing the number of brands from 300 to 100, and getting each unit of the company to concentrate on our long-term goal — increased (5) _____, which means better results for our shareholders.",
+        "And our increased power will certainly dissuade new (6) _____ from coming into the industry, so our position will be further strengthened."
+      ],
+      "answerKey": [
+        "1 strategic acquisitions",
+        "2 acquisitions/takeovers",
+        "3 subsidiaries",
+        "4 unwieldy conglomerate",
+        "5 profitability",
+        "6 entrants"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "19.1",
+      "instruction": "Complete the crossword with the correct form of words from A, B and C opposite.",
+      "questions": [
+        {
+          "numberLabel": "A5",
+          "prompt": "Across 5 (with 8 across): things that make it difficult to get into an industry (5, 8) — entry _____",
+          "kind": "word_bank",
+          "slots": ["barriers"]
+        },
+        {
+          "numberLabel": "A8",
+          "prompt": "Across 8 (with 5 across): things that make it difficult to get into an industry (5, 8) — _____ barriers",
+          "kind": "word_bank",
+          "slots": ["entry"]
+        },
+        {
+          "numberLabel": "A9",
+          "prompt": "Across 9: a type of large Korean group of companies (7) — _____",
+          "kind": "word_bank",
+          "slots": ["chaebol"]
+        },
+        {
+          "numberLabel": "A11",
+          "prompt": "Across 11: when a company sells a business activity (10) — _____",
+          "kind": "word_bank",
+          "slots": ["divestment"]
+        },
+        {
+          "numberLabel": "A13",
+          "prompt": "Across 13 (see 12 down): when a company owns or buys its suppliers or customers (8, 11) — vertical _____",
+          "kind": "word_bank",
+          "slots": ["integration"]
+        },
+        {
+          "numberLabel": "A15",
+          "prompt": "Across 15: If an industry is difficult to get into, entry barriers are _____. (4)",
+          "kind": "word_bank",
+          "slots": ["high"]
+        },
+        {
+          "numberLabel": "A17",
+          "prompt": "Across 17: a large group of different businesses (12) — _____",
+          "kind": "word_bank",
+          "slots": ["conglomerate"]
+        },
+        {
+          "numberLabel": "D1",
+          "prompt": "Down 1: the idea used by believers in conglomerates (9, 6) — _____",
+          "kind": "word_bank",
+          "slots": ["portfolio theory"]
+        },
+        {
+          "numberLabel": "D2",
+          "prompt": "Down 2: A large industry with not many companies is _____. (12)",
+          "kind": "word_bank",
+          "slots": ["concentrated"]
+        },
+        {
+          "numberLabel": "D3",
+          "prompt": "Down 3: When two companies join as equal partners, they _____. (5)",
+          "kind": "word_bank",
+          "slots": ["merge"]
+        },
+        {
+          "numberLabel": "D4",
+          "prompt": "Down 4: a company's most important business activity: its _____ business (4)",
+          "kind": "word_bank",
+          "slots": ["core"]
+        },
+        {
+          "numberLabel": "D6",
+          "prompt": "Down 6: A company that buys lots of other companies is _____. (11)",
+          "kind": "word_bank",
+          "slots": ["acquisitive"]
+        },
+        {
+          "numberLabel": "D7",
+          "prompt": "Down 7: A large industry with lots of small competitors is _____. (10)",
+          "kind": "word_bank",
+          "slots": ["fragmented"]
+        },
+        {
+          "numberLabel": "D10",
+          "prompt": "Down 10: A profitable industry that companies want to get into is _____. (10)",
+          "kind": "word_bank",
+          "slots": ["attractive"]
+        },
+        {
+          "numberLabel": "D12",
+          "prompt": "Down 12 (with 13 across): when a company owns or buys its suppliers or customers (8, 11) — _____ integration",
+          "kind": "word_bank",
+          "slots": ["vertical"]
+        },
+        {
+          "numberLabel": "D14",
+          "prompt": "Down 14: In a fragmented industry, each competitor only has a small market _____. (5)",
+          "kind": "word_bank",
+          "slots": ["share"]
+        },
+        {
+          "numberLabel": "D16",
+          "prompt": "Down 16: If an industry is easy to get into, entry barriers are _____. (3)",
+          "kind": "word_bank",
+          "slots": ["low"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "19.2",
+      "instruction": "An executive in a consumer goods company is talking. Complete what she says with expressions from A and B opposite.",
+      "contextPassage": "We make a wide range of consumer goods. Over the years we have made a number of (1) _____, buying companies that fit in with our long-term plan of being the number one consumer goods company in Europe. These (2) _____ (2 expressions) mean that we now own a large number of (3) _____, each with its own brands. We have become an (4) _____, and all this is very difficult to manage. So we are now reducing the number of brands from 300 to 100, and getting each unit of the company to concentrate on our long-term goal — increased (5) _____, which means better results for our shareholders. And our increased power will certainly dissuade new (6) _____ from coming into the industry, so our position will be further strengthened.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Over the years we have made a number of _____, buying companies that fit in with our long-term plan of being the number one consumer goods company in Europe.",
+          "kind": "word_bank",
+          "slots": ["strategic acquisitions"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "These _____ (2 possible expressions) mean that we now own a large number of subsidiaries, each with its own brands.",
+          "kind": "word_bank",
+          "slots": ["acquisitions"],
+          "displayAnswer": "acquisitions / takeovers",
+          "acceptedAnswers": ["acquisitions", "takeovers"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "These acquisitions mean that we now own a large number of _____, each with its own brands.",
+          "kind": "word_bank",
+          "slots": ["subsidiaries"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "We have become an _____, and all this is very difficult to manage.",
+          "kind": "word_bank",
+          "slots": ["unwieldy conglomerate"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "So we are now reducing the number of brands from 300 to 100, and getting each unit of the company to concentrate on our long-term goal — increased _____, which means better results for our shareholders.",
+          "kind": "word_bank",
+          "slots": ["profitability"]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "And our increased power will certainly dissuade new _____ from coming into the industry, so our position will be further strengthened.",
+          "kind": "word_bank",
+          "slots": ["entrants"]
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Think of a recent merger or takeover. What benefits were claimed for it at the time? Have they materialized?"
+  ],
+  "overToYouSampleAnswer": [
+    "Daimler merged with Chrysler so that Daimler would have better access to the US car market and Chrysler to the European market. They planned to develop models together, reduce costs, etc. But the cultural differences between the two companies were too great and the merger fell apart."
+  ]
+}

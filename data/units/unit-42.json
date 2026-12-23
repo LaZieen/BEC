@@ -1,0 +1,422 @@
+{
+  "unit": 42,
+  "category": "Company Finance",
+  "title": "Balance sheet 2",
+  "bookTheoryPage": 92,
+  "bookExercisePage": 93,
+  "pdfPages": [
+    93,
+    94
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Liabilities",
+      "paragraphs": [
+        "A company's liabilities — everything it owes — are its debts to suppliers, lenders, bondholders, the tax authorities, etc.",
+        "1 Current liabilities are debts that have to be paid within a year, for example:",
+        "• creditors — money owed to suppliers, etc.",
+        "• overdrafts — when the company spends more money than it has in its bank accounts",
+        "• interest payments that have to be paid in the short term",
+        "• tax payable — money owed to the tax authorities",
+        "2 Long-term liabilities are debts that have to be paid further into the future, for example long-term bank loans and bonds.",
+        "Note: BrE: creditors; AmE: accounts payable or payables"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Shareholders' equity",
+      "paragraphs": [
+        "When you deduct a company's liabilities from its assets — everything it owns — you are left with shareholders' equity, owners' equity or shareholders' funds. (The last of these is used particularly in UK company accounts.) In theory, this is what would be left for shareholders if the business stopped operating, paid all its debts, obtained everything that was owed to it, sold all the buildings and equipment that it owns, etc. Shareholders' equity as shown in a company's accounts includes:",
+        "• the capital that shareholders have invested",
+        "• the profits that have not been paid out in dividends to shareholders over the years, but that have been kept by the company as reserves or retained earnings (see Unit 40)."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u42-v01",
+      "term": "assets",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Everything a company owns",
+      "context": "When you deduct a company's liabilities from its assets — everything it owns — you are left with shareholders' equity, owners' equity or shareholders' funds."
+    },
+    {
+      "id": "u42-v02",
+      "term": "balance sheet",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u42-v03",
+      "term": "current liabilities",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Debts that have to be paid within a year",
+      "context": "1 Current liabilities are debts that have to be paid within a year, for example:"
+    },
+    {
+      "id": "u42-v04",
+      "term": "dividend",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u42-v05",
+      "term": "interest payment",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u42-v06",
+      "term": "liabilities",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Everything it owes",
+      "context": "A company's liabilities — everything it owes — are its debts to suppliers, lenders, bondholders, the tax authorities, etc."
+    },
+    {
+      "id": "u42-v07",
+      "term": "long-term bonds",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "2 Long-term liabilities are debts that have to be paid further into the future, for example long-term bank loans and bonds."
+    },
+    {
+      "id": "u42-v08",
+      "term": "long-term bank loans",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "2 Long-term liabilities are debts that have to be paid further into the future, for example long-term bank loans and bonds."
+    },
+    {
+      "id": "u42-v09",
+      "term": "long-term liabilities",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Debts that have to be paid further into the future, for example long-term bank loans and bonds",
+      "context": "2 Long-term liabilities are debts that have to be paid further into the future, for example long-term bank loans and bonds."
+    },
+    {
+      "id": "u42-v10",
+      "term": "overdraft",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u42-v11",
+      "term": "owners' equity",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "When you deduct a company's liabilities from its assets — everything it owns — you are left with shareholders' equity, owners' equity or shareholders' funds."
+    },
+    {
+      "id": "u42-v12",
+      "term": "reserves",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• the profits that have not been paid out in dividends to shareholders over the years, but that have been kept by the company as reserves or retained earnings (see Unit 40)."
+    },
+    {
+      "id": "u42-v13",
+      "term": "retained earnings",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• the profits that have not been paid out in dividends to shareholders over the years, but that have been kept by the company as reserves or retained earnings (see Unit 40)."
+    },
+    {
+      "id": "u42-v14",
+      "term": "shareholders' equity",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "When you deduct a company's liabilities from its assets — everything it owns — you are left with shareholders' equity, owners' equity or shareholders' funds."
+    },
+    {
+      "id": "u42-v15",
+      "term": "shareholders' funds",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "When you deduct a company's liabilities from its assets — everything it owns — you are left with shareholders' equity, owners' equity or shareholders' funds."
+    },
+    {
+      "id": "u42-v16",
+      "term": "tax payable",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Money owed to the tax authorities",
+      "context": "• tax payable — money owed to the tax authorities"
+    },
+    {
+      "id": "u42-v17",
+      "term": "creditors",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Money owed to suppliers, etc",
+      "context": "• creditors — money owed to suppliers, etc."
+    },
+    {
+      "id": "u42-v18",
+      "term": "overdrafts",
+      "section": "A",
+      "inIndex": false,
+      "definition": "When the company spends more money than it has in its bank accounts",
+      "context": "• overdrafts — when the company spends more money than it has in its bank accounts"
+    },
+    {
+      "id": "u42-v19",
+      "term": "interest payments",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• interest payments that have to be paid in the short term"
+    },
+    {
+      "id": "u42-v21",
+      "term": "bank loans",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "2 Long-term liabilities are debts that have to be paid further into the future, for example long-term bank loans and bonds."
+    },
+    {
+      "id": "u42-v22",
+      "term": "bonds",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "2 Long-term liabilities are debts that have to be paid further into the future, for example long-term bank loans and bonds."
+    },
+    {
+      "id": "u42-v23",
+      "term": "accounts payable or payables",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: BrE: creditors; AmE: accounts payable or payables"
+    },
+    {
+      "id": "u42-v24",
+      "term": "assets",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Everything it owns",
+      "context": "When you deduct a company's liabilities from its assets — everything it owns — you are left with shareholders' equity, owners' equity or shareholders' funds."
+    },
+    {
+      "id": "u42-v25",
+      "term": "dividends",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "• the profits that have not been paid out in dividends to shareholders over the years, but that have been kept by the company as reserves or retained earnings (see Unit 40)."
+    },
+    {
+      "id": "u42-v26",
+      "term": "reserves or retained earnings",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "• the profits that have not been paid out in dividends to shareholders over the years, but that have been kept by the company as reserves or retained earnings (see Unit 40)."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "42.1",
+      "instruction": "This is the other half of the balance sheet in Unit 41. Complete the liabilities and shareholders' equity table with expressions from A and B opposite and the relevant figures (£ millions), using the information below.",
+      "lines": [
+        "• Paradigm has a bank loan of £40 million to be repaid in five years.",
+        "• It has issued £200 million worth of shares.",
+        "• It has issued bonds for £60 million that it will have to repay in seven years.",
+        "• It has retained earnings of £21 million.",
+        "• It has to pay £7 million in interest on its bank borrowing and bonds.",
+        "• It owes £10 million in tax.",
+        "• It owes £12 million to suppliers and others.",
+        "• On one of its bank accounts, Paradigm has spent £4 million more than it had in the account.",
+        "LIABILITIES & SHAREHOLDERS' EQUITY (£ millions): (a) _____ £(b) · Creditors £12 · (c) _____ £7 · (d) _____ £(e) · Total current liabilities £33 · Bank loan repayable in five years £(f) · (g) _____ £60 · Total long-term liabilities £100 · (h) _____ £(i) · (j) _____ £(k) · Shareholders' funds £221 · TOTAL LIABILITIES PLUS SHAREHOLDERS' FUNDS £354."
+      ],
+      "answerKey": [
+        "a Overdraft",
+        "b 4",
+        "c Interest payable",
+        "d Tax payable",
+        "e 10",
+        "f 40",
+        "g Bonds repayable in seven years",
+        "h Shareholders' equity",
+        "i 200",
+        "j Retained earnings",
+        "k 21"
+      ]
+    },
+    {
+      "exerciseRef": "42.2",
+      "instruction": "Using the information in B opposite and in the table in 42.1 above, decide if these statements about Paradigm's liabilities are true or false.",
+      "lines": [
+        "1 The item for creditors includes debts that will have to be paid relatively soon.",
+        "2 Overdrafts are a form of short-term loan.",
+        "3 In the coming year, Paradigm will have to pay more tax than it pays out in interest on its loans.",
+        "4 The figure of £12 million for creditors relates to money that it paid out to them in the previous period.",
+        "5 Shareholders' equity of £200 million is the current value of Paradigm's shares held by shareholders.",
+        "6 Retained earnings is the total of all the dividends that have been paid out to shareholders over the years."
+      ],
+      "answerKey": [
+        "1 true",
+        "2 true",
+        "3 true",
+        "4 false",
+        "5 false",
+        "6 false"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "42.1",
+      "instruction": "This is the other half of the balance sheet in Unit 41. Complete the liabilities and shareholders' equity table with expressions from A and B opposite and the relevant figures (£ millions).",
+      "contextPassage": "• Paradigm has a bank loan of £40 million to be repaid in five years.\n• It has issued £200 million worth of shares.\n• It has issued bonds for £60 million that it will have to repay in seven years.\n• It has retained earnings of £21 million.\n• It has to pay £7 million in interest on its bank borrowing and bonds.\n• It owes £10 million in tax.\n• It owes £12 million to suppliers and others.\n• On one of its bank accounts, Paradigm has spent £4 million more than it had in the account.\n\nLIABILITIES & SHAREHOLDERS' EQUITY (£ millions):\nCurrent liabilities: (a) _____ (b) | Creditors 12 | (c) _____ 7 | (d) _____ (e) | Total current liabilities: 33\nLong-term liabilities: Bank loan repayable in five years (f) | (g) _____ 60 | Total long-term liabilities: 100\nShareholders' funds: (h) _____ (i) | (j) _____ (k) | Total shareholders' funds: 221\nTOTAL LIABILITIES PLUS SHAREHOLDERS' FUNDS: 354",
+      "questions": [
+        {
+          "numberLabel": "a",
+          "prompt": "Current liabilities — (a) _____ (spent £4 million more than it had in one bank account)",
+          "kind": "word_bank",
+          "slots": ["Overdraft"]
+        },
+        {
+          "numberLabel": "b",
+          "prompt": "Current liabilities — Overdraft: £_____ million",
+          "kind": "word_bank",
+          "slots": ["4"]
+        },
+        {
+          "numberLabel": "c",
+          "prompt": "Current liabilities — (c) _____: £7 million (interest on bank borrowing and bonds)",
+          "kind": "word_bank",
+          "slots": ["Interest payable"]
+        },
+        {
+          "numberLabel": "d",
+          "prompt": "Current liabilities — (d) _____ (owes £10 million in tax)",
+          "kind": "word_bank",
+          "slots": ["Tax payable"]
+        },
+        {
+          "numberLabel": "e",
+          "prompt": "Current liabilities — Tax payable: £_____ million",
+          "kind": "word_bank",
+          "slots": ["10"]
+        },
+        {
+          "numberLabel": "f",
+          "prompt": "Long-term liabilities — Bank loan repayable in five years: £_____ million",
+          "kind": "word_bank",
+          "slots": ["40"]
+        },
+        {
+          "numberLabel": "g",
+          "prompt": "Long-term liabilities — (g) _____: £60 million",
+          "kind": "word_bank",
+          "slots": ["Bonds repayable in seven years"]
+        },
+        {
+          "numberLabel": "h",
+          "prompt": "Shareholders' funds — (h) _____ (£200 million worth of shares issued)",
+          "kind": "word_bank",
+          "slots": ["Shareholders' equity"]
+        },
+        {
+          "numberLabel": "i",
+          "prompt": "Shareholders' funds — Shareholders' equity: £_____ million",
+          "kind": "word_bank",
+          "slots": ["200"]
+        },
+        {
+          "numberLabel": "j",
+          "prompt": "Shareholders' funds — (j) _____ (profits kept by the company of £21 million)",
+          "kind": "word_bank",
+          "slots": ["Retained earnings"]
+        },
+        {
+          "numberLabel": "k",
+          "prompt": "Shareholders' funds — Retained earnings: £_____ million",
+          "kind": "word_bank",
+          "slots": ["21"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "42.2",
+      "instruction": "Using the information in B opposite and in the table in 42.1 above, decide if these statements about Paradigm's liabilities are true or false.",
+      "sharedChoices": [
+        { "label": "True", "value": "true" },
+        { "label": "False", "value": "false" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "The item for creditors includes debts that will have to be paid relatively soon.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Overdrafts are a form of short-term loan.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "In the coming year, Paradigm will have to pay more tax than it pays out in interest on its loans.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The figure of £12 million for creditors relates to money that it paid out to them in the previous period.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Shareholders' equity of £200 million is the current value of Paradigm's shares held by shareholders.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Retained earnings is the total of all the dividends that have been paid out to shareholders over the years.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "When a company goes bankrupt, i.e. goes out of business, what are its usual liabilities?"
+  ],
+  "overToYouSampleAnswer": [
+    "When a company goes out of business, it usually has liabilities in the form of money owed to suppliers, lenders, the tax authorities, and in some cases employees' unpaid salaries."
+  ]
+}

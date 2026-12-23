@@ -1,0 +1,523 @@
+{
+  "unit": 37,
+  "category": "The Internet and Its Uses",
+  "title": "The sharing economy",
+  "bookTheoryPage": 82,
+  "bookExercisePage": 83,
+  "pdfPages": [
+    83,
+    84
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "The Uberisation process",
+      "paragraphs": [
+        "Uber offers transport by car.",
+        "Users enter details into the Uber smartphone app, and the nearest driver arrives to pick them up and drops them at their destination. Drivers provide their own cars.",
+        "Apps allow the same business model — way to make money — to be used for a particular activity all over the world, and this is sometimes referred to as Uberisation. For example, Deliveroo provides deliveries from restaurants with workers using their own motorcycles or bicycles. Companies like this, and the people working for them, rely heavily on mobile apps — specific software on smartphones.",
+        "Users pay the company directly and providers receive payment by smartphone, with the company taking its commission, a percentage of the price paid by the user. There are similar platforms for hairdressing, house cleaning, building work and so on.",
+        "People driving for Uber or making deliveries for Deliveroo are said to be participating in what is informally known as the gig economy — part of the wider picture of increasing use of self-employed contractors, rather than permanent employees, for many tasks."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Disruption",
+      "paragraphs": [
+        "Some say that working for companies like Uber gives them flexibility to arrange the hours they work as they wish. Others think that the companies are avoiding employment laws, for example on the minimum wage, and that their workers should have the benefits of employees, such as sick pay and holiday pay. They say that there should be more regulation.",
+        "This is one of the outcomes of the disruption of traditional industries. Some commentators talk about the sharing economy, where people can 'share' their assets such as cars or houses. The internet has changed the relationship between providers and users, thanks to feedback from users and providers giving reviews of each other. Providers and users with 'bad behaviour' can be eliminated in this way."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Crowdfunding",
+      "paragraphs": [
+        "One form of disruption is crowdfunding. Many new business ideas were traditionally funded — financed — by bank loans. Crowdfunding on the internet allows entrepreneurs — people who start new companies, or startups — to appeal directly to backers, who put money directly into projects that interest them. For example, Kickstarter is a site that invites people to invest in creative projects such as independent films or music. Some are equity-based, where backers have a stake in the business and get a share of any profits, and some are rewards-based, where backers get particular fixed rewards — benefits — decided in advance."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u37-v01",
+      "term": "backer",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u37-v02",
+      "term": "bank loan",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u37-v03",
+      "term": "benefits",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Others think that the companies are avoiding employment laws, for example on the minimum wage, and that their workers should have the benefits of employees, such as sick pay and holiday pay."
+    },
+    {
+      "id": "u37-v04",
+      "term": "business model",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Way to make money",
+      "context": "Apps allow the same business model — way to make money — to be used for a particular activity all over the world, and this is sometimes referred to as Uberisation."
+    },
+    {
+      "id": "u37-v05",
+      "term": "commission",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Users pay the company directly and providers receive payment by smartphone, with the company taking its commission, a percentage of the price paid by the user."
+    },
+    {
+      "id": "u37-v06",
+      "term": "creative project",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u37-v07",
+      "term": "disruption",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is one of the outcomes of the disruption of traditional industries."
+    },
+    {
+      "id": "u37-v08",
+      "term": "entrepreneur",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u37-v09",
+      "term": "equity-based",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some are equity-based, where backers have a stake in the business and get a share of any profits, and some are rewards-based, where backers get particular fixed rewards — benefits — decided in advance."
+    },
+    {
+      "id": "u37-v10",
+      "term": "feedback",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The internet has changed the relationship between providers and users, thanks to feedback from users and providers giving reviews of each other."
+    },
+    {
+      "id": "u37-v11",
+      "term": "flexibility",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some say that working for companies like Uber gives them flexibility to arrange the hours they work as they wish."
+    },
+    {
+      "id": "u37-v12",
+      "term": "fund",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u37-v13",
+      "term": "gig economy",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Part of the wider picture of increasing use of self-employed contractors, rather than permanent employees, for many tasks",
+      "context": "People driving for Uber or making deliveries for Deliveroo are said to be participating in what is informally known as the gig economy — part of the wider picture of increasing use of self-employed contractors, rather than permanent employees, for many tasks."
+    },
+    {
+      "id": "u37-v14",
+      "term": "minimum wage",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Others think that the companies are avoiding employment laws, for example on the minimum wage, and that their workers should have the benefits of employees, such as sick pay and holiday pay."
+    },
+    {
+      "id": "u37-v15",
+      "term": "mobile app",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u37-v16",
+      "term": "review",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u37-v17",
+      "term": "reward (n)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u37-v18",
+      "term": "rewards-based",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some are equity-based, where backers have a stake in the business and get a share of any profits, and some are rewards-based, where backers get particular fixed rewards — benefits — decided in advance."
+    },
+    {
+      "id": "u37-v19",
+      "term": "self-employed contractor",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u37-v20",
+      "term": "sharing economy",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some commentators talk about the sharing economy, where people can 'share' their assets such as cars or houses."
+    },
+    {
+      "id": "u37-v21",
+      "term": "smartphone app",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Users enter details into the Uber smartphone app, and the nearest driver arrives to pick them up and drops them at their destination."
+    },
+    {
+      "id": "u37-v22",
+      "term": "stake",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some are equity-based, where backers have a stake in the business and get a share of any profits, and some are rewards-based, where backers get particular fixed rewards — benefits — decided in advance."
+    },
+    {
+      "id": "u37-v23",
+      "term": "start-up",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u37-v24",
+      "term": "Uberisation",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Apps allow the same business model — way to make money — to be used for a particular activity all over the world, and this is sometimes referred to as Uberisation."
+    },
+    {
+      "id": "u37-v31",
+      "term": "regulation",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "They say that there should be more regulation."
+    },
+    {
+      "id": "u37-v32",
+      "term": "reviews",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The internet has changed the relationship between providers and users, thanks to feedback from users and providers giving reviews of each other."
+    },
+    {
+      "id": "u37-v33",
+      "term": "Crowdfunding",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "One form of disruption is crowdfunding."
+    },
+    {
+      "id": "u37-v34",
+      "term": "funded",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Financed",
+      "context": "Many new business ideas were traditionally funded — financed — by bank loans."
+    },
+    {
+      "id": "u37-v36",
+      "term": "entrepreneurs",
+      "section": "C",
+      "inIndex": false,
+      "definition": "People who start new companies, or startups",
+      "context": "Crowdfunding on the internet allows entrepreneurs — people who start new companies, or startups — to appeal directly to backers, who put money directly into projects that interest them."
+    },
+    {
+      "id": "u37-v37",
+      "term": "startups",
+      "section": "C",
+      "inIndex": false,
+      "definition": "New companies",
+      "context": "Crowdfunding on the internet allows entrepreneurs — people who start new companies, or startups — to appeal directly to backers, who put money directly into projects that interest them."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "37.1",
+      "instruction": "Use appropriate forms of words and expressions from A opposite to complete the sentences.",
+      "lines": [
+        "1 In the _____, no one has a full-time job any more. They've got gigs — a bunch of different projects, consultancies, and part-time bits and pieces.",
+        "2 The website takes a _____ of up to 25 per cent of the apartment's rent.",
+        "3 \"Free isn't a viable _____,\" he said, noting that by charging sellers, the ratio of completed transactions jumped from 10 per cent to 50 per cent.",
+        "4 The _____ is normally someone who has agreed to do a piece of work, but is to be left free to choose their own method of doing it.",
+        "5 Smartphones and _____ have been around for several years, but they have really exploded in popularity these last few years.",
+        "6 Legal services, which so far have largely resisted technology, may be next in line for _____."
+      ],
+      "answerKey": [
+        "1 gig economy",
+        "2 commission",
+        "3 business model",
+        "4 self-employed contractor",
+        "5 smartphone apps",
+        "6 Uberisation"
+      ]
+    },
+    {
+      "exerciseRef": "37.2",
+      "instruction": "Match these examples with words and expressions from B opposite.",
+      "lines": [
+        "1 You can make a fortune by renting out the parking space on the drive in front of your house.",
+        "2 Customers give stars and write comments about how good the driver and the car were.",
+        "3 The government is introducing new rules to control how ride-hailing companies operate.",
+        "4 Local employment law specifies that no one should earn less than 29 pesos per hour.",
+        "5 I like working for Deliveroo because I can choose my own hours — I don't work on Tuesdays.",
+        "6 In the UK, traditional bookshops are no longer the usual places to go to browse and buy books.",
+        "7 We get paid even if we're off ill for a couple of days, and we get free seminars on how to increase our income."
+      ],
+      "answerKey": [
+        "1 sharing economy",
+        "2 review, feedback",
+        "3 regulation",
+        "4 minimum wage",
+        "5 flexibility",
+        "6 disruption",
+        "7 benefits"
+      ]
+    },
+    {
+      "exerciseRef": "37.3",
+      "instruction": "Complete the article with words and expressions from C opposite. (Some occur more than once.)",
+      "lines": [
+        "Meet the crowdfunding consultants: 'We live or die by success'",
+        "Last year, Iris Anson was looking at ways to get funding to grow her shoe manufacturer, Solely Original. \"To me it was all very new,\" she says. \"I was looking at lots of different ways, including (1) _____. Obviously a (2) _____ was out of the question because we're just too young.\"",
+        "After attending a workshop on alternative funding, Anson enlisted the help of adviser Paul Grant, who guided her through the process of raising £70,000 on a Crowdcube campaign in December.",
+        "(3) _____ is an increasingly common route for startups and small businesses to raise capital. They can opt for equity crowdfunding (Crowdcube's model) where (4) _____ make capital investment in exchange for a (5) _____ in the business. The other main (6) _____ model, used by Kickstarter and Crowdfunder, is (7) _____ where (8) _____ are offered a range of (9) _____ by how much they invest.",
+        "Crowdcube alone has raised more than £21m for organizations through its platform since it launched. \"Crowdfunding consultancy has a number of different aspects to it,\" says Tim Wright, who runs crowdfunding management consultancy Twintangibles. The consultancy runs workshops for small businesses that provide an introduction to (10) _____ — \"the practicalities of building and executing a campaign\"."
+      ],
+      "answerKey": [
+        "1 crowdfunding",
+        "2 bank loan",
+        "3 Crowdfunding",
+        "4 backers",
+        "5 stake",
+        "6 crowdfunding",
+        "7 rewards-based",
+        "8 backers",
+        "9 rewards",
+        "10 crowdfunding"
+      ]
+    }
+  ],
+  "overToYou": [
+    "Think of a business idea that would be ideal for crowdfunding, and prepare a presentation about it that would attract potential backers."
+  ],
+  "overToYouSampleAnswer": [
+    "I would like to start a chain of residential centres for 'extreme' physical training. The presentation would cover:",
+    "- potential customers — high-income professional people who want to get fit through extreme physical experiences (marathons, rock climbing, deep diving etc.) but with luxury accommodation",
+    "- centres — 'log cabin'-type architecture, with very high levels of comfort",
+    "- location of centres — 'wilderness' areas, but within 2 hours' drive of an airport",
+    "- staff — combination of a) extreme sports trainers, and b) people with a background in luxury hotels",
+    "- promotion — advertising on social networks and in business/financial press",
+    "- total investment — $2 million required initially",
+    "- minimum investment — $10,000 per individual",
+    "- return — 5 per cent interest per year for three years, followed by return of the initial investment, or the possibility to invest more"
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "37.1",
+      "instruction": "Use appropriate forms of words and expressions from A opposite to complete the sentences.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "In the _____, no one has a full-time job any more. They've got gigs — a bunch of different projects, consultancies, and part-time bits and pieces.",
+          "kind": "word_bank",
+          "slots": ["gig economy"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "The website takes a _____ of up to 25 per cent of the apartment's rent.",
+          "kind": "word_bank",
+          "slots": ["commission"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "\"Free isn't a viable _____,\" he said, noting that by charging sellers, the ratio of completed transactions jumped from 10 per cent to 50 per cent.",
+          "kind": "word_bank",
+          "slots": ["business model"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The _____ is normally someone who has agreed to do a piece of work, but is to be left free to choose their own method of doing it.",
+          "kind": "word_bank",
+          "slots": ["self-employed contractor"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Smartphones and _____ have been around for several years, but they have really exploded in popularity these last few years.",
+          "kind": "word_bank",
+          "slots": ["smartphone apps"]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Legal services, which so far have largely resisted technology, may be next in line for _____.",
+          "kind": "word_bank",
+          "slots": ["Uberisation"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "37.2",
+      "instruction": "Match these examples with words and expressions from B opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "You can make a fortune by renting out the parking space on the drive in front of your house. — _____",
+          "kind": "word_bank",
+          "slots": ["sharing economy"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Customers give stars and write comments about how good the driver and the car were. (2 expressions) — _____, _____",
+          "kind": "word_bank",
+          "slots": ["review", "feedback"],
+          "swapOrderOk": true
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The government is introducing new rules to control how ride-hailing companies operate. — _____",
+          "kind": "word_bank",
+          "slots": ["regulation"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Local employment law specifies that no one should earn less than 29 pesos per hour. — _____",
+          "kind": "word_bank",
+          "slots": ["minimum wage"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "I like working for Deliveroo because I can choose my own hours — I don't work on Tuesdays. — _____",
+          "kind": "word_bank",
+          "slots": ["flexibility"]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "In the UK, traditional bookshops are no longer the usual places to go to browse and buy books. — _____",
+          "kind": "word_bank",
+          "slots": ["disruption"]
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "We get paid even if we're off ill for a couple of days, and we get free seminars on how to increase our income. — _____",
+          "kind": "word_bank",
+          "slots": ["benefits"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "37.3",
+      "instruction": "Complete the article with words and expressions from C opposite. (Some occur more than once.)",
+      "contextPassage": "Meet the crowdfunding consultants: 'We live or die by success'\n\nLast year, Iris Anson was looking at ways to get funding to grow her shoe manufacturer, Solely Original. \"To me it was all very new,\" she says. \"I was looking at lots of different ways, including (1) _____. Obviously a (2) _____ was out of the question because we're just too young.\"\n\nAfter attending a workshop on alternative funding, Anson enlisted the help of adviser Paul Grant, who guided her through the process of raising £70,000 on a Crowdcube campaign in December.\n\n(3) _____ is an increasingly common route for startups and small businesses to raise capital. They can opt for equity crowdfunding (Crowdcube's model) where (4) _____ make capital investment in exchange for a (5) _____ in the business. The other main (6) _____ model, used by Kickstarter and Crowdfunder, is (7) _____ where (8) _____ are offered a range of (9) _____ by how much they invest.\n\nCrowdcube alone has raised more than £21m for organizations through its platform since it launched. \"Crowdfunding consultancy has a number of different aspects to it,\" says Tim Wright, who runs crowdfunding management consultancy Twintangibles. The consultancy runs workshops for small businesses that provide an introduction to (10) _____ — \"the practicalities of building and executing a campaign\".",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "\"I was looking at lots of different ways, including _____.\"",
+          "kind": "word_bank",
+          "slots": ["crowdfunding"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "\"Obviously a _____ was out of the question because we're just too young.\"",
+          "kind": "word_bank",
+          "slots": ["bank loan"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "_____ is an increasingly common route for startups and small businesses to raise capital.",
+          "kind": "word_bank",
+          "slots": ["Crowdfunding"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "They can opt for equity crowdfunding (Crowdcube's model) where _____ make capital investment...",
+          "kind": "word_bank",
+          "slots": ["backers"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "...in exchange for a _____ in the business.",
+          "kind": "word_bank",
+          "slots": ["stake"]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "The other main _____ model, used by Kickstarter and Crowdfunder...",
+          "kind": "word_bank",
+          "slots": ["crowdfunding"]
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "...is _____ where...",
+          "kind": "word_bank",
+          "slots": ["rewards-based"]
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "...where _____ are offered...",
+          "kind": "word_bank",
+          "slots": ["backers"]
+        },
+        {
+          "numberLabel": "9",
+          "prompt": "...a range of _____ by how much they invest.",
+          "kind": "word_bank",
+          "slots": ["rewards"]
+        },
+        {
+          "numberLabel": "10",
+          "prompt": "The consultancy runs workshops for small businesses that provide an introduction to _____ — \"the practicalities of building and executing a campaign\".",
+          "kind": "word_bank",
+          "slots": ["crowdfunding"]
+        }
+      ]
+    }
+  ]
+}

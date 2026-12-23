@@ -1,0 +1,516 @@
+{
+  "unit": 20,
+  "category": "Competitive Strategy",
+  "title": "Innovation",
+  "bookTheoryPage": 48,
+  "bookExercisePage": 49,
+  "pdfPages": [
+    49,
+    50
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Innovation and the development process",
+      "paragraphs": [
+        "Enrique Sanchez is head of new product development at a large consumer products company:",
+        "'We want to foster creativity and innovation — the development of new ideas. Ours is a large company, but we want to avoid becoming bureaucratic, with slow decision-making.",
+        "'We encourage employees to be creative within the organization and to work on their own projects outside the usual frameworks; we allow them to spend 15 per cent of their time on this. In this way, new product development can be encouraged, with some unexpected ideas being produced — we find that this encourages ingenuity — clever and unusual new ways of thinking. We set up skunk works — a place away from the main company sites and outside the usual structures, to work on innovations. This is the way we do our new product development. The most famous example of this was IBM, when it developed its PC away from the company's main research and development (R&D) sites.",
+        "'We firmly believe that companies have only two basic functions: innovation and marketing. Our marketing people are heavily involved in new product development. They get the reactions of focus groups — groups of consumers who say what they think of the product — at a very early stage in the development process.'"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Pioneers, followers and disruptors",
+      "paragraphs": [
+        "'One problem is to know whether to introduce a product or service before anyone else or to wait for others to introduce similar products. Some say that if you bring a product to market first, you have first mover advantage — you can influence the way the market develops. These companies or their products are trendsetters or innovators. Others say that it's better to be followers and learn from the mistakes of the pioneers.' There are cases where new entrants to an industry arrive with a completely different way of doing things — take Uber and the taxi industry, for example. They talk about disrupting the industry, and are sometimes referred to as disruptors.",
+        "Note: Pioneer is also a verb, but is more frequent as a noun.",
+        "Note: Disruptor is also spelled disrupter."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Shakeout and consolidation",
+      "paragraphs": [
+        "A new or emerging industry, perhaps one based on a new technology, can be attractive; the future structure of the industry is not yet established and there is room for many competitors. But as growth in the new market slows, smaller competitors with higher costs can no longer compete. They drop out or are bought by the larger companies in a process of shakeout and consolidation, leaving the larger companies with the resources to dominate the industry, which is now mature."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u20-v01",
+      "term": "attractive",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "A new or emerging industry, perhaps one based on a new technology, can be attractive; the future structure of the industry is not yet established and there is room for many competitors."
+    },
+    {
+      "id": "u20-v02",
+      "term": "bring a product to market",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some say that if you bring a product to market first, you have first mover advantage — you can influence the way the market develops."
+    },
+    {
+      "id": "u20-v03",
+      "term": "bureaucratic",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Ours is a large company, but we want to avoid becoming bureaucratic, with slow decision-making."
+    },
+    {
+      "id": "u20-v04",
+      "term": "cut-throat competition",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u20-v05",
+      "term": "drop out",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "They drop out or are bought by the larger companies in a process of shakeout and consolidation, leaving the larger companies with the resources to dominate the industry, which is now mature."
+    },
+    {
+      "id": "u20-v06",
+      "term": "emerging industry",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "A new or emerging industry, perhaps one based on a new technology, can be attractive; the future structure of the industry is not yet established and there is room for many competitors."
+    },
+    {
+      "id": "u20-v07",
+      "term": "establish",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u20-v08",
+      "term": "first mover advantage",
+      "section": "B",
+      "inIndex": true,
+      "definition": "You can influence the way the market develops",
+      "context": "Some say that if you bring a product to market first, you have first mover advantage — you can influence the way the market develops."
+    },
+    {
+      "id": "u20-v09",
+      "term": "follower",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u20-v10",
+      "term": "foster creativity",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "'We want to foster creativity and innovation — the development of new ideas."
+    },
+    {
+      "id": "u20-v11",
+      "term": "foster innovation",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u20-v12",
+      "term": "innovator",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u20-v13",
+      "term": "mature",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "They drop out or are bought by the larger companies in a process of shakeout and consolidation, leaving the larger companies with the resources to dominate the industry, which is now mature."
+    },
+    {
+      "id": "u20-v14",
+      "term": "new product development",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "In this way, new product development can be encouraged, with some unexpected ideas being produced — we find that this encourages ingenuity — clever and unusual new ways of thinking."
+    },
+    {
+      "id": "u20-v15",
+      "term": "pioneer",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Also a verb, but is more frequent as a noun",
+      "context": "Note: Pioneer is also a verb, but is more frequent as a noun."
+    },
+    {
+      "id": "u20-v16",
+      "term": "R&D (research and development)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "The most famous example of this was IBM, when it developed its PC away from the company's main research and development (R&D) sites."
+    },
+    {
+      "id": "u20-v17",
+      "term": "research and development (R&D)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "The most famous example of this was IBM, when it developed its PC away from the company's main research and development (R&D) sites."
+    },
+    {
+      "id": "u20-v18",
+      "term": "shakeout and consolidation",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "They drop out or are bought by the larger companies in a process of shakeout and consolidation, leaving the larger companies with the resources to dominate the industry, which is now mature."
+    },
+    {
+      "id": "u20-v19",
+      "term": "skunk works",
+      "section": "A",
+      "inIndex": true,
+      "definition": "A place away from the main company sites and outside the usual structures, to work on innovations",
+      "context": "We set up skunk works — a place away from the main company sites and outside the usual structures, to work on innovations."
+    },
+    {
+      "id": "u20-v20",
+      "term": "structure",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "A new or emerging industry, perhaps one based on a new technology, can be attractive; the future structure of the industry is not yet established and there is room for many competitors."
+    },
+    {
+      "id": "u20-v21",
+      "term": "technology",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "A new or emerging industry, perhaps one based on a new technology, can be attractive; the future structure of the industry is not yet established and there is room for many competitors."
+    },
+    {
+      "id": "u20-v22",
+      "term": "trendsetter",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u20-v25",
+      "term": "innovation",
+      "section": "A",
+      "inIndex": false,
+      "definition": "The development of new ideas",
+      "context": "'We want to foster creativity and innovation — the development of new ideas."
+    },
+    {
+      "id": "u20-v26",
+      "term": "creative",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "'We encourage employees to be creative within the organization and to work on their own projects outside the usual frameworks; we allow them to spend 15 per cent of their time on this."
+    },
+    {
+      "id": "u20-v29",
+      "term": "focus groups",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Groups of consumers who say what they think of the product",
+      "context": "They get the reactions of focus groups — groups of consumers who say what they think of the product — at a very early stage in the development process.'"
+    },
+    {
+      "id": "u20-v31",
+      "term": "development process",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "They get the reactions of focus groups — groups of consumers who say what they think of the product — at a very early stage in the development process.'"
+    },
+    {
+      "id": "u20-v33",
+      "term": "trendsetters or innovators",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "These companies or their products are trendsetters or innovators."
+    },
+    {
+      "id": "u20-v34",
+      "term": "followers",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Others say that it's better to be followers and learn from the mistakes of the pioneers.'"
+    },
+    {
+      "id": "u20-v35",
+      "term": "pioneers",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Others say that it's better to be followers and learn from the mistakes of the pioneers.'"
+    },
+    {
+      "id": "u20-v36",
+      "term": "entrants",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "There are cases where new entrants to an industry arrive with a completely different way of doing things — take Uber and the taxi industry, for example."
+    },
+    {
+      "id": "u20-v37",
+      "term": "disrupting",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "They talk about disrupting the industry, and are sometimes referred to as disruptors."
+    },
+    {
+      "id": "u20-v38",
+      "term": "disruptors",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "They talk about disrupting the industry, and are sometimes referred to as disruptors."
+    },
+    {
+      "id": "u20-v39",
+      "term": "Disruptor",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Also spelled disrupter",
+      "context": "Note: Disruptor is also spelled disrupter."
+    },
+    {
+      "id": "u20-v40",
+      "term": "disrupter",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: Disruptor is also spelled disrupter."
+    },
+    {
+      "id": "u20-v41",
+      "term": "established",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "A new or emerging industry, perhaps one based on a new technology, can be attractive; the future structure of the industry is not yet established and there is room for many competitors."
+    },
+    {
+      "id": "u20-v42",
+      "term": "dominate",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "They drop out or are bought by the larger companies in a process of shakeout and consolidation, leaving the larger companies with the resources to dominate the industry, which is now mature."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "20.1",
+      "instruction": "Complete the table with the appropriate form of words from A and B opposite, and related words.",
+      "lines": [
+        "Nouns (things) | Nouns (people/organizations) | Adjectives and -ed/-ing forms",
+        "creativity, creativeness | _____ | creative",
+        "innovation, _____ | _____ | innovative",
+        "_____ | _____ | bureaucratic",
+        "_____ | — | ingenious",
+        "— | pioneers | _____",
+        "_____ | disruptors | _____"
+      ],
+      "answerKey": [
+        "Nouns (things) | Nouns (people/organizations) | Adjectives and -ed/-ing forms",
+        "creativity, creativeness | creators | creative",
+        "innovation, innovativeness | innovators | innovative",
+        "bureaucracy | bureaucrats | bureaucratic",
+        "ingenuity | — | ingenious",
+        "— | pioneers | pioneering",
+        "disruption | disruptors | disruptive"
+      ]
+    },
+    {
+      "exerciseRef": "20.2",
+      "instruction": "Complete the sentences with the correct forms of expressions from B opposite.",
+      "lines": [
+        "1 The iPhone was seen to be a _____ in design and ease of use, and other phones had to catch up.",
+        "2 An _____ in email and online advertising, Yahoo was soon shouldered aside by Google.",
+        "3 When one company _____ a successful business, competition inevitably intensifies. Consumers benefit from the resulting cuts in prices and improvements in quality.",
+        "4 So far Taiwan has always been a _____, making things invented elsewhere more cheaply.",
+        "5 Google has _____ Microsoft's Office suite with its own services, and email that you never throw away."
+      ],
+      "answerKey": [
+        "1 trendsetter",
+        "2 innovator",
+        "3 pioneers",
+        "4 follower",
+        "5 disrupted"
+      ]
+    },
+    {
+      "exerciseRef": "20.3",
+      "instruction": "Look at the following facts about the development of the market for online book sales. (They are not in chronological order.) Complete each fact with an appropriate form of an expression from C opposite.",
+      "lines": [
+        "1 Some smaller companies stopped selling altogether — they _____.",
+        "2 There is a trend towards fewer and bigger companies in the market, a trend towards _____.",
+        "3 Selling books online in the 1990s was new — it was an _____.",
+        "4 Amazon and a few others lead the industry — they _____ it.",
+        "5 The market is no longer young — it is now _____.",
+        "6 The 'rules of the game' are now fixed — the structure of the industry is _____."
+      ],
+      "answerKey": [
+        "1 dropped out",
+        "2 shakeout and consolidation",
+        "3 emerging industry",
+        "4 dominate",
+        "5 mature",
+        "6 established"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "20.1",
+      "instruction": "Complete the table with the appropriate form of words from A and B opposite, and related words.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Complete the missing word forms in the table.",
+          "kind": "table_fill",
+          "tableHeaders": [
+            "Nouns (things)",
+            "Nouns (people/organizations)",
+            "Adjectives and -ed/-ing forms"
+          ],
+          "tableRows": [
+            ["creativity, creativeness", "_____", "creative"],
+            ["innovation, _____", "_____", "innovative"],
+            ["_____", "_____", "bureaucratic"],
+            ["_____", "—", "ingenious"],
+            ["—", "pioneers", "_____"],
+            ["_____", "disruptors", "_____"]
+          ],
+          "slots": [
+            "creators",
+            "innovativeness",
+            "innovators",
+            "bureaucracy",
+            "bureaucrats",
+            "ingenuity",
+            "pioneering",
+            "disruption",
+            "disruptive"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "20.2",
+      "instruction": "Complete the sentences with the correct forms of expressions from B opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "The iPhone was seen to be a _____ in design and ease of use, and other phones had to catch up.",
+          "kind": "word_bank",
+          "slots": ["trendsetter"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "An _____ in email and online advertising, Yahoo was soon shouldered aside by Google.",
+          "kind": "word_bank",
+          "slots": ["innovator"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "When one company _____ a successful business, competition inevitably intensifies. Consumers benefit from the resulting cuts in prices and improvements in quality.",
+          "kind": "word_bank",
+          "slots": ["pioneers"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "So far Taiwan has always been a _____, making things invented elsewhere more cheaply.",
+          "kind": "word_bank",
+          "slots": ["follower"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Google has _____ Microsoft's Office suite with its own services, and email that you never throw away.",
+          "kind": "word_bank",
+          "slots": ["disrupted"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "20.3",
+      "instruction": "Look at the following facts about the development of the market for online book sales. (They are not in chronological order.) Complete each fact with an appropriate form of an expression from C opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Some smaller companies stopped selling altogether — they _____.",
+          "kind": "word_bank",
+          "slots": ["dropped out"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "There is a trend towards fewer and bigger companies in the market, a trend towards _____.",
+          "kind": "word_bank",
+          "slots": ["shakeout and consolidation"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Selling books online in the 1990s was new — it was an _____.",
+          "kind": "word_bank",
+          "slots": ["emerging industry"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Amazon and a few others lead the industry — they _____ it.",
+          "kind": "word_bank",
+          "slots": ["dominate"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "The market is no longer young — it is now _____.",
+          "kind": "word_bank",
+          "slots": ["mature"]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "The 'rules of the game' are now fixed — the structure of the industry is _____.",
+          "kind": "word_bank",
+          "slots": ["established"]
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Is it always difficult for large organizations to come up with innovative ideas and products?",
+    "How does your organization produce new ideas?",
+    "Think of more examples of industries that have been disrupted by new entrants, and describe how they have been disrupted."
+  ],
+  "overToYouSampleAnswer": [
+    "• Yes, many organizations are bureaucratic and slow to come up with new ideas.",
+    "• I work for Procter and Gamble, and one way that we have of getting new ideas is to ..."
+  ]
+}

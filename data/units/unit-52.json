@@ -1,0 +1,604 @@
+{
+  "unit": 52,
+  "category": "Corporate Responsibility",
+  "title": "Climate change",
+  "bookTheoryPage": 112,
+  "bookExercisePage": 113,
+  "pdfPages": [
+    113,
+    114
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Global warming",
+      "paragraphs": [
+        "Since the beginning of the industrial revolution about 250 years ago, emissions from the burning of fossil fuels such as oil and coal have led to increasing amounts of carbon dioxide and other greenhouse gases in the atmosphere. This greenhouse effect has led to global warming — an increase in temperatures around the world. Experts predict serious consequences if this continues, with, among other things, storms and rising sea levels causing floods, and droughts — periods of low or no rainfall. This in turn will lead to severe effects on infrastructure — transport, communication, etc. — with large numbers of people forced to move away from affected areas."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Carbon management",
+      "paragraphs": [
+        "Individuals and companies are increasingly aware of their carbon footprint — the amount of carbon dioxide that their activities produce — and take measures to reduce it. Governments talk about the need to reduce carbon levels and have signed climate treaties — international agreements — that oblige countries to take measures to reduce the amount of carbon that they emit. The first of these was the Kyoto Protocol of 1997, designed to put the United Nations Climate Change Convention into effect. Change has been slow, however, and in 2014 the UN Intergovernmental Panel on Climate Change forecast that by 2100 global temperatures would increase by between about 3 and 5 degrees Celsius."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Carbon trading",
+      "paragraphs": [
+        "The maximum amount of carbon that a company is allowed to produce is capped — limited to a particular level. With carbon trading, a company can emit more than this by buying carbon credits from another company that emits less than the permitted amount. These credits can be traded — bought and sold. With carbon offsets, the carbon dioxide produced by a company's activities or products can be offset — compensated for elsewhere. For example, a car company can arrange for trees to be planted to absorb the equivalent amount of carbon that its cars produce. If by doing this the amount of carbon produced does not increase, the company can claim that its activities are carbon-neutral."
+      ]
+    },
+    {
+      "letter": "D",
+      "title": "Carbon capture",
+      "paragraphs": [
+        "Some scientists say that the above measures will not be enough to reverse climate change. They say that the greenhouse gases already in the atmosphere need to be removed from it, for example by capturing it and storing it underground. This is carbon capture or carbon sequestration."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u52-v01",
+      "term": "absorb",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "For example, a car company can arrange for trees to be planted to absorb the equivalent amount of carbon that its cars produce."
+    },
+    {
+      "id": "u52-v02",
+      "term": "cap",
+      "section": "C",
+      "inIndex": true,
+      "definition": "To limit to a particular level",
+      "context": "The maximum amount of carbon that a company is allowed to produce is capped — limited to a particular level."
+    },
+    {
+      "id": "u52-v03",
+      "term": "capture",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "They say that the greenhouse gases already in the atmosphere need to be removed from it, for example by capturing it and storing it underground."
+    },
+    {
+      "id": "u52-v04",
+      "term": "carbon capture",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is carbon capture or carbon sequestration."
+    },
+    {
+      "id": "u52-v05",
+      "term": "carbon credits",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "With carbon trading, a company can emit more than this by buying carbon credits from another company that emits less than the permitted amount."
+    },
+    {
+      "id": "u52-v06",
+      "term": "carbon dioxide",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Since the beginning of the industrial revolution about 250 years ago, emissions from the burning of fossil fuels such as oil and coal have led to increasing amounts of carbon dioxide and other greenhouse gases in the atmosphere."
+    },
+    {
+      "id": "u52-v07",
+      "term": "carbon footprint",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The amount of carbon dioxide that their activities produce",
+      "context": "Individuals and companies are increasingly aware of their carbon footprint — the amount of carbon dioxide that their activities produce — and take measures to reduce it."
+    },
+    {
+      "id": "u52-v08",
+      "term": "carbon levels",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Governments talk about the need to reduce carbon levels and have signed climate treaties — international agreements — that oblige countries to take measures to reduce the amount of carbon that they emit."
+    },
+    {
+      "id": "u52-v09",
+      "term": "carbon offsets",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "With carbon offsets, the carbon dioxide produced by a company's activities or products can be offset — compensated for elsewhere."
+    },
+    {
+      "id": "u52-v10",
+      "term": "carbon sequestration",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is carbon capture or carbon sequestration."
+    },
+    {
+      "id": "u52-v11",
+      "term": "carbon trading",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "With carbon trading, a company can emit more than this by buying carbon credits from another company that emits less than the permitted amount."
+    },
+    {
+      "id": "u52-v12",
+      "term": "carbon-neutral",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "If by doing this the amount of carbon produced does not increase, the company can claim that its activities are carbon-neutral."
+    },
+    {
+      "id": "u52-v13",
+      "term": "climate change",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The first of these was the Kyoto Protocol of 1997, designed to put the United Nations Climate Change Convention into effect."
+    },
+    {
+      "id": "u52-v14",
+      "term": "climate treaty",
+      "section": "B",
+      "inIndex": true,
+      "definition": "International agreement",
+      "context": "Governments talk about the need to reduce carbon levels and have signed climate treaties — international agreements — that oblige countries to take measures to reduce the amount of carbon that they emit."
+    },
+    {
+      "id": "u52-v15",
+      "term": "drought",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Period of low or no rainfall",
+      "context": "Experts predict serious consequences if this continues, with, among other things, storms and rising sea levels causing floods, and droughts — periods of low or no rainfall."
+    },
+    {
+      "id": "u52-v16",
+      "term": "emissions",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Since the beginning of the industrial revolution about 250 years ago, emissions from the burning of fossil fuels such as oil and coal have led to increasing amounts of carbon dioxide and other greenhouse gases in the atmosphere."
+    },
+    {
+      "id": "u52-v17",
+      "term": "emit",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Governments talk about the need to reduce carbon levels and have signed climate treaties — international agreements — that oblige countries to take measures to reduce the amount of carbon that they emit."
+    },
+    {
+      "id": "u52-v18",
+      "term": "flood",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Experts predict serious consequences if this continues, with, among other things, storms and rising sea levels causing floods, and droughts — periods of low or no rainfall."
+    },
+    {
+      "id": "u52-v19",
+      "term": "fossil fuel",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Since the beginning of the industrial revolution about 250 years ago, emissions from the burning of fossil fuels such as oil and coal have led to increasing amounts of carbon dioxide and other greenhouse gases in the atmosphere."
+    },
+    {
+      "id": "u52-v20",
+      "term": "global temperatures",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Change has been slow, however, and in 2014 the UN Intergovernmental Panel on Climate Change forecast that by 2100 global temperatures would increase by between about 3 and 5 degrees Celsius."
+    },
+    {
+      "id": "u52-v21",
+      "term": "greenhouse effect",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "This greenhouse effect has led to global warming — an increase in temperatures around the world."
+    },
+    {
+      "id": "u52-v22",
+      "term": "greenhouse gases",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Since the beginning of the industrial revolution about 250 years ago, emissions from the burning of fossil fuels such as oil and coal have led to increasing amounts of carbon dioxide and other greenhouse gases in the atmosphere."
+    },
+    {
+      "id": "u52-v23",
+      "term": "industrial revolution",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Since the beginning of the industrial revolution about 250 years ago, emissions from the burning of fossil fuels such as oil and coal have led to increasing amounts of carbon dioxide and other greenhouse gases in the atmosphere."
+    },
+    {
+      "id": "u52-v24",
+      "term": "infrastructure",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Transport, communication, etc",
+      "context": "This in turn will lead to severe effects on infrastructure — transport, communication, etc. — with large numbers of people forced to move away from affected areas."
+    },
+    {
+      "id": "u52-v25",
+      "term": "Kyoto Protocol",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The first of these was the Kyoto Protocol of 1997, designed to put the United Nations Climate Change Convention into effect."
+    },
+    {
+      "id": "u52-v26",
+      "term": "offset",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Compensated for elsewhere",
+      "context": "With carbon offsets, the carbon dioxide produced by a company's activities or products can be offset — compensated for elsewhere."
+    },
+    {
+      "id": "u52-v27",
+      "term": "rising sea levels",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Experts predict serious consequences if this continues, with, among other things, storms and rising sea levels causing floods, and droughts — periods of low or no rainfall."
+    },
+    {
+      "id": "u52-v28",
+      "term": "storm",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Experts predict serious consequences if this continues, with, among other things, storms and rising sea levels causing floods, and droughts — periods of low or no rainfall."
+    },
+    {
+      "id": "u52-v29",
+      "term": "trade",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Bought and sold",
+      "context": "These credits can be traded — bought and sold."
+    },
+    {
+      "id": "u52-v30",
+      "term": "United Nations Climate Change Convention",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The first of these was the Kyoto Protocol of 1997, designed to put the United Nations Climate Change Convention into effect."
+    },
+    {
+      "id": "u52-v32",
+      "term": "fossil fuels",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Since the beginning of the industrial revolution about 250 years ago, emissions from the burning of fossil fuels such as oil and coal have led to increasing amounts of carbon dioxide and other greenhouse gases in the atmosphere."
+    },
+    {
+      "id": "u52-v33",
+      "term": "global warming",
+      "section": "A",
+      "inIndex": false,
+      "definition": "An increase in temperatures around the world",
+      "context": "This greenhouse effect has led to global warming — an increase in temperatures around the world."
+    },
+    {
+      "id": "u52-v34",
+      "term": "storms",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Experts predict serious consequences if this continues, with, among other things, storms and rising sea levels causing floods, and droughts — periods of low or no rainfall."
+    },
+    {
+      "id": "u52-v35",
+      "term": "floods",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Experts predict serious consequences if this continues, with, among other things, storms and rising sea levels causing floods, and droughts — periods of low or no rainfall."
+    },
+    {
+      "id": "u52-v36",
+      "term": "droughts",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Periods of low or no rainfall",
+      "context": "Experts predict serious consequences if this continues, with, among other things, storms and rising sea levels causing floods, and droughts — periods of low or no rainfall."
+    },
+    {
+      "id": "u52-v37",
+      "term": "climate treaties",
+      "section": "B",
+      "inIndex": false,
+      "definition": "International agreements",
+      "context": "Governments talk about the need to reduce carbon levels and have signed climate treaties — international agreements — that oblige countries to take measures to reduce the amount of carbon that they emit."
+    },
+    {
+      "id": "u52-v38",
+      "term": "capped",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Limited to a particular level",
+      "context": "The maximum amount of carbon that a company is allowed to produce is capped — limited to a particular level."
+    },
+    {
+      "id": "u52-v40",
+      "term": "traded",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Bought and sold",
+      "context": "These credits can be traded — bought and sold."
+    },
+    {
+      "id": "u52-v41",
+      "term": "capturing",
+      "section": "D",
+      "inIndex": false,
+      "definition": "",
+      "context": "They say that the greenhouse gases already in the atmosphere need to be removed from it, for example by capturing it and storing it underground."
+    },
+    {
+      "id": "u52-v42",
+      "term": "carbon capture or carbon sequestration",
+      "section": "D",
+      "inIndex": false,
+      "definition": "",
+      "context": "This is carbon capture or carbon sequestration."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "52.1",
+      "instruction": "Complete the article, using expressions from A opposite. Use some expressions more than once.",
+      "lines": [
+        "NATIONS MUST 'ACT NOW' ON CLIMATE CHANGE",
+        "Countries must begin adapting to the effects of climate change as a matter of urgency or face serious effects from (1) _____, a leading industry group warned on Thursday.",
+        "Water and sewage infrastructure, the electricity network and transport were all at risk from the effects of (2) _____ gases, including droughts, floods and severe (3) _____, said the Institution of Mechanical Engineers, an international body for the engineering industry.",
+        "It urged governments around the world to face up to the challenge of adapting to the effects of climate change, rather than putting all their efforts into cutting (4) _____.",
+        "Environmental groups have been reluctant in the past to support the cause of adaptation in developed countries, out of concern that it would be seen as a fallback option that would remove the need for them to cut greenhouse gas (5) _____."
+      ],
+      "answerKey": [
+        "1 global warming",
+        "2 greenhouse",
+        "3 storms",
+        "4 emissions",
+        "5 emissions"
+      ]
+    },
+    {
+      "exerciseRef": "52.2",
+      "instruction": "Relate the underlined words to nouns in B, C and D opposite.",
+      "lines": [
+        "1 I'm trying to reduce mine by taking the train more and flying less.",
+        "2 They are already much higher than predicted ten years ago.",
+        "3 Critics say that these agreements are useless while coal is still being used as a fuel.",
+        "4 This is very expensive, but removing carbon from the atmosphere can be done. (2 expressions)",
+        "5 It needed to be replaced by a stricter agreement, limiting emissions even further.",
+        "6 Land Rover has a scheme for these, whereby the emissions during a car's first 40,000 miles are compensated for by projects reducing the use of burning wood as fuel in East Africa.",
+        "7 Companies can trade these so that some companies emit more carbon dioxide and some less, but the overall level is the same."
+      ],
+      "answerKey": [
+        "1 my carbon footprint",
+        "2 Carbon levels",
+        "3 climate treaties",
+        "4 Carbon capture / Carbon sequestration",
+        "5 The Kyoto Protocol",
+        "6 carbon offsets",
+        "7 carbon credits"
+      ]
+    },
+    {
+      "exerciseRef": "52.3",
+      "instruction": "Use appropriate forms of verbs from B, C and D opposite to complete these sentences.",
+      "lines": [
+        "1 Engineers are now able to _____ carbon dioxide and store it underground.",
+        "2 Companies can _____ their emissions by commissioning activities that reduce carbon emissions elsewhere.",
+        "3 Carbon dioxide can be _____ from the atmosphere by plants.",
+        "4 Governments can legally limit the amount of carbon a company can _____ by _____ it.",
+        "5 Carbon credits can be _____ between companies."
+      ],
+      "answerKey": [
+        "1 capture",
+        "2 offset",
+        "3 absorbed",
+        "4 emit, capping",
+        "5 traded"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "52.1",
+      "instruction": "Complete the article, using expressions from A opposite. Use some expressions more than once.",
+      "contextPassage": "NATIONS MUST 'ACT NOW' ON CLIMATE CHANGE\n\nCountries must begin adapting to the effects of climate change as a matter of urgency or face serious effects from (1) _____, a leading industry group warned on Thursday. Water and sewage infrastructure, the electricity network and transport were all at risk from the effects of (2) _____ gases, including droughts, floods and severe (3) _____, said the Institution of Mechanical Engineers, an international body for the engineering industry. It urged governments around the world to face up to the challenge of adapting to the effects of climate change, rather than putting all their efforts into cutting (4) _____.\n\nEnvironmental groups have been reluctant in the past to support the cause of adaptation in developed countries, out of concern that it would be seen as a fallback option that would remove the need for them to cut greenhouse gas (5) _____.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Countries must begin adapting to the effects of climate change as a matter of urgency or face serious effects from _____, a leading industry group warned on Thursday.",
+          "kind": "word_bank",
+          "slots": [
+            "global warming"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Water and sewage infrastructure, the electricity network and transport were all at risk from the effects of _____ gases...",
+          "kind": "word_bank",
+          "slots": [
+            "greenhouse"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "...including droughts, floods and severe _____, said the Institution of Mechanical Engineers, an international body for the engineering industry.",
+          "kind": "word_bank",
+          "slots": [
+            "storms"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "It urged governments around the world to face up to the challenge of adapting to the effects of climate change, rather than putting all their efforts into cutting _____.",
+          "kind": "word_bank",
+          "slots": [
+            "emissions"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Environmental groups have been reluctant in the past to support the cause of adaptation in developed countries, out of concern that it would be seen as a fallback option that would remove the need for them to cut greenhouse gas _____.",
+          "kind": "word_bank",
+          "slots": [
+            "emissions"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "52.2",
+      "instruction": "Relate the highlighted words to nouns in B, C and D opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "I'm trying to reduce **mine** by taking the train more and flying less.",
+          "kind": "word_bank",
+          "slots": [
+            "my carbon footprint"
+          ],
+          "acceptedAnswers": [
+            "my carbon footprint",
+            "carbon footprint"
+          ],
+          "displayAnswer": "my carbon footprint"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "**They** are already much higher than predicted ten years ago.",
+          "kind": "word_bank",
+          "slots": [
+            "carbon levels"
+          ],
+          "displayAnswer": "Carbon levels"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Critics say that **these agreements** are useless while coal is still being used as a fuel.",
+          "kind": "word_bank",
+          "slots": [
+            "climate treaties"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "**This** is very expensive, but removing carbon from the atmosphere can be done. (2 expressions)",
+          "kind": "word_bank",
+          "slots": [
+            "carbon capture"
+          ],
+          "acceptedAnswers": [
+            "carbon capture",
+            "carbon sequestration"
+          ],
+          "displayAnswer": "Carbon capture / Carbon sequestration"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "**It** needed to be replaced by a stricter agreement, limiting emissions even further.",
+          "kind": "word_bank",
+          "slots": [
+            "the Kyoto Protocol"
+          ],
+          "acceptedAnswers": [
+            "the Kyoto Protocol",
+            "Kyoto Protocol"
+          ],
+          "displayAnswer": "The Kyoto Protocol"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Land Rover has a scheme for **these**, whereby the emissions during a car's first 40,000 miles are compensated for by projects reducing the use of burning wood as fuel in East Africa.",
+          "kind": "word_bank",
+          "slots": [
+            "carbon offsets"
+          ]
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "Companies can trade **these** so that some companies emit more carbon dioxide and some less, but the overall level is the same.",
+          "kind": "word_bank",
+          "slots": [
+            "carbon credits"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "52.3",
+      "instruction": "Use appropriate forms of verbs from B, C and D opposite to complete these sentences.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Engineers are now able to _____ carbon dioxide and store it underground.",
+          "kind": "word_bank",
+          "slots": [
+            "capture"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Companies can _____ their emissions by commissioning activities that reduce carbon emissions elsewhere.",
+          "kind": "word_bank",
+          "slots": [
+            "offset"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Carbon dioxide can be _____ from the atmosphere by plants.",
+          "kind": "word_bank",
+          "slots": [
+            "absorbed"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Governments can legally limit the amount of carbon a company can _____ by _____ it.",
+          "kind": "word_bank",
+          "slots": [
+            "emit",
+            "capping"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Carbon credits can be _____ between companies.",
+          "kind": "word_bank",
+          "slots": [
+            "traded"
+          ]
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "What steps have you taken, or might you take, to reduce your carbon footprint?"
+  ],
+  "overToYouSampleAnswer": [
+    "I've tried to reduce my carbon footprint by taking the train to work, rather than driving. I fly less — it's now realistic to go by train from the UK to a lot of places on the Continent."
+  ]
+}

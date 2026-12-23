@@ -1,0 +1,751 @@
+{
+  "unit": 32,
+  "category": "Logistics",
+  "title": "Outsourcing and offshoring",
+  "bookTheoryPage": 72,
+  "bookExercisePage": 73,
+  "pdfPages": [
+    73,
+    74
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Outsourcing",
+      "paragraphs": [
+        "Outsourcing is when organizations pay subcontractors — outside suppliers — to do work that was previously carried out in-house (see, for example, the first three combinations below).",
+        "These activities may be described as non-core — not a part of the organization's core competences or competencies — the skills that allow it to maintain its competitive edge (see Unit 17). For example, Kodak considers that its core competence is electronic imaging and has kept this in-house; it subcontracts or farms out many other activities.",
+        "A key problem is identifying what is core and non-core. A company must undertake transaction cost analysis of each activity to see whether it would be cheaper to outsource and benefit from a supplier's expertise — skills and knowledge — because it does not have this expertise and is unwilling or unable to develop it strategically. The company has to decide which capabilities — skills — are central to its particular corporate culture — the way it does things, how its employees think, etc.",
+        "Here are some frequent combinations with 'outsourcing':",
+        "business process | administrative tasks",
+        "information technology (IT) | computer-based tasks",
+        "logistics | transport and warehousing",
+        "strategic | outsourcing that is important for the company's long-term goals",
+        "offshore | offshoring (see below)"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Business process outsourcing",
+      "paragraphs": [
+        "Business process outsourcing (BPO) includes:",
+        "• back office outsourcing which involves business functions such as:",
+        "a purchasing — buying in materials, etc.",
+        "b payroll — payment of employees' salaries",
+        "c billing or invoicing — preparing invoices and sending them to customers",
+        "• front office outsourcing which involves customer-facing services, such as:",
+        "d technical support — maintaining products bought by customers, training customers, etc.",
+        "e marketing"
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Offshoring",
+      "paragraphs": [
+        "Outsourcing to companies abroad is offshoring. Financial institutions were among the first to offshore their back office operations, with call centres and IT services moving to countries such as India and the Philippines, part of the trend for businesses and economies to globalize. However, there is now a reaction. Some companies are bringing home operations that used to be done abroad in a process of inshoring. Similarly, insourcing is when organizations that had outsourced activities bring them back in-house."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u32-v01",
+      "term": "back office outsourcing",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• back office outsourcing which involves business functions such as:"
+    },
+    {
+      "id": "u32-v02",
+      "term": "billing",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "c billing or invoicing — preparing invoices and sending them to customers"
+    },
+    {
+      "id": "u32-v03",
+      "term": "BPO (business process outsourcing)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Business process outsourcing (BPO) includes:"
+    },
+    {
+      "id": "u32-v04",
+      "term": "business functions",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• back office outsourcing which involves business functions such as:"
+    },
+    {
+      "id": "u32-v05",
+      "term": "business process outsourcing (BPO)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Business process outsourcing (BPO) includes:"
+    },
+    {
+      "id": "u32-v06",
+      "term": "capabilities",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "The company has to decide which capabilities — skills — are central to its particular corporate culture — the way it does things, how its employees think, etc."
+    },
+    {
+      "id": "u32-v07",
+      "term": "competitive edge",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These activities may be described as non-core — not a part of the organization's core competences or competencies — the skills that allow it to maintain its competitive edge (see Unit 17)."
+    },
+    {
+      "id": "u32-v08",
+      "term": "core competences",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These activities may be described as non-core — not a part of the organization's core competences or competencies — the skills that allow it to maintain its competitive edge (see Unit 17)."
+    },
+    {
+      "id": "u32-v09",
+      "term": "core competencies",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These activities may be described as non-core — not a part of the organization's core competences or competencies — the skills that allow it to maintain its competitive edge (see Unit 17)."
+    },
+    {
+      "id": "u32-v10",
+      "term": "corporate culture",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The way it does things, how its employees think, etc",
+      "context": "The company has to decide which capabilities — skills — are central to its particular corporate culture — the way it does things, how its employees think, etc."
+    },
+    {
+      "id": "u32-v11",
+      "term": "customer-facing services",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• front office outsourcing which involves customer-facing services, such as:"
+    },
+    {
+      "id": "u32-v12",
+      "term": "expertise",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Skills and knowledge",
+      "context": "A company must undertake transaction cost analysis of each activity to see whether it would be cheaper to outsource and benefit from a supplier's expertise — skills and knowledge — because it does not have this expertise and is unwilling or unable to develop it strategically."
+    },
+    {
+      "id": "u32-v13",
+      "term": "farm out",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u32-v14",
+      "term": "front office",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• front office outsourcing which involves customer-facing services, such as:"
+    },
+    {
+      "id": "u32-v15",
+      "term": "globalize",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Financial institutions were among the first to offshore their back office operations, with call centres and IT services moving to countries such as India and the Philippines, part of the trend for businesses and economies to globalize."
+    },
+    {
+      "id": "u32-v16",
+      "term": "in-house",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Outsourcing is when organizations pay subcontractors — outside suppliers — to do work that was previously carried out in-house (see, for example, the first three combinations below)."
+    },
+    {
+      "id": "u32-v17",
+      "term": "information technology (IT) outsourcing",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u32-v18",
+      "term": "inshoring",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some companies are bringing home operations that used to be done abroad in a process of inshoring."
+    },
+    {
+      "id": "u32-v19",
+      "term": "insourcing",
+      "section": "C",
+      "inIndex": true,
+      "definition": "When organizations that had outsourced activities bring them back in-house",
+      "context": "Similarly, insourcing is when organizations that had outsourced activities bring them back in-house."
+    },
+    {
+      "id": "u32-v20",
+      "term": "invoicing",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Preparing invoices and sending them to customers",
+      "context": "c billing or invoicing — preparing invoices and sending them to customers"
+    },
+    {
+      "id": "u32-v21",
+      "term": "IT (information technology) outsourcing",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u32-v22",
+      "term": "knowledge process outsourcing (KPO)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u32-v23",
+      "term": "KPO (knowledge process outsourcing)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u32-v24",
+      "term": "logistics outsourcing",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u32-v25",
+      "term": "marketing",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "e marketing"
+    },
+    {
+      "id": "u32-v26",
+      "term": "non-core",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These activities may be described as non-core — not a part of the organization's core competences or competencies — the skills that allow it to maintain its competitive edge (see Unit 17)."
+    },
+    {
+      "id": "u32-v27",
+      "term": "offshore",
+      "section": "A",
+      "inIndex": true,
+      "definition": "offshoring (see below)",
+      "context": "offshore | offshoring (see below)"
+    },
+    {
+      "id": "u32-v28",
+      "term": "offshore outsourcing",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u32-v29",
+      "term": "offshoring",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "offshore | offshoring (see below)"
+    },
+    {
+      "id": "u32-v30",
+      "term": "outsource",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "A company must undertake transaction cost analysis of each activity to see whether it would be cheaper to outsource and benefit from a supplier's expertise — skills and knowledge — because it does not have this expertise and is unwilling or unable to develop it strategically."
+    },
+    {
+      "id": "u32-v31",
+      "term": "outsourcing",
+      "section": "A",
+      "inIndex": true,
+      "definition": "When organizations pay subcontractors — outside suppliers — to do work that was previously carried out in-house",
+      "context": "Outsourcing is when organizations pay subcontractors — outside suppliers — to do work that was previously carried out in-house (see, for example, the first three combinations below)."
+    },
+    {
+      "id": "u32-v32",
+      "term": "policy & strategy",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u32-v33",
+      "term": "purchasing",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Buying in materials, etc",
+      "context": "a purchasing — buying in materials, etc."
+    },
+    {
+      "id": "u32-v34",
+      "term": "strategic outsourcing",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u32-v35",
+      "term": "subcontract (v)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u32-v36",
+      "term": "subcontractor",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u32-v37",
+      "term": "technical support",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Maintaining products bought by customers, training customers, etc",
+      "context": "d technical support — maintaining products bought by customers, training customers, etc."
+    },
+    {
+      "id": "u32-v38",
+      "term": "transaction cost analysis",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "A company must undertake transaction cost analysis of each activity to see whether it would be cheaper to outsource and benefit from a supplier's expertise — skills and knowledge — because it does not have this expertise and is unwilling or unable to develop it strategically."
+    },
+    {
+      "id": "u32-v39",
+      "term": "subcontractors",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Outside suppliers",
+      "context": "Outsourcing is when organizations pay subcontractors — outside suppliers — to do work that was previously carried out in-house (see, for example, the first three combinations below)."
+    },
+    {
+      "id": "u32-v41",
+      "term": "competencies",
+      "section": "A",
+      "inIndex": false,
+      "definition": "The skills that allow it to maintain its competitive edge (see Unit 17)",
+      "context": "These activities may be described as non-core — not a part of the organization's core competences or competencies — the skills that allow it to maintain its competitive edge (see Unit 17)."
+    },
+    {
+      "id": "u32-v42",
+      "term": "subcontracts or farms out",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "For example, Kodak considers that its core competence is electronic imaging and has kept this in-house; it subcontracts or farms out many other activities."
+    },
+    {
+      "id": "u32-v43",
+      "term": "business process",
+      "section": "A",
+      "inIndex": false,
+      "definition": "administrative tasks",
+      "context": "business process | administrative tasks"
+    },
+    {
+      "id": "u32-v44",
+      "term": "information technology (IT)",
+      "section": "A",
+      "inIndex": false,
+      "definition": "computer-based tasks",
+      "context": "information technology (IT) | computer-based tasks"
+    },
+    {
+      "id": "u32-v45",
+      "term": "logistics",
+      "section": "A",
+      "inIndex": false,
+      "definition": "transport and warehousing",
+      "context": "logistics | transport and warehousing"
+    },
+    {
+      "id": "u32-v46",
+      "term": "strategic",
+      "section": "A",
+      "inIndex": false,
+      "definition": "outsourcing that is important for the company's long-term goals",
+      "context": "strategic | outsourcing that is important for the company's long-term goals"
+    },
+    {
+      "id": "u32-v47",
+      "term": "Business process outsourcing",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Business process outsourcing (BPO) includes:"
+    },
+    {
+      "id": "u32-v48",
+      "term": "business process outsourcing (BPO)",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Business process outsourcing (BPO) includes:"
+    },
+    {
+      "id": "u32-v49",
+      "term": "payroll",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Payment of employees' salaries",
+      "context": "b payroll — payment of employees' salaries"
+    },
+    {
+      "id": "u32-v50",
+      "term": "billing or invoicing",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Preparing invoices and sending them to customers",
+      "context": "c billing or invoicing — preparing invoices and sending them to customers"
+    },
+    {
+      "id": "u32-v51",
+      "term": "front office outsourcing",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "• front office outsourcing which involves customer-facing services, such as:"
+    },
+    {
+      "id": "u32-v54",
+      "term": "back in-house",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Similarly, insourcing is when organizations that had outsourced activities bring them back in-house."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "32.1",
+      "instruction": "Replace the underlined expressions with appropriate forms of expressions from A opposite.",
+      "lines": [
+        "1 'These are **something that really benefit our customers and our competitors can't easily imitate them**.'",
+        "2 '**They** are very reliable. They provide the services more cheaply than if we did them **here** — their **level of knowledge and skills** is greater than ours. Anyway, these are **not strategically important** activities for us.'",
+        "3 '**It** has shown that it would be cheaper to manage our IT networks ourselves, rather than **getting another organization to take care of them**.'",
+        "4 'Only we know how to make this paint, and this gives us a great advantage. But if our rivals steal our industrial secrets, we will lose **it**.'",
+        "5 '**The way we do things round here** is based on advanced pharmaceutical research by the best minds in Europe.'"
+      ],
+      "answerKey": [
+        "1 Core competences / competencies",
+        "2 Subcontractors, in-house, expertise, non-core",
+        "3 Transaction cost analysis, outsourcing them / subcontracting them / farming them out",
+        "4 our competitive edge",
+        "5 Our corporate culture"
+      ]
+    },
+    {
+      "exerciseRef": "32.2",
+      "instruction": "Which area of BPO (a–e) in B opposite is referred to in each of these situations (1–5)?",
+      "lines": [
+        "A company started outsourcing to different specialized firms and found that:",
+        "1 employees started to complain that overtime payments had been miscalculated.",
+        "2 its product brochures were much better and led to more sales.",
+        "3 the machines that it sold were better maintained.",
+        "4 customers complained that they were being bullied for payment.",
+        "5 the cost of its company cars had gone down."
+      ],
+      "answerKey": [
+        "1 b 2 e 3 d 4 c 5 a"
+      ]
+    },
+    {
+      "exerciseRef": "32.3",
+      "instruction": "Look at A and C opposite. Then read the article and say if the statements are true or false.",
+      "lines": [
+        "Why have councils fallen out of love with outsourcing vital services?",
+        "A Guardian investigation of the 36 strategic public-private partnerships (PPPs), where local government authorities outsource activities to commercial companies, has found that 13 of the contracts signed between 2000 and 2007 — which ranged from seven to 15 years and covered IT, back-office functions, property management and highways — have since gone back in-house, either at the end of contract or as a result of early terminations. That means that in more than a third (36%) of cases, councils found that delivering services in-house could save more than by outsourcing to commercial companies.",
+        "From the outset, Cumbria came face to face with the rigidity in its private contracts. The council committed to one of the first major public-private partnerships for highways and building management in 2001, and it outsourced a host of services from roadworks to IT in the subsequent years.",
+        "Instead of the cost-efficiencies hoped for, Cumbria's councillors say they tussled with contractors and lacked the bargaining power to keep prices down. They say that the private companies could name the price for any additional out-of-contract services that arose. When the contracts for highways and roadworks went up for renewal between 2011 and 2012, the Conservative council leader Eddie Martin fought off political pressure and brought all highways and road operations back in-house.",
+        "\"I was leading a very committed group of Conservatives and it was somewhat anathema to think about insourcing,\" says Martin. \"The government says that outsourcing is everything, but while it might get you an initial cheaper price, that price simply doesn't last, you lose flexibility, and it causes a great deal of unrest.\" Now, Cumbria estimates it saves £1.8m each year on highway and road services. And when disaster strikes, like the recent floods, it says it can deploy staff in a heartbeat, as council staff don't need to negotiate on out-of-contract work.",
+        "1 Outsourcing always saves money for local government authorities.",
+        "2 About two-thirds of public-private partnership contracts have continued, according to the survey.",
+        "3 Cumbria only outsourced highway maintenance.",
+        "4 Cumbria managed to keep prices lower than they would have been in-house.",
+        "5 Some of the area's Conservative councillors continue to be in favour of outsourcing.",
+        "6 Apart from cost, flexibility and unrest among employees are given as reasons for bringing back services in-house."
+      ],
+      "answerKey": [
+        "1 False: Money may be saved initially, but they are often more expensive in the longer term.",
+        "2 True",
+        "3 False: It outsourced a range of services from highways to IT.",
+        "4 False: They ended up spending more.",
+        "5 True",
+        "6 True"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "32.1",
+      "instruction": "Replace the underlined (bolded) expressions with appropriate forms of expressions from A opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "'These are **something that really benefit our customers and our competitors can't easily imitate them**.'",
+          "kind": "word_bank",
+          "slots": [
+            "core competences"
+          ],
+          "acceptedAnswers": [
+            "core competences",
+            "core competencies"
+          ],
+          "displayAnswer": "Core competences / competencies"
+        },
+        {
+          "numberLabel": "2a",
+          "prompt": "'**They** are very reliable. They provide the services more cheaply than if we did them here — their level of knowledge and skills is greater than ours. Anyway, these are not strategically important activities for us.'",
+          "kind": "word_bank",
+          "slots": [
+            "subcontractors"
+          ],
+          "displayAnswer": "Subcontractors"
+        },
+        {
+          "numberLabel": "2b",
+          "prompt": "'They are very reliable. They provide the services more cheaply than if we did them **here** — their level of knowledge and skills is greater than ours. Anyway, these are not strategically important activities for us.'",
+          "kind": "word_bank",
+          "slots": [
+            "in-house"
+          ],
+          "displayAnswer": "in-house"
+        },
+        {
+          "numberLabel": "2c",
+          "prompt": "'They are very reliable. They provide the services more cheaply than if we did them here — their **level of knowledge and skills** is greater than ours. Anyway, these are not strategically important activities for us.'",
+          "kind": "word_bank",
+          "slots": [
+            "expertise"
+          ],
+          "displayAnswer": "expertise"
+        },
+        {
+          "numberLabel": "2d",
+          "prompt": "'They are very reliable. They provide the services more cheaply than if we did them here — their level of knowledge and skills is greater than ours. Anyway, these are **not strategically important** activities for us.'",
+          "kind": "word_bank",
+          "slots": [
+            "non-core"
+          ],
+          "acceptedAnswers": [
+            "non-core",
+            "non core"
+          ],
+          "displayAnswer": "non-core"
+        },
+        {
+          "numberLabel": "3a",
+          "prompt": "'**It** has shown that it would be cheaper to manage our IT networks ourselves, rather than getting another organization to take care of them.'",
+          "kind": "word_bank",
+          "slots": [
+            "transaction cost analysis"
+          ],
+          "displayAnswer": "Transaction cost analysis"
+        },
+        {
+          "numberLabel": "3b",
+          "prompt": "'It has shown that it would be cheaper to manage our IT networks ourselves, rather than **getting another organization to take care of them**.'",
+          "kind": "word_bank",
+          "slots": [
+            "outsourcing them"
+          ],
+          "acceptedAnswers": [
+            "outsourcing them",
+            "subcontracting them",
+            "farming them out"
+          ],
+          "displayAnswer": "outsourcing them / subcontracting them / farming them out"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "'Only we know how to make this paint, and this gives us a great advantage. But if our rivals steal our industrial secrets, we will lose **it**.'",
+          "kind": "word_bank",
+          "slots": [
+            "our competitive edge"
+          ],
+          "displayAnswer": "our competitive edge"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "'**The way we do things round here** is based on advanced pharmaceutical research by the best minds in Europe.'",
+          "kind": "word_bank",
+          "slots": [
+            "our corporate culture"
+          ],
+          "displayAnswer": "Our corporate culture"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "32.2",
+      "instruction": "Which area of BPO (a–e) in B opposite is referred to in each of these situations (1–5)?",
+      "contextPassage": "A company started outsourcing to different specialized firms and found that:",
+      "sharedChoices": [
+        {
+          "label": "a — purchasing",
+          "value": "a"
+        },
+        {
+          "label": "b — payroll",
+          "value": "b"
+        },
+        {
+          "label": "c — billing or invoicing",
+          "value": "c"
+        },
+        {
+          "label": "d — technical support",
+          "value": "d"
+        },
+        {
+          "label": "e — marketing",
+          "value": "e"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "employees started to complain that overtime payments had been miscalculated.",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — payroll"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "its product brochures were much better and led to more sales.",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — marketing"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "the machines that it sold were better maintained.",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — technical support"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "customers complained that they were being bullied for payment.",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — billing or invoicing"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "the cost of its company cars had gone down.",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — purchasing"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "32.3",
+      "instruction": "Look at A and C opposite. Then read the article and say if the statements are true or false.",
+      "contextPassage": "Why have councils fallen out of love with outsourcing vital services?\n\nA Guardian investigation of the 36 strategic public-private partnerships (PPPs), where local government authorities outsource activities to commercial companies, has found that 13 of the contracts signed between 2000 and 2007 — which ranged from seven to 15 years and covered IT, back-office functions, property management and highways — have since gone back in-house, either at the end of contract or as a result of early terminations. That means that in more than a third (36%) of cases, councils found that delivering services in-house could save more than by outsourcing to commercial companies.\n\nFrom the outset, Cumbria came face to face with the rigidity in its private contracts. The council committed to one of the first major public-private partnerships for highways and building management in 2001, and it outsourced a host of services from roadworks to IT in the subsequent years.\n\nInstead of the cost-efficiencies hoped for, Cumbria's councillors say they tussled with contractors and lacked the bargaining power to keep prices down. They say that the private companies could name the price for any additional out-of-contract services that arose. When the contracts for highways and roadworks went up for renewal between 2011 and 2012, the Conservative council leader Eddie Martin fought off political pressure and brought all highways and road operations back in-house.\n\n\"I was leading a very committed group of Conservatives and it was somewhat anathema to think about insourcing,\" says Martin. \"The government says that outsourcing is everything, but while it might get you an initial cheaper price, that price simply doesn't last, you lose flexibility, and it causes a great deal of unrest.\" Now, Cumbria estimates it saves £1.8m each year on highway and road services. And when disaster strikes, like the recent floods, it says it can deploy staff in a heartbeat, as council staff don't need to negotiate on out-of-contract work.",
+      "sharedChoices": [
+        {
+          "label": "True",
+          "value": "true"
+        },
+        {
+          "label": "False",
+          "value": "false"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Outsourcing always saves money for local government authorities.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False — Money may be saved initially, but contracts are often more expensive in the longer term."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "About two-thirds of public-private partnership contracts have continued, according to the survey.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Cumbria only outsourced highway maintenance.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False — It outsourced a range of services from highways and roadworks to IT."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Cumbria managed to keep prices lower than they would have been in-house.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False — They ended up spending more."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Some of the area's Conservative councillors continue to be in favour of outsourcing.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Apart from cost, flexibility and unrest among employees are given as reasons for bringing back services in-house.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Is outsourcing an issue in your country? Why? / Why not? Give examples."
+  ],
+  "overToYouSampleAnswer": [
+    "Here in India, we have benefited greatly from outsourcing. Many of our graduates work in call centres for UK banks. But outsourcing is increasing in other areas which require higher levels of expertise, for example software development."
+  ]
+}

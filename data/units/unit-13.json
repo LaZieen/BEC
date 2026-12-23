@@ -1,0 +1,575 @@
+{
+  "unit": 13,
+  "category": "Quality",
+  "title": "Quality standards",
+  "bookTheoryPage": 34,
+  "bookExercisePage": 35,
+  "pdfPages": [
+    35,
+    36
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Standards and certification",
+      "paragraphs": [
+        "The International Organization for Standardization is based in Geneva. It is a network of national standards institutes in over 160 countries working in partnership with international organizations, governments, industry, business and consumer representatives.",
+        "ISO has developed more than 21,000 International Standards, which it says are 'documented agreements containing technical specifications or other precise criteria and guidelines to ensure that materials, products, processes and services are fit — suitable — for purpose'. There are two series of standards for management systems:",
+        "• the ISO 9000 series on quality management, which 'gives the requirements for quality management systems ... the standard for providing assurance about the ability to satisfy quality requirements and to enhance customer satisfaction in supplier-customer relationships'.",
+        "• the ISO 14000 series on environmental management 'for organizations wishing to operate in an environmentally sustainable manner' (see Unit 51).",
+        "Organizations can apply for certification to ISO 9001:2015 and ISO 14001:2015. These are generic standards that can be applied to any industry.",
+        "There are also specific standards for particular industries, for example ISO 9000-3 for computer software.",
+        "Note: singular: criterion; plural: criteria"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "ISO 9000 and others",
+      "paragraphs": [
+        "The ISO 9000 standards put particular importance on:",
+        "a the role of top management in setting policies for quality — top managers have to be seen to be involved in quality issues, not leaving this to middle management",
+        "b statutory and regulatory requirements — for example, the car industry has to pay particular attention to safety and environmental laws, and standards in relation to the components that it uses",
+        "c measurable objectives — we have to be able to measure quality and by how much it is improving",
+        "d resource management — how you manage the inputs to your products, for example in human resources and materials",
+        "e monitoring customer satisfaction — customers are the ultimate judges of quality and we have to constantly check and improve the 'score' that they give us",
+        "f training effectiveness — the training of our staff is an investment and we have to measure how effective it is in terms of our future profitability",
+        "g continual improvement — 100 per cent quality is never achieved and there is always room for improvement (this is what the Japanese call kaizen)"
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u13-v01",
+      "term": "apply for certification",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Organizations can apply for certification to ISO 9001:2015 and ISO 14001:2015."
+    },
+    {
+      "id": "u13-v02",
+      "term": "continual improvement",
+      "section": "B",
+      "inIndex": true,
+      "definition": "100 per cent quality is never achieved and there is always room for improvement (this is what the Japanese call kaizen)",
+      "context": "g continual improvement — 100 per cent quality is never achieved and there is always room for improvement (this is what the Japanese call kaizen)"
+    },
+    {
+      "id": "u13-v03",
+      "term": "crisis",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u13-v04",
+      "term": "customer satisfaction",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• the ISO 9000 series on quality management, which 'gives the requirements for quality management systems ... the standard for providing assurance about the ability to satisfy quality requirements and to enhance customer satisfaction in supplier-customer relationships'."
+    },
+    {
+      "id": "u13-v05",
+      "term": "environmental management",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• the ISO 14000 series on environmental management 'for organizations wishing to operate in an environmentally sustainable manner' (see Unit 51)."
+    },
+    {
+      "id": "u13-v06",
+      "term": "fit for purpose",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u13-v07",
+      "term": "generic standards",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These are generic standards that can be applied to any industry."
+    },
+    {
+      "id": "u13-v08",
+      "term": "human resources",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "d resource management — how you manage the inputs to your products, for example in human resources and materials"
+    },
+    {
+      "id": "u13-v09",
+      "term": "input",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u13-v10",
+      "term": "International Organization for Standardization",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Based in Geneva",
+      "context": "The International Organization for Standardization is based in Geneva."
+    },
+    {
+      "id": "u13-v11",
+      "term": "International Standards",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "ISO has developed more than 21,000 International Standards, which it says are 'documented agreements containing technical specifications or other precise criteria and guidelines to ensure that materials, products, processes and services are fit — suitable — for purpose'."
+    },
+    {
+      "id": "u13-v12",
+      "term": "kaizen",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "g continual improvement — 100 per cent quality is never achieved and there is always room for improvement (this is what the Japanese call kaizen)"
+    },
+    {
+      "id": "u13-v13",
+      "term": "materials",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "ISO has developed more than 21,000 International Standards, which it says are 'documented agreements containing technical specifications or other precise criteria and guidelines to ensure that materials, products, processes and services are fit — suitable — for purpose'."
+    },
+    {
+      "id": "u13-v14",
+      "term": "measurable objective",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u13-v15",
+      "term": "put ideas into practice",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u13-v16",
+      "term": "quality management system",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u13-v17",
+      "term": "regulatory requirements",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "b statutory and regulatory requirements — for example, the car industry has to pay particular attention to safety and environmental laws, and standards in relation to the components that it uses"
+    },
+    {
+      "id": "u13-v18",
+      "term": "resource management",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "d resource management — how you manage the inputs to your products, for example in human resources and materials"
+    },
+    {
+      "id": "u13-v19",
+      "term": "standards institute",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u13-v20",
+      "term": "statutory requirements",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u13-v21",
+      "term": "supplier-customer relationship",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u13-v22",
+      "term": "technical specifications",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "ISO has developed more than 21,000 International Standards, which it says are 'documented agreements containing technical specifications or other precise criteria and guidelines to ensure that materials, products, processes and services are fit — suitable — for purpose'."
+    },
+    {
+      "id": "u13-v23",
+      "term": "top management",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "a the role of top management in setting policies for quality — top managers have to be seen to be involved in quality issues, not leaving this to middle management"
+    },
+    {
+      "id": "u13-v24",
+      "term": "training effectiveness",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "f training effectiveness — the training of our staff is an investment and we have to measure how effective it is in terms of our future profitability"
+    },
+    {
+      "id": "u13-v25",
+      "term": "standards institutes",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "It is a network of national standards institutes in over 160 countries working in partnership with international organizations, governments, industry, business and consumer representatives."
+    },
+    {
+      "id": "u13-v26",
+      "term": "criteria",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "ISO has developed more than 21,000 International Standards, which it says are 'documented agreements containing technical specifications or other precise criteria and guidelines to ensure that materials, products, processes and services are fit — suitable — for purpose'."
+    },
+    {
+      "id": "u13-v27",
+      "term": "fit",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "ISO has developed more than 21,000 International Standards, which it says are 'documented agreements containing technical specifications or other precise criteria and guidelines to ensure that materials, products, processes and services are fit — suitable — for purpose'."
+    },
+    {
+      "id": "u13-v29",
+      "term": "quality management",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• the ISO 9000 series on quality management, which 'gives the requirements for quality management systems ... the standard for providing assurance about the ability to satisfy quality requirements and to enhance customer satisfaction in supplier-customer relationships'."
+    },
+    {
+      "id": "u13-v30",
+      "term": "quality",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• the ISO 9000 series on quality management, which 'gives the requirements for quality management systems ... the standard for providing assurance about the ability to satisfy quality requirements and to enhance customer satisfaction in supplier-customer relationships'."
+    },
+    {
+      "id": "u13-v31",
+      "term": "management systems",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "There are two series of standards for management systems:"
+    },
+    {
+      "id": "u13-v34",
+      "term": "environmentally sustainable",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• the ISO 14000 series on environmental management 'for organizations wishing to operate in an environmentally sustainable manner' (see Unit 51)."
+    },
+    {
+      "id": "u13-v35",
+      "term": "generic",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "These are generic standards that can be applied to any industry."
+    },
+    {
+      "id": "u13-v36",
+      "term": "standards",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "It is a network of national standards institutes in over 160 countries working in partnership with international organizations, governments, industry, business and consumer representatives."
+    },
+    {
+      "id": "u13-v37",
+      "term": "criterion",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: singular: criterion; plural: criteria"
+    },
+    {
+      "id": "u13-v39",
+      "term": "management",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "There are two series of standards for management systems:"
+    },
+    {
+      "id": "u13-v40",
+      "term": "statutory",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "b statutory and regulatory requirements — for example, the car industry has to pay particular attention to safety and environmental laws, and standards in relation to the components that it uses"
+    },
+    {
+      "id": "u13-v41",
+      "term": "regulatory",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "b statutory and regulatory requirements — for example, the car industry has to pay particular attention to safety and environmental laws, and standards in relation to the components that it uses"
+    },
+    {
+      "id": "u13-v42",
+      "term": "requirements",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• the ISO 9000 series on quality management, which 'gives the requirements for quality management systems ... the standard for providing assurance about the ability to satisfy quality requirements and to enhance customer satisfaction in supplier-customer relationships'."
+    },
+    {
+      "id": "u13-v44",
+      "term": "inputs",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "d resource management — how you manage the inputs to your products, for example in human resources and materials"
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "13.1",
+      "instruction": "Complete the table with the missing verb, noun(s), and adjective forms from the unit.",
+      "lines": [
+        "Verb | Noun(s) | Adjective",
+        "1 _____ | application | applied",
+        "2 certify | certificate, _____ | certified",
+        "3 standardize | _____ | standardized"
+      ],
+      "answerKey": [
+        "apply; application; applied",
+        "certify; certificate, certification; certified",
+        "standardize; standard(s), standardization; standardized"
+      ]
+    },
+    {
+      "exerciseRef": "13.2",
+      "instruction": "Complete each sentence using the correct form of the word from the line with the same number in the table in 13.1 above.",
+      "lines": [
+        "1 They told us to bring in ISO-approved consultants to check our operations and make our _____ through them.",
+        "2 The _____ process was very long and we had to provide vast amounts of documentation before we could be _____.",
+        "3 Now we can put the ISO 9000 logo on all our literature. We've _____ all our documentation so that it's clearly visible. Our clients feel reassured — in fact, they love it!"
+      ],
+      "answerKey": [
+        "1 application",
+        "2 certification, certified",
+        "3 standardized"
+      ]
+    },
+    {
+      "exerciseRef": "13.3",
+      "instruction": "Here are some examples of work on quality at a company producing car components. Match each one with an aspect of quality in B opposite.",
+      "lines": [
+        "1 All the people in the call centre were sent on a course to develop their sense of teamwork, and this increased sales by 15 per cent.",
+        "2 The senior managers invited a quality expert to do a consultancy project on production quality.",
+        "3 The production manager looked at the latest regulations on car safety on a government Ministry of Transport website.",
+        "4 Employees are always paid bonuses for suggesting improvements, however small.",
+        "5 The company developed new software to analyze quality data more closely.",
+        "6 They have checked the quality procedures in place for the components used at all of their suppliers.",
+        "7 The car firms who buy the company's components are totally satisfied."
+      ],
+      "answerKey": [
+        "1 f 2 a 3 b 4 g",
+        "5 c 6 d 7 e"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "13.1",
+      "instruction": "Complete the table with the missing verb, noun(s), and adjective forms from the unit.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Complete the missing verb and noun forms in the table.",
+          "kind": "table_fill",
+          "tableHeaders": [
+            "Verb",
+            "Noun(s)",
+            "Adjective"
+          ],
+          "tableRows": [
+            [
+              "_____",
+              "application",
+              "applied"
+            ],
+            [
+              "certify",
+              "certificate, _____",
+              "certified"
+            ],
+            [
+              "standardize",
+              "_____, _____",
+              "standardized"
+            ]
+          ],
+          "slots": [
+            "apply",
+            "certification",
+            "standard(s)",
+            "standardization"
+          ],
+          "displayAnswer": "apply; certification; standard(s), standardization"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "13.2",
+      "instruction": "Complete each sentence using the correct form of the word from the line with the same number in the table in 13.1 above.",
+      "distractorPool": [
+        "apply",
+        "applied",
+        "certify",
+        "certificate",
+        "standard",
+        "standardization"
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "They told us to bring in ISO-approved consultants to check our operations and make our _____ through them.",
+          "kind": "word_bank",
+          "slots": [
+            "application"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "The _____ process was very long and we had to provide vast amounts of documentation before we could be _____.",
+          "kind": "word_bank",
+          "slots": [
+            "certification",
+            "certified"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Now we can put the ISO 9000 logo on all our literature. We've _____ all our documentation so that it's clearly visible. Our clients feel reassured — in fact, they love it!",
+          "kind": "word_bank",
+          "slots": [
+            "standardized"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "13.3",
+      "instruction": "Here are some examples of work on quality at a company producing car components. Match each one with an aspect of quality in B opposite.",
+      "sharedChoices": [
+        {
+          "label": "a — the role of top management in setting policies for quality",
+          "value": "a"
+        },
+        {
+          "label": "b — statutory and regulatory requirements",
+          "value": "b"
+        },
+        {
+          "label": "c — measurable objectives",
+          "value": "c"
+        },
+        {
+          "label": "d — resource management",
+          "value": "d"
+        },
+        {
+          "label": "e — monitoring customer satisfaction",
+          "value": "e"
+        },
+        {
+          "label": "f — training effectiveness",
+          "value": "f"
+        },
+        {
+          "label": "g — continual improvement",
+          "value": "g"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "All the people in the call centre were sent on a course to develop their sense of teamwork, and this increased sales by 15 per cent.",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — training effectiveness"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "The senior managers invited a quality expert to do a consultancy project on production quality.",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — the role of top management in setting policies for quality"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The production manager looked at the latest regulations on car safety on a government Ministry of Transport website.",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — statutory and regulatory requirements"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Employees are always paid bonuses for suggesting improvements, however small.",
+          "kind": "choice",
+          "correctChoice": "g",
+          "displayAnswer": "g — continual improvement"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "The company developed new software to analyze quality data more closely.",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — measurable objectives"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "They have checked the quality procedures in place for the components used at all of their suppliers.",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — resource management"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "The car firms who buy the company's components are totally satisfied.",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — monitoring customer satisfaction"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Find out about an organization (perhaps your own, or one of its suppliers) that has adopted standards such as ISO 9000. Identify one of the ways in which this has changed the way that the company works."
+  ],
+  "overToYouSampleAnswer": [
+    "Since we adopted ISO 9000, the company has been affected in the following ways: top managers — not just middle managers — have been involved in quality issues; we pay much more attention to regulatory requirements on product safety; we have put in place measurable objectives so that we can..."
+  ]
+}

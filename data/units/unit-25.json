@@ -1,0 +1,543 @@
+{
+  "unit": 25,
+  "category": "Marketing",
+  "title": "Knowing your customers 1",
+  "bookTheoryPage": 58,
+  "bookExercisePage": 59,
+  "pdfPages": [
+    59,
+    60
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Market intelligence and market research",
+      "paragraphs": [
+        "Market intelligence is knowing about the latest trends in a market — the people or organizations who buy or might buy something. These trends include changes in buyers' needs, new products that competitors are developing, and so on. Some intelligence can be gathered by salespeople reporting what they see going on when they visit customers, etc. Or it might be gathered by companies sending mystery shoppers — researchers who pretend to be real consumers — who go into shops to see how the company's products are displayed, how salespeople behave, etc.",
+        "However, finding out fully about a market requires systematic market research or marketing research. A specialized company that carries this out is a market research firm. Research can be carried out using secondary data — information that already exists and is publicly available — and primary data — information collected for a specific purpose."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Research stages",
+      "paragraphs": [
+        "Research takes place in these stages:",
+        "a Define the problem and the research objectives — identify the exact purpose of the research.",
+        "b Develop the research plan — decide how the research is to be carried out.",
+        "c Collect the data — gather the information. Primary data can be collected through:",
+        "• observational approach — for example, watching how shoppers behave in shops when choosing between different products.",
+        "• focus group — a small group of people is invited to discuss a product, service, organization, etc. with a moderator — a specialist in running group discussions like this.",
+        "• online focus group — a group of people discuss the product, etc. online in a chat room discussion between several people on the internet.",
+        "• survey research — a questionnaire is given to people face to face, for example in mall intercepts — people are stopped and interviewed in shopping centres or, again, on the internet. Website users are increasingly receiving questionnaires in this way.",
+        "• behavioural data — information about what people actually buy, rather than what they say they buy or might buy (see data mining in Unit 27).",
+        "• experimental research, involving testing hypotheses — possible explanations or causes — in scientific experiments to find the correct one. Research such as this may use samples of people who are representative of larger groups; the opinions, characteristics, etc. of the sample are the same as those of the wider group.",
+        "d Analyse the data, using statistical techniques — mathematical methods are used to analyse large amounts of data and draw conclusions from it — find key information of use to marketers.",
+        "e Present the findings — the researchers communicate what they have found in their research to the organization."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Marketing plans",
+      "paragraphs": [
+        "The findings may be used by the company as input to their marketing plan for a particular product or service. The plan includes the marketing mix (see Unit 23) required to achieve desired results. This type of plan is tactical or operational — relating to the selection, timing and spending on each element of the mix.",
+        "A grand plan affecting a company's whole future direction is its strategic marketing plan."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u25-v01",
+      "term": "analyse the data",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "d Analyse the data, using statistical techniques — mathematical methods are used to analyse large amounts of data and draw conclusions from it — find key information of use to marketers."
+    },
+    {
+      "id": "u25-v02",
+      "term": "behavioural data",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Information about what people actually buy, rather than what they say they buy or might buy",
+      "context": "• behavioural data — information about what people actually buy, rather than what they say they buy or might buy (see data mining in Unit 27)."
+    },
+    {
+      "id": "u25-v03",
+      "term": "chat room",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• online focus group — a group of people discuss the product, etc. online in a chat room discussion between several people on the internet."
+    },
+    {
+      "id": "u25-v04",
+      "term": "collect the data",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Gather the information",
+      "context": "c Collect the data — gather the information."
+    },
+    {
+      "id": "u25-v05",
+      "term": "define the problem",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "a Define the problem and the research objectives — identify the exact purpose of the research."
+    },
+    {
+      "id": "u25-v06",
+      "term": "define the research objectives",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "a Define the problem and the research objectives — identify the exact purpose of the research."
+    },
+    {
+      "id": "u25-v07",
+      "term": "direct approach",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u25-v08",
+      "term": "draw conclusions",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "d Analyse the data, using statistical techniques — mathematical methods are used to analyse large amounts of data and draw conclusions from it — find key information of use to marketers."
+    },
+    {
+      "id": "u25-v09",
+      "term": "experimental research",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• experimental research, involving testing hypotheses — possible explanations or causes — in scientific experiments to find the correct one."
+    },
+    {
+      "id": "u25-v10",
+      "term": "focus group",
+      "section": "B",
+      "inIndex": true,
+      "definition": "A small group of people is invited to discuss a product, service, organization, etc.",
+      "context": "• focus group — a small group of people is invited to discuss a product, service, organization, etc. with a moderator — a specialist in running group discussions like this."
+    },
+    {
+      "id": "u25-v11",
+      "term": "latest trend",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Market intelligence is knowing about the latest trends in a market — the people or organizations who buy or might buy something."
+    },
+    {
+      "id": "u25-v12",
+      "term": "mall intercept",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• survey research — a questionnaire is given to people face to face, for example in mall intercepts — people are stopped and interviewed in shopping centres or, again, on the internet."
+    },
+    {
+      "id": "u25-v13",
+      "term": "market",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The people or organizations who buy or might buy something",
+      "context": "Market intelligence is knowing about the latest trends in a market — the people or organizations who buy or might buy something."
+    },
+    {
+      "id": "u25-v14",
+      "term": "market intelligence",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Knowing about the latest trends in a market — the people or organizations who buy or might buy something",
+      "context": "Market intelligence is knowing about the latest trends in a market — the people or organizations who buy or might buy something."
+    },
+    {
+      "id": "u25-v15",
+      "term": "market research",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "However, finding out fully about a market requires systematic market research or marketing research."
+    },
+    {
+      "id": "u25-v16",
+      "term": "market research firm",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "A specialized company that carries this out is a market research firm."
+    },
+    {
+      "id": "u25-v17",
+      "term": "marketing mix",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "The plan includes the marketing mix (see Unit 23) required to achieve desired results."
+    },
+    {
+      "id": "u25-v18",
+      "term": "marketing plan",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "The findings may be used by the company as input to their marketing plan for a particular product or service."
+    },
+    {
+      "id": "u25-v19",
+      "term": "marketing research",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "However, finding out fully about a market requires systematic market research or marketing research."
+    },
+    {
+      "id": "u25-v20",
+      "term": "marketing research firm",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u25-v21",
+      "term": "moderator",
+      "section": "B",
+      "inIndex": true,
+      "definition": "A specialist in running group discussions like this",
+      "context": "• focus group — a small group of people is invited to discuss a product, service, organization, etc. with a moderator — a specialist in running group discussions like this."
+    },
+    {
+      "id": "u25-v22",
+      "term": "mystery shopper",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Or it might be gathered by companies sending mystery shoppers — researchers who pretend to be real consumers — who go into shops to see how the company's products are displayed, how salespeople behave, etc."
+    },
+    {
+      "id": "u25-v23",
+      "term": "observational approach",
+      "section": "B",
+      "inIndex": true,
+      "definition": "For example, watching how shoppers behave in shops when choosing between different products",
+      "context": "• observational approach — for example, watching how shoppers behave in shops when choosing between different products."
+    },
+    {
+      "id": "u25-v24",
+      "term": "online focus group",
+      "section": "B",
+      "inIndex": true,
+      "definition": "A group of people discuss the product, etc. online in a chat room discussion between several people on the internet",
+      "context": "• online focus group — a group of people discuss the product, etc. online in a chat room discussion between several people on the internet."
+    },
+    {
+      "id": "u25-v25",
+      "term": "operational",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Relating to the selection, timing and spending on each element of the mix",
+      "context": "This type of plan is tactical or operational — relating to the selection, timing and spending on each element of the mix."
+    },
+    {
+      "id": "u25-v26",
+      "term": "present the findings",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "e Present the findings — the researchers communicate what they have found in their research to the organization."
+    },
+    {
+      "id": "u25-v27",
+      "term": "primary data",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Information collected for a specific purpose",
+      "context": "Research can be carried out using secondary data — information that already exists and is publicly available — and primary data — information collected for a specific purpose."
+    },
+    {
+      "id": "u25-v28",
+      "term": "questionnaire",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Given to people face to face, for example in mall intercepts, or on the internet",
+      "context": "• survey research — a questionnaire is given to people face to face, for example in mall intercepts — people are stopped and interviewed in shopping centres or, again, on the internet."
+    },
+    {
+      "id": "u25-v29",
+      "term": "research objectives",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Identify the exact purpose of the research",
+      "context": "a Define the problem and the research objectives — identify the exact purpose of the research."
+    },
+    {
+      "id": "u25-v30",
+      "term": "researcher",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u25-v31",
+      "term": "sample",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Research such as this may use samples of people who are representative of larger groups; the opinions, characteristics, etc. of the sample are the same as those of the wider group."
+    },
+    {
+      "id": "u25-v32",
+      "term": "secondary data",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Information that already exists and is publicly available",
+      "context": "Research can be carried out using secondary data — information that already exists and is publicly available — and primary data — information collected for a specific purpose."
+    },
+    {
+      "id": "u25-v33",
+      "term": "strategic marketing plan",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "A grand plan affecting a company's whole future direction is its strategic marketing plan."
+    },
+    {
+      "id": "u25-v34",
+      "term": "survey research",
+      "section": "B",
+      "inIndex": true,
+      "definition": "A questionnaire is given to people face to face, for example in mall intercepts",
+      "context": "• survey research — a questionnaire is given to people face to face, for example in mall intercepts — people are stopped and interviewed in shopping centres or, again, on the internet."
+    },
+    {
+      "id": "u25-v35",
+      "term": "tactical",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "This type of plan is tactical or operational — relating to the selection, timing and spending on each element of the mix."
+    },
+    {
+      "id": "u25-v36",
+      "term": "test a hypothesis",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• experimental research, involving testing hypotheses — possible explanations or causes — in scientific experiments to find the correct one."
+    },
+    {
+      "id": "u25-v37",
+      "term": "latest trends",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Market intelligence is knowing about the latest trends in a market — the people or organizations who buy or might buy something."
+    },
+    {
+      "id": "u25-v38",
+      "term": "mystery shoppers",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Researchers who pretend to be real consumers",
+      "context": "Or it might be gathered by companies sending mystery shoppers — researchers who pretend to be real consumers — who go into shops to see how the company's products are displayed, how salespeople behave, etc."
+    },
+    {
+      "id": "u25-v41",
+      "term": "the research objectives",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Identify the exact purpose of the research",
+      "context": "a Define the problem and the research objectives — identify the exact purpose of the research."
+    },
+    {
+      "id": "u25-v42",
+      "term": "develop the research plan",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Decide how the research is to be carried out",
+      "context": "b Develop the research plan — decide how the research is to be carried out."
+    },
+    {
+      "id": "u25-v45",
+      "term": "intercepts",
+      "section": "B",
+      "inIndex": false,
+      "definition": "People are stopped and interviewed in shopping centres or, again, on the internet",
+      "context": "• survey research — a questionnaire is given to people face to face, for example in mall intercepts — people are stopped and interviewed in shopping centres or, again, on the internet."
+    },
+    {
+      "id": "u25-v47",
+      "term": "hypotheses",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Possible explanations or causes",
+      "context": "• experimental research, involving testing hypotheses — possible explanations or causes — in scientific experiments to find the correct one."
+    },
+    {
+      "id": "u25-v48",
+      "term": "samples",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Research such as this may use samples of people who are representative of larger groups; the opinions, characteristics, etc. of the sample are the same as those of the wider group."
+    },
+    {
+      "id": "u25-v49",
+      "term": "researchers",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Or it might be gathered by companies sending mystery shoppers — researchers who pretend to be real consumers — who go into shops to see how the company's products are displayed, how salespeople behave, etc."
+    },
+    {
+      "id": "u25-v50",
+      "term": "tactical or operational",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Relating to the selection, timing and spending on each element of the mix",
+      "context": "This type of plan is tactical or operational — relating to the selection, timing and spending on each element of the mix."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "25.2",
+      "instruction": "Match these stages (1-5) in a market research project with the stages (a-e) in B opposite.",
+      "lines": [
+        "1 Researchers stopped people in the street and asked them into the rooms to taste three different new instant coffees. They asked which one they preferred and got them to answer a questionnaire.",
+        "2 Information from the tastings was analysed — not only the numbers of people who preferred each type of coffee, but also their professions, social class, etc.",
+        "3 Managers from the market research firm were invited by Nestlé to its offices in Zurich. The research firm recommended that the coffee to be marketed should be the least strong of the three that had been tested, along with many other conclusions that would affect the marketing plan.",
+        "4 Researchers decided that they would need a sample of at least 1,000 coffee drinkers in each major European country. They rented rooms in buildings on busy streets in Paris and other European capitals where they could get people to taste the possible new types of coffee.",
+        "5 A foods company wanted to find out if there would be a market for a new instant coffee in Europe. It contacted Nielsen, a market research firm."
+      ],
+      "answerKey": [
+        "1 c 2 d 3 e 4 b 5 a"
+      ]
+    },
+    {
+      "exerciseRef": "25.3",
+      "instruction": "Look at C opposite. Does each of these examples relate to a) an operational/tactical marketing plan, or b) a strategic marketing plan?",
+      "lines": [
+        "Following market research:",
+        "1 Northwest Airlines merged with Delta Airlines to guarantee their future.",
+        "2 Ford selected the TV programmes during which its new Fiesta model would be advertised.",
+        "3 IBM sold its PC business to Lenovo.",
+        "4 Nokia started including a satellite navigation feature on its mobile phones.",
+        "5 Apple cut the price of its iPod."
+      ],
+      "answerKey": [
+        "1 b 2 a 3 b 4 a 5 a"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "25.2",
+      "instruction": "Match these stages (1-5) in a market research project with the stages (a-e) in B opposite.",
+      "sharedChoices": [
+        { "label": "a — Define the problem and the research objectives", "value": "a" },
+        { "label": "b — Develop the research plan", "value": "b" },
+        { "label": "c — Collect the data", "value": "c" },
+        { "label": "d — Analyse the data", "value": "d" },
+        { "label": "e — Present the findings", "value": "e" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Researchers stopped people in the street and asked them into the rooms to taste three different new instant coffees. They asked which one they preferred and got them to answer a questionnaire.",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — Collect the data"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Information from the tastings was analysed — not only the numbers of people who preferred each type of coffee, but also their professions, social class, etc.",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — Analyse the data"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Managers from the market research firm were invited by Nestlé to its offices in Zurich. The research firm recommended that the coffee to be marketed should be the least strong of the three that had been tested, along with many other conclusions that would affect the marketing plan.",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — Present the findings"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Researchers decided that they would need a sample of at least 1,000 coffee drinkers in each major European country. They rented rooms in buildings on busy streets in Paris and other European capitals where they could get people to taste the possible new types of coffee.",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — Develop the research plan"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "A foods company wanted to find out if there would be a market for a new instant coffee in Europe. It contacted Nielsen, a market research firm.",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — Define the problem and the research objectives"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "25.3",
+      "instruction": "Look at C opposite. Does each of these examples relate to a) an operational/tactical marketing plan, or b) a strategic marketing plan?",
+      "contextPassage": "Following market research:",
+      "sharedChoices": [
+        { "label": "a — operational/tactical marketing plan", "value": "a" },
+        { "label": "b — strategic marketing plan", "value": "b" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Northwest Airlines merged with Delta Airlines to guarantee their future.",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — strategic marketing plan"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Ford selected the TV programmes during which its new Fiesta model would be advertised.",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — operational/tactical marketing plan"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "IBM sold its PC business to Lenovo.",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — strategic marketing plan"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Nokia started including a satellite navigation feature on its mobile phones.",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — operational/tactical marketing plan"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Apple cut the price of its iPod.",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — operational/tactical marketing plan"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Describe one type of market research that your organization, or one you would like to work for, carries out, and some of its findings."
+  ],
+  "overToYouSampleAnswer": [
+    "I work in the marketing department of a car company. We organize regular market research to see what people think of our models and those of our competitors. The latest findings are that people are looking more and more for environmentally friendly cars."
+  ]
+}

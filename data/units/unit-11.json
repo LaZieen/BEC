@@ -1,0 +1,635 @@
+{
+  "unit": 11,
+  "category": "The Human Dimension",
+  "title": "Equality and diversity",
+  "bookTheoryPage": 30,
+  "bookExercisePage": 31,
+  "pdfPages": [
+    31,
+    32
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Equality",
+      "paragraphs": [
+        "If people are treated differently from each other in an unfair way, they are discriminated against. Discriminatory practices might be based on someone's:",
+        "• race",
+        "• age",
+        "• gender",
+        "• education",
+        "• geographic origin",
+        "• disability",
+        "• sexual orientation — heterosexual, homosexual, etc.",
+        "• family status — married, single, etc.",
+        "• social background — someone's social class",
+        "For example, if a woman is unfairly treated just because she is a woman, she is a victim of sexism at work, sexist attitudes or sex discrimination. In many organizations, women complain about the glass ceiling that allows them to get to a particular level but no further. Stereotypical — fixed and unjustified — ideas about what men and women can do, and about the roles — jobs and activities — that they can have, constitute gender stereotyping. If someone is treated unfairly because of their race or ethnicity, they are a victim of racial discrimination or racism. Offensive remarks about someone's race are racist and the person making them is a racist.",
+        "Older people discriminated against because of their age are victims of ageism and ageist attitudes. In the US, affirmative action is when help is given in education and employment to groups who were previously discriminated against. In Britain, affirmative action is known as equal opportunities. These actions are also called positive discrimination in both countries. Some companies have an equal opportunities policy or dignity at work policy covering all the issues above, which is designed to increase equality — treating people fairly and in the same way."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Diversity",
+      "paragraphs": [
+        "Many organizations now aim for diversity in the workforce, with policies that encourage inclusion of employees from as many different backgrounds as possible. This goes beyond equal opportunities, and enables an organization to keep up with social and demographic changes — changes in the make-up of society and the population as a whole. Examples of such changes include increases in the number of women, older workers, and ethnic minorities — people from particular countries and racial groups. Organizations are looking for a diverse workforce.",
+        "(See Unit 50 for the importance of diversity in social reporting.)"
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Word combinations with 'diversity'",
+      "paragraphs": [
+        "• diversity training — teaching employees about the importance of diversity",
+        "• diversity initiative — an action designed to increase diversity",
+        "• diversity statement — a company's communication about their attitude to diversity",
+        "• diversity strategy — a long-term plan for putting diversity into action",
+        "• diversity management — how diversity is managed in a company or companies in general",
+        "• diversity programme — a series of actions designed to put diversity into practice",
+        "Note: BrE: programme; AmE: program. In connection with computers, program is always used."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u11-v01",
+      "term": "affirmative action",
+      "section": "A",
+      "inIndex": true,
+      "definition": "When help is given in education and employment to groups who were previously discriminated against",
+      "context": "In the US, affirmative action is when help is given in education and employment to groups who were previously discriminated against."
+    },
+    {
+      "id": "u11-v02",
+      "term": "ageism",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Older people discriminated against because of their age are victims of ageism and ageist attitudes."
+    },
+    {
+      "id": "u11-v03",
+      "term": "ageist attitude",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Older people discriminated against because of their age are victims of ageism and ageist attitudes."
+    },
+    {
+      "id": "u11-v04",
+      "term": "background",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• social background — someone's social class"
+    },
+    {
+      "id": "u11-v05",
+      "term": "demographic",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Relating to changes in the make-up of society and the population as a whole",
+      "context": "This goes beyond equal opportunities, and enables an organization to keep up with social and demographic changes — changes in the make-up of society and the population as a whole."
+    },
+    {
+      "id": "u11-v06",
+      "term": "discriminate against",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Treat people differently from each other in an unfair way",
+      "context": "If people are treated differently from each other in an unfair way, they are discriminated against."
+    },
+    {
+      "id": "u11-v07",
+      "term": "discriminatory",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Discriminatory practices might be based on someone's:"
+    },
+    {
+      "id": "u11-v08",
+      "term": "diverse workforce",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Organizations are looking for a diverse workforce."
+    },
+    {
+      "id": "u11-v09",
+      "term": "diversity",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Many organizations now aim for diversity in the workforce, with policies that encourage inclusion of employees from as many different backgrounds as possible."
+    },
+    {
+      "id": "u11-v10",
+      "term": "diversity initiative",
+      "section": "C",
+      "inIndex": true,
+      "definition": "An action designed to increase diversity",
+      "context": "• diversity initiative — an action designed to increase diversity"
+    },
+    {
+      "id": "u11-v11",
+      "term": "diversity management",
+      "section": "C",
+      "inIndex": true,
+      "definition": "How diversity is managed in a company or companies in general",
+      "context": "• diversity management — how diversity is managed in a company or companies in general"
+    },
+    {
+      "id": "u11-v12",
+      "term": "diversity programme",
+      "section": "C",
+      "inIndex": true,
+      "definition": "A series of actions designed to put diversity into practice",
+      "context": "• diversity programme — a series of actions designed to put diversity into practice"
+    },
+    {
+      "id": "u11-v13",
+      "term": "diversity statement",
+      "section": "C",
+      "inIndex": true,
+      "definition": "A company's communication about their attitude to diversity",
+      "context": "• diversity statement — a company's communication about their attitude to diversity"
+    },
+    {
+      "id": "u11-v14",
+      "term": "diversity training",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Teaching employees about the importance of diversity",
+      "context": "• diversity training — teaching employees about the importance of diversity"
+    },
+    {
+      "id": "u11-v15",
+      "term": "education",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• education"
+    },
+    {
+      "id": "u11-v16",
+      "term": "equal opportunities",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "In Britain, affirmative action is known as equal opportunities."
+    },
+    {
+      "id": "u11-v17",
+      "term": "equal opportunities policy",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some companies have an equal opportunities policy or dignity at work policy covering all the issues above, which is designed to increase equality — treating people fairly and in the same way."
+    },
+    {
+      "id": "u11-v18",
+      "term": "equality",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Treating people fairly and in the same way",
+      "context": "Some companies have an equal opportunities policy or dignity at work policy covering all the issues above, which is designed to increase equality — treating people fairly and in the same way."
+    },
+    {
+      "id": "u11-v19",
+      "term": "ethnicity",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "If someone is treated unfairly because of their race or ethnicity, they are a victim of racial discrimination or racism."
+    },
+    {
+      "id": "u11-v20",
+      "term": "gender stereotyping",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Stereotypical — fixed and unjustified — ideas about what men and women can do, and about the roles — jobs and activities — that they can have, constitute gender stereotyping."
+    },
+    {
+      "id": "u11-v21",
+      "term": "glass ceiling",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "In many organizations, women complain about the glass ceiling that allows them to get to a particular level but no further."
+    },
+    {
+      "id": "u11-v22",
+      "term": "inclusion",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Many organizations now aim for diversity in the workforce, with policies that encourage inclusion of employees from as many different backgrounds as possible."
+    },
+    {
+      "id": "u11-v23",
+      "term": "policy & strategy",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u11-v24",
+      "term": "positive discrimination",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These actions are also called positive discrimination in both countries."
+    },
+    {
+      "id": "u11-v25",
+      "term": "race",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• race"
+    },
+    {
+      "id": "u11-v26",
+      "term": "racial discrimination",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "If someone is treated unfairly because of their race or ethnicity, they are a victim of racial discrimination or racism."
+    },
+    {
+      "id": "u11-v27",
+      "term": "racism",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "If someone is treated unfairly because of their race or ethnicity, they are a victim of racial discrimination or racism."
+    },
+    {
+      "id": "u11-v28",
+      "term": "racist",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Offensive remarks about someone's race are racist and the person making them is a racist."
+    },
+    {
+      "id": "u11-v29",
+      "term": "role",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Jobs and activities",
+      "context": "Stereotypical — fixed and unjustified — ideas about what men and women can do, and about the roles — jobs and activities — that they can have, constitute gender stereotyping."
+    },
+    {
+      "id": "u11-v30",
+      "term": "sex discrimination",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "For example, if a woman is unfairly treated just because she is a woman, she is a victim of sexism at work, sexist attitudes or sex discrimination."
+    },
+    {
+      "id": "u11-v31",
+      "term": "sexism",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "For example, if a woman is unfairly treated just because she is a woman, she is a victim of sexism at work, sexist attitudes or sex discrimination."
+    },
+    {
+      "id": "u11-v32",
+      "term": "sexist attitude",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "For example, if a woman is unfairly treated just because she is a woman, she is a victim of sexism at work, sexist attitudes or sex discrimination."
+    },
+    {
+      "id": "u11-v33",
+      "term": "social changes",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This goes beyond equal opportunities, and enables an organization to keep up with social and demographic changes — changes in the make-up of society and the population as a whole."
+    },
+    {
+      "id": "u11-v34",
+      "term": "stereotypical",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Fixed and unjustified",
+      "context": "Stereotypical — fixed and unjustified — ideas about what men and women can do, and about the roles — jobs and activities — that they can have, constitute gender stereotyping."
+    },
+    {
+      "id": "u11-v36",
+      "term": "age",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• age"
+    },
+    {
+      "id": "u11-v37",
+      "term": "gender",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• gender"
+    },
+    {
+      "id": "u11-v38",
+      "term": "geographic origin",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• geographic origin"
+    },
+    {
+      "id": "u11-v39",
+      "term": "disability",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• disability"
+    },
+    {
+      "id": "u11-v40",
+      "term": "sexual orientation",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Heterosexual, homosexual, etc.",
+      "context": "• sexual orientation — heterosexual, homosexual, etc."
+    },
+    {
+      "id": "u11-v41",
+      "term": "family status",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Married, single, etc.",
+      "context": "• family status — married, single, etc."
+    },
+    {
+      "id": "u11-v42",
+      "term": "social background",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Someone's social class",
+      "context": "• social background — someone's social class"
+    },
+    {
+      "id": "u11-v55",
+      "term": "ethnic minorities",
+      "section": "B",
+      "inIndex": false,
+      "definition": "People from particular countries and racial groups",
+      "context": "Examples of such changes include increases in the number of women, older workers, and ethnic minorities — people from particular countries and racial groups."
+    },
+    {
+      "id": "u11-v59",
+      "term": "diversity strategy",
+      "section": "C",
+      "inIndex": false,
+      "definition": "A long-term plan for putting diversity into action",
+      "context": "• diversity strategy — a long-term plan for putting diversity into action"
+    },
+    {
+      "id": "u11-v62",
+      "term": "program",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: BrE: programme; AmE: program. In connection with computers, program is always used."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "11.1",
+      "instruction": "Complete the table with words from A and B opposite.",
+      "lines": [
+        "Noun | Adjective | Related noun",
+        "age | _____ | _____",
+        "_____ | racist | _____",
+        "sex | _____ | _____",
+        "stereotype | _____ | _____",
+        "_____ | diverse | —",
+        "discrimination | _____ | —",
+        "_____ | equal | —",
+        "_____ | ethnic | —"
+      ],
+      "answerKey": [
+        "Noun | Adjective | Related noun",
+        "age | ageist | ageism",
+        "race | racist | racism",
+        "sex | sexist | sexism",
+        "stereotype | stereotypical | stereotyping",
+        "diversity | diverse | —",
+        "discrimination | discriminatory | —",
+        "equality | equal | —",
+        "ethnicity | ethnic | —"
+      ]
+    },
+    {
+      "exerciseRef": "11.2",
+      "instruction": "Complete these sentences with correct forms of expressions from the table in 11.1 above.",
+      "lines": [
+        "1 When we first joined the company, our roles were _____: he was the marketing risk-taker and I was the conventional accountant.",
+        "2 _____ housing policies confined Blacks and Latinos to neighborhoods close to industrial zones.",
+        "3 'Hispanic' refers to people whose _____ stems from a variety of Spanish-speaking cultures throughout Latin America and the Caribbean.",
+        "4 They accused lenders in Los Angeles of 'systematic _____', saying that blacks were 30 per cent more likely to pay higher interest rates than whites.",
+        "5 The notoriously _____ computer industry rarely puts 50-somethings on permanent employment contracts.",
+        "6 The issues that Lucy raised about _____ in the military can affect women after they get out of the military as well.",
+        "7 The bank has struck a blow for _____ by appointing the first woman executive director to its male-dominated board.",
+        "8 Allowing employees to take unpaid leave to observe a religious or cultural holiday is one policy used to show that an organization encourages _____."
+      ],
+      "answerKey": [
+        "1 stereotypical",
+        "2 Discriminatory (or Racist)",
+        "3 ethnicity (or race)",
+        "4 racism (or discrimination)",
+        "5 ageist",
+        "6 sexism",
+        "7 equality",
+        "8 diversity"
+      ]
+    },
+    {
+      "exerciseRef": "11.3",
+      "instruction": "Match the two parts of these sentences containing expressions from C opposite.",
+      "lines": [
+        "1 People with stronger ethnic identities were more attracted to organizations that described a diversity",
+        "2 One way to assess the potential effectiveness of diversity",
+        "3 About 250 state employees attended the diversity",
+        "4 The company makes its diversity",
+        "5 Affirmative action statements signal an organization's attention to race and gender, but diversity",
+        "a programs is to ask how likely they are to change employee attitudes.",
+        "b statements might signal an organization's concerns about a broader range of differences.",
+        "c strategy transparent by having a section on equality and diversity in its annual report.",
+        "d initiative in their recruiting materials than to organizations that did not describe a diversity initiative.",
+        "e training seminar, titled 'How to Work Effectively with Indian Nations and Tribal Members'."
+      ],
+      "answerKey": [
+        "1 d 2 a 3 e 4 c 5 b"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "11.1",
+      "instruction": "Complete the table with words from A and B opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Complete the missing forms in the table.",
+          "kind": "table_fill",
+          "tableHeaders": ["Noun", "Adjective", "Related noun"],
+          "tableRows": [
+            ["age", "_____", "_____"],
+            ["_____", "racist", "_____"],
+            ["sex", "_____", "_____"],
+            ["stereotype", "_____", "_____"],
+            ["_____", "diverse", "—"],
+            ["discrimination", "_____", "—"],
+            ["_____", "equal", "—"],
+            ["_____", "ethnic", "—"]
+          ],
+          "slots": [
+            "ageist",
+            "ageism",
+            "race",
+            "racism",
+            "sexist",
+            "sexism",
+            "stereotypical",
+            "stereotyping",
+            "diversity",
+            "discriminatory",
+            "equality",
+            "ethnicity"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "11.2",
+      "instruction": "Complete these sentences with correct forms of expressions from the table in 11.1 above.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "When we first joined the company, our roles were _____: he was the marketing risk-taker and I was the conventional accountant.",
+          "kind": "word_bank",
+          "slots": ["stereotypical"],
+          "displayAnswer": "stereotypical"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "_____ housing policies confined Blacks and Latinos to neighborhoods close to industrial zones.",
+          "kind": "word_bank",
+          "slots": ["Discriminatory"],
+          "acceptedAnswers": ["Discriminatory", "Racist"],
+          "displayAnswer": "Discriminatory / Racist"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "'Hispanic' refers to people whose _____ stems from a variety of Spanish-speaking cultures throughout Latin America and the Caribbean.",
+          "kind": "word_bank",
+          "slots": ["ethnicity"],
+          "acceptedAnswers": ["ethnicity", "race"],
+          "displayAnswer": "ethnicity / race"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "They accused lenders in Los Angeles of 'systematic _____', saying that blacks were 30 per cent more likely to pay higher interest rates than whites.",
+          "kind": "word_bank",
+          "slots": ["racism"],
+          "acceptedAnswers": ["racism", "discrimination"],
+          "displayAnswer": "racism / discrimination"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "The notoriously _____ computer industry rarely puts 50-somethings on permanent employment contracts.",
+          "kind": "word_bank",
+          "slots": ["ageist"],
+          "displayAnswer": "ageist"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "The issues that Lucy raised about _____ in the military can affect women after they get out of the military as well.",
+          "kind": "word_bank",
+          "slots": ["sexism"],
+          "displayAnswer": "sexism"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "The bank has struck a blow for _____ by appointing the first woman executive director to its male-dominated board.",
+          "kind": "word_bank",
+          "slots": ["equality"],
+          "displayAnswer": "equality"
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "Allowing employees to take unpaid leave to observe a religious or cultural holiday is one policy used to show that an organization encourages _____.",
+          "kind": "word_bank",
+          "slots": ["diversity"],
+          "displayAnswer": "diversity"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "11.3",
+      "instruction": "Match the two parts of these sentences containing expressions from C opposite.",
+      "sharedChoices": [
+        { "label": "a — programs is to ask how likely they are to change employee attitudes.", "value": "a" },
+        { "label": "b — statements might signal an organization's concerns about a broader range of differences.", "value": "b" },
+        { "label": "c — strategy transparent by having a section on equality and diversity in its annual report.", "value": "c" },
+        { "label": "d — initiative in their recruiting materials than to organizations that did not describe a diversity initiative.", "value": "d" },
+        { "label": "e — training seminar, titled 'How to Work Effectively with Indian Nations and Tribal Members'.", "value": "e" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "People with stronger ethnic identities were more attracted to organizations that described a diversity ...",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — initiative in their recruiting materials than to organizations that did not describe a diversity initiative."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "One way to assess the potential effectiveness of diversity ...",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — programs is to ask how likely they are to change employee attitudes."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "About 250 state employees attended the diversity ...",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — training seminar, titled 'How to Work Effectively with Indian Nations and Tribal Members'."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The company makes its diversity ...",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — strategy transparent by having a section on equality and diversity in its annual report."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Affirmative action statements signal an organization's attention to race and gender, but diversity ...",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — statements might signal an organization's concerns about a broader range of differences."
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Give an example of what organizations can do to encourage diversity and inclusion."
+  ],
+  "overToYouSampleAnswer": [
+    "Traditionally, my company, a newspaper publisher, has recruited graduates from the..."
+  ]
+}

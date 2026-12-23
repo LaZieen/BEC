@@ -1,0 +1,651 @@
+{
+  "unit": 60,
+  "category": "Intercultural Issues",
+  "title": "Intercultural teams",
+  "bookTheoryPage": 128,
+  "bookExercisePage": 129,
+  "pdfPages": [
+    129,
+    130
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Cultural issues",
+      "paragraphs": [
+        "Culture is the 'way we do things round here'. 'Here' might mean a country, an area, a social class or an organization such as a company or school. It includes values — things that people think are important — and beliefs — things that people believe in. Cultural differences can arise when people from different cultures work together or do business together, for example in these areas:",
+        "a Hierarchy What is the distance between managers and the people who work for them, and how is this shown?",
+        "b Roles of men and women Are women often found at the highest levels of business and society? Are there jobs that are traditionally done by each gender? Is there a glass ceiling — a level of seniority in organizations beyond which women rarely go?",
+        "c Conversation and discussion What is the system of deference — showing respect — in communicating with more senior colleagues? How do people behave in different settings — formal, informal, social situations, etc.? What is their attitude to turn-taking — interrupting other people or letting them finish? How tolerant are they of silence? What is their attitude to proximity — how close people stand together? What kind of gestures and body language do they use? How much contact — handshakes, kissing — is there?",
+        "d Attitudes to tasks Are people task-oriented — focusing on the task at hand? Or are they relationship-oriented — focusing on the people that they are working with?",
+        "e Attitudes to time — planning, punctuality, the working day/week/year, meals and breaks, leisure time — weekends, holidays, etc.",
+        "f Relation of work and private life What forms of hospitality are shown to customers/clients? Do businesspeople invite colleagues and contacts to their homes, or is everything done in the office, restaurants, etc.?"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "International teams",
+      "paragraphs": [
+        "A global car company has brought together some of its best engineers for a year at its research centre in Germany to work on a project developing a new electric car. Some are native English speakers, others not. Different cultures can have different interpretations of the same behaviour.",
+        "Behaviour | Positive interpretations | Negative interpretations",
+        "Adnan always refers to head office before making a decision. | follows procedures | not independent, bureaucratic, rigid",
+        "Nadine calls the team leader 'sir'. | deferential, respectful of seniority | kowtows to authority — is too respectful of it",
+        "Carlos speaks English in a very formal way. | understandable by non-native speakers | unnatural, pompous — too formal",
+        "Susannah is always doing two things at once. | multitasker | doesn't concentrate, easily distracted",
+        "Sergei always leaves by 6 pm. | good work-life balance | lazy",
+        "Mia spends a lot of time at the coffee machine chatting. | sociable, congenial | time-waster, over-familiar — too friendly",
+        "Lee always says exactly what he thinks. | direct, sincere, efficient | tactless, rude, acerbic — very critical in a cruel way",
+        "Gina doesn't always follow procedures. | flexible, proactive | improviser, undisciplined, disorganized",
+        "Pekka doesn't say much about what he's working on. | modest, doesn't boast | uncommunicative"
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u60-v01",
+      "term": "acerbic",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Very critical in a cruel way",
+      "context": "Lee always says exactly what he thinks. | direct, sincere, efficient | tactless, rude, acerbic — very critical in a cruel way"
+    },
+    {
+      "id": "u60-v02",
+      "term": "boast",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Pekka doesn't say much about what he's working on. | modest, doesn't boast | uncommunicative"
+    },
+    {
+      "id": "u60-v03",
+      "term": "body language",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "What kind of gestures and body language do they use?"
+    },
+    {
+      "id": "u60-v04",
+      "term": "congenial",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Mia spends a lot of time at the coffee machine chatting. | sociable, congenial | time-waster, over-familiar — too friendly"
+    },
+    {
+      "id": "u60-v05",
+      "term": "cultural differences",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Cultural differences can arise when people from different cultures work together or do business together, for example in these areas:"
+    },
+    {
+      "id": "u60-v06",
+      "term": "deference",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Showing respect",
+      "context": "c Conversation and discussion What is the system of deference — showing respect — in communicating with more senior colleagues?"
+    },
+    {
+      "id": "u60-v07",
+      "term": "deferential",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Nadine calls the team leader 'sir'. | deferential, respectful of seniority | kowtows to authority — is too respectful of it"
+    },
+    {
+      "id": "u60-v08",
+      "term": "disorganized",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Gina doesn't always follow procedures. | flexible, proactive | improviser, undisciplined, disorganized"
+    },
+    {
+      "id": "u60-v09",
+      "term": "distance",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "a Hierarchy What is the distance between managers and the people who work for them, and how is this shown?"
+    },
+    {
+      "id": "u60-v10",
+      "term": "gesture",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u60-v11",
+      "term": "glass ceiling",
+      "section": "A",
+      "inIndex": true,
+      "definition": "A level of seniority in organizations beyond which women rarely go",
+      "context": "Is there a glass ceiling — a level of seniority in organizations beyond which women rarely go?"
+    },
+    {
+      "id": "u60-v12",
+      "term": "hospitality",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "f Relation of work and private life What forms of hospitality are shown to customers/clients?"
+    },
+    {
+      "id": "u60-v13",
+      "term": "improviser",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Gina doesn't always follow procedures. | flexible, proactive | improviser, undisciplined, disorganized"
+    },
+    {
+      "id": "u60-v14",
+      "term": "kowtow",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u60-v15",
+      "term": "lack of focus",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u60-v16",
+      "term": "leisure time",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u60-v17",
+      "term": "modest",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Pekka doesn't say much about what he's working on. | modest, doesn't boast | uncommunicative"
+    },
+    {
+      "id": "u60-v18",
+      "term": "multitasker",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Susannah is always doing two things at once. | multitasker | doesn't concentrate, easily distracted"
+    },
+    {
+      "id": "u60-v19",
+      "term": "non-native",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u60-v20",
+      "term": "planning",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "e Attitudes to time — planning, punctuality, the working day/week/year, meals and breaks, leisure time — weekends, holidays, etc."
+    },
+    {
+      "id": "u60-v21",
+      "term": "pompous",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Too formal",
+      "context": "Carlos speaks English in a very formal way. | understandable by non-native speakers | unnatural, pompous — too formal"
+    },
+    {
+      "id": "u60-v22",
+      "term": "proactive",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Gina doesn't always follow procedures. | flexible, proactive | improviser, undisciplined, disorganized"
+    },
+    {
+      "id": "u60-v23",
+      "term": "proximity",
+      "section": "A",
+      "inIndex": true,
+      "definition": "How close people stand together",
+      "context": "What is their attitude to proximity — how close people stand together?"
+    },
+    {
+      "id": "u60-v24",
+      "term": "punctuality",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "e Attitudes to time — planning, punctuality, the working day/week/year, meals and breaks, leisure time — weekends, holidays, etc."
+    },
+    {
+      "id": "u60-v25",
+      "term": "relationship-oriented",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Focusing on the people that they are working with",
+      "context": "Or are they relationship-oriented — focusing on the people that they are working with?"
+    },
+    {
+      "id": "u60-v26",
+      "term": "setting",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u60-v27",
+      "term": "silence",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "How tolerant are they of silence?"
+    },
+    {
+      "id": "u60-v28",
+      "term": "sincere",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Lee always says exactly what he thinks. | direct, sincere, efficient | tactless, rude, acerbic — very critical in a cruel way"
+    },
+    {
+      "id": "u60-v29",
+      "term": "tactless",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Lee always says exactly what he thinks. | direct, sincere, efficient | tactless, rude, acerbic — very critical in a cruel way"
+    },
+    {
+      "id": "u60-v30",
+      "term": "task-oriented",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Focusing on the task at hand",
+      "context": "d Attitudes to tasks Are people task-oriented — focusing on the task at hand?"
+    },
+    {
+      "id": "u60-v31",
+      "term": "time-waster",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Mia spends a lot of time at the coffee machine chatting. | sociable, congenial | time-waster, over-familiar — too friendly"
+    },
+    {
+      "id": "u60-v32",
+      "term": "turn-taking",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Interrupting other people or letting them finish",
+      "context": "What is their attitude to turn-taking — interrupting other people or letting them finish?"
+    },
+    {
+      "id": "u60-v33",
+      "term": "ultimate bottom line",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u60-v34",
+      "term": "uncommunicative",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Pekka doesn't say much about what he's working on. | modest, doesn't boast | uncommunicative"
+    },
+    {
+      "id": "u60-v35",
+      "term": "undisciplined",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Gina doesn't always follow procedures. | flexible, proactive | improviser, undisciplined, disorganized"
+    },
+    {
+      "id": "u60-v36",
+      "term": "unnatural",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Carlos speaks English in a very formal way. | understandable by non-native speakers | unnatural, pompous — too formal"
+    },
+    {
+      "id": "u60-v37",
+      "term": "Culture",
+      "section": "A",
+      "inIndex": false,
+      "definition": "The 'way we do things round here'",
+      "context": "Culture is the 'way we do things round here'."
+    },
+    {
+      "id": "u60-v38",
+      "term": "values",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Things that people think are important",
+      "context": "It includes values — things that people think are important — and beliefs — things that people believe in."
+    },
+    {
+      "id": "u60-v39",
+      "term": "beliefs",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Things that people believe in",
+      "context": "It includes values — things that people think are important — and beliefs — things that people believe in."
+    },
+    {
+      "id": "u60-v40",
+      "term": "Hierarchy",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "a Hierarchy What is the distance between managers and the people who work for them, and how is this shown?"
+    },
+    {
+      "id": "u60-v41",
+      "term": "Roles of men and women",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "b Roles of men and women Are women often found at the highest levels of business and society?"
+    },
+    {
+      "id": "u60-v42",
+      "term": "Conversation and discussion",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "c Conversation and discussion What is the system of deference — showing respect — in communicating with more senior colleagues?"
+    },
+    {
+      "id": "u60-v43",
+      "term": "settings",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "How do people behave in different settings — formal, informal, social situations, etc.?"
+    },
+    {
+      "id": "u60-v44",
+      "term": "turn-taking",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Interrupting other people or letting them finish",
+      "context": "What is their attitude to turn-taking — interrupting other people or letting them finish?"
+    },
+    {
+      "id": "u60-v45",
+      "term": "proximity",
+      "section": "A",
+      "inIndex": false,
+      "definition": "How close people stand together",
+      "context": "What is their attitude to proximity — how close people stand together?"
+    },
+    {
+      "id": "u60-v46",
+      "term": "gestures",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "What kind of gestures and body language do they use?"
+    },
+    {
+      "id": "u60-v47",
+      "term": "contact",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Handshakes, kissing",
+      "context": "How much contact — handshakes, kissing — is there?"
+    },
+    {
+      "id": "u60-v48",
+      "term": "Attitudes to tasks",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "d Attitudes to tasks Are people task-oriented — focusing on the task at hand?"
+    },
+    {
+      "id": "u60-v49",
+      "term": "Attitudes to time — planning, punctuality",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "e Attitudes to time — planning, punctuality, the working day/week/year, meals and breaks, leisure time — weekends, holidays, etc."
+    },
+    {
+      "id": "u60-v50",
+      "term": "leisure",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "e Attitudes to time — planning, punctuality, the working day/week/year, meals and breaks, leisure time — weekends, holidays, etc."
+    },
+    {
+      "id": "u60-v51",
+      "term": "time",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Weekends, holidays, etc.",
+      "context": "e Attitudes to time — planning, punctuality, the working day/week/year, meals and breaks, leisure time — weekends, holidays, etc."
+    },
+    {
+      "id": "u60-v52",
+      "term": "Relation of work and private life",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "f Relation of work and private life What forms of hospitality are shown to customers/clients?"
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "60.1",
+      "instruction": "Match the points and subpoints in A opposite (a-f) with the organization described below.",
+      "lines": [
+        "The first one has been done as an example.",
+        "1 When a senior manager is talking, junior colleagues do not interrupt. c — deference, turn-taking",
+        "2 Managers and employees all have lunch in the same restaurant.",
+        "3 Clients are invited to karaoke bars until one or two in the morning.",
+        "4 Meetings always start and finish on time.",
+        "5 People are judged on their ability to get the task done.",
+        "6 Women rarely join the board of directors.",
+        "7 Changes in the company's activities are usually planned two years ahead.",
+        "8 When someone wants to underline a point in a meeting, they might bang on the table.",
+        "9 The office closes in August and everyone goes on holiday."
+      ],
+      "answerKey": [
+        "2 a distance",
+        "3 f hospitality",
+        "4 e punctuality",
+        "5 d task-orientation",
+        "6 b glass ceiling",
+        "7 e planning",
+        "8 c gestures",
+        "9 e working year, leisure time"
+      ]
+    },
+    {
+      "exerciseRef": "60.2",
+      "instruction": "Look at A and B opposite. Then read the two articles and answer the questions.",
+      "lines": [
+        "A major international oil company decided to merge its Belgian and Dutch operations into a single entity, based in Antwerp, Belgium. However, the Belgian and Dutch employees of the new company found it difficult to cooperate and, more seriously still, there were signs of poor communication, lack of trust and even discord among the two nationalities at the management level. The Belgians felt they had been taken over by the Dutch; they regarded their Dutch colleagues as often pompous and rude, and not taking enough account of the need to do things in Belgium the Belgian way. The Dutch on the other hand found the Belgians bureaucratic; they always seemed to want to check with the hierarchy before making decisions; at the same time, they seemed to be always improvising.",
+        "1 What did the oil company decide to do?",
+        "2 Why would you imagine that this would not be a problem? (This is not specifically mentioned.)",
+        "3 Which issues from A and characteristics from B are mentioned in the article?",
+        "In one multinational team, some of the greatest difficulties between team members had everything to do with individual personality differences and very little to do with culture. It came as a great relief to the team to recognize that \"unpleasant\" characters exist in all cultures. Much of the tension generated by some individuals on the team was a result of their acerbic personal style. However, the team were almost unconsciously trying to tolerate unacceptable behaviour because they assumed it was culturally driven. Once the team realized that cultural difference is not an excuse for misbehaving or being inflexible it was as if a great weight had been removed from their collective shoulders.",
+        "4 What type of individual is the article about?",
+        "5 Are problems in international teams always related to cultural differences?",
+        "6 What was the outcome of knowing the answer to this question?"
+      ],
+      "answerKey": [
+        "(sample answers)",
+        "1 It decided to merge its Belgian and Dutch operations.",
+        "2 You would think that these neighbouring countries have similar cultures and there would be no cultural difficulties.",
+        "3 The Belgians perceived their Dutch colleagues as often pompous and rude and not taking enough account of the need to do things in Belgium the Belgian way. The Dutch found the Belgians bureaucratic, over-deferential to the hierarchy before making decisions, and disorganized.",
+        "4 Individuals in teams with an acerbic personal style.",
+        "5 No — problems can also be caused by individual personality differences rather than cultural differences.",
+        "6 It came as a great relief to the team; realizing that cultural difference is not an excuse for misbehaving or being inflexible felt as if a great weight had been removed from their collective shoulders."
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "60.1",
+      "instruction": "Match the points and subpoints in A opposite (a-f) with the organization described below.",
+      "contextPassage": "Example: 1 When a senior manager is talking, junior colleagues do not interrupt. → c — deference, turn-taking",
+      "sharedChoices": [
+        {
+          "label": "a — Hierarchy",
+          "value": "a"
+        },
+        {
+          "label": "b — Roles of men and women",
+          "value": "b"
+        },
+        {
+          "label": "c — Conversation and discussion",
+          "value": "c"
+        },
+        {
+          "label": "d — Attitudes to tasks",
+          "value": "d"
+        },
+        {
+          "label": "e — Attitudes to time",
+          "value": "e"
+        },
+        {
+          "label": "f — Relation of work and private life",
+          "value": "f"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "2",
+          "prompt": "Managers and employees all have lunch in the same restaurant.",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — Hierarchy (distance)"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Clients are invited to karaoke bars until one or two in the morning.",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — Relation of work and private life (hospitality)"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Meetings always start and finish on time.",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — Attitudes to time (punctuality)"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "People are judged on their ability to get the task done.",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — Attitudes to tasks (task-orientation)"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Women rarely join the board of directors.",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — Roles of men and women (glass ceiling)"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "Changes in the company's activities are usually planned two years ahead.",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — Attitudes to time (planning)"
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "When someone wants to underline a point in a meeting, they might bang on the table.",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — Conversation and discussion (gestures)"
+        },
+        {
+          "numberLabel": "9",
+          "prompt": "The office closes in August and everyone goes on holiday.",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — Attitudes to time (working year, leisure time)"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "60.2",
+      "instruction": "Look at A and B opposite. Then read the two articles and answer the questions.",
+      "contextPassage": "Article 1:\nA major international oil company decided to merge its Belgian and Dutch operations into a single entity, based in Antwerp, Belgium. However, the Belgian and Dutch employees of the new company found it difficult to cooperate and, more seriously still, there were signs of poor communication, lack of trust and even discord among the two nationalities at the management level. The Belgians felt they had been taken over by the Dutch; they regarded their Dutch colleagues as often pompous and rude, and not taking enough account of the need to do things in Belgium the Belgian way. The Dutch on the other hand found the Belgians bureaucratic; they always seemed to want to check with the hierarchy before making decisions; at the same time, they seemed to be always improvising.\n\nArticle 2:\nIn one multinational team, some of the greatest difficulties between team members had everything to do with individual personality differences and very little to do with culture. It came as a great relief to the team to recognize that \"unpleasant\" characters exist in all cultures. Much of the tension generated by some individuals on the team was a result of their acerbic personal style. However, the team were almost unconsciously trying to tolerate unacceptable behaviour because they assumed it was culturally driven. Once the team realized that cultural difference is not an excuse for misbehaving or being inflexible it was as if a great weight had been removed from their collective shoulders.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "What did the oil company decide to do?",
+          "kind": "self_check",
+          "displayAnswer": "It decided to merge its Belgian and Dutch operations."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Why would you imagine that this would not be a problem? (This is not specifically mentioned.)",
+          "kind": "self_check",
+          "displayAnswer": "You would think that these neighbouring countries have similar cultures and there would be no cultural difficulties."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Which issues from A and characteristics from B are mentioned in the article?",
+          "kind": "self_check",
+          "displayAnswer": "The Belgians perceived their Dutch colleagues as often pompous and rude and not taking enough account of the need to do things in Belgium the Belgian way. The Dutch found the Belgians bureaucratic, over-deferential to the hierarchy before making decisions, and disorganized (always improvising)."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "What type of individual is the article about?",
+          "kind": "self_check",
+          "displayAnswer": "Individuals in teams with an acerbic personal style."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Are problems in international teams always related to cultural differences?",
+          "kind": "self_check",
+          "displayAnswer": "No — problems can also be caused by individual personality differences rather than cultural differences."
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "What was the outcome of knowing the answer to this question?",
+          "kind": "self_check",
+          "displayAnswer": "It came as a great relief to the team; realizing that cultural difference is not an excuse for misbehaving or being inflexible felt as if a great weight had been removed from their collective shoulders."
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Select three particular types of behaviour in the left column in B opposite. How would they be perceived in your organization?"
+  ],
+  "overToYouSampleAnswer": []
+}

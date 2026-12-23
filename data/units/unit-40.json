@@ -1,0 +1,606 @@
+{
+  "unit": 40,
+  "category": "Company Finance",
+  "title": "Profit and loss account",
+  "bookTheoryPage": 88,
+  "bookExercisePage": 89,
+  "pdfPages": [
+    89,
+    90
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Accruals accounting",
+      "paragraphs": [
+        "Maria Malone (see Unit 39) continues:",
+        "'The accruals principle or accruals method means that events in a particular reporting period, for example sales of goods or purchases of supplies, are recorded in that period, rather than when money is actually received or paid out, which may happen in a later period.'"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Profit and loss",
+      "paragraphs": [
+        "'The profit and loss (P&L) account records the profit — the money we make — or the loss — the money we lose — during a particular reporting period, using the accruals principle.",
+        "'In our case, our accounts show sales from books, magazines, television advertising, etc. during the period. Then we show the cost of goods sold (COGS), for example labour costs — the cost of employees' salaries — and the cost of materials.",
+        "'Then we take away general expenses — the costs related to making these sales such as salespeople's salaries, rent for buildings, etc. There is also the cost of depreciation — this is not an actual sum of money paid out, but is shown in the accounts to allow for the way that equipment wears out and declines in value over time and will have to be replaced (see Unit 41). This leaves us with our operating profit.",
+        "'Then we subtract the interest payable on money we have borrowed in the form of bonds and bank loans. This gives the profit on ordinary activities before tax or pre-tax profit.",
+        "'Sometimes there are exceptional items to report, for example the cost of closing a particular operation, but fortunately this does not happen very often.",
+        "'Of course, we pay tax on our profits and in the UK this is called corporation tax.'",
+        "Note: Sales are also referred to as turnover in BrE. The profit and loss account is called the income statement in the US."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Earnings",
+      "paragraphs": [
+        "'From the profit after tax, we usually pay dividends to shareholders, and you can see the figure for dividends per share. However, when business is bad, we may not do this — we may pass, omit or skip the dividend.",
+        "'Naturally, we don't pay out all our profit in dividends. We keep retained earnings — some of the profit to invest in our future activities (see Unit 42).",
+        "'You can look at profitability in terms of earnings per share (EPS), even if some of these earnings are retained — kept by the company and not paid out in dividends.'",
+        "Note: Profit after tax is also referred to as earnings.",
+        "Note: Pass, omit or skip a dividend occur in this order of frequency. There is no difference in meaning."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u40-v01",
+      "term": "accruals method",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The principle that events in a particular reporting period, for example sales of goods or purchases of supplies, are recorded in that period, rather than when money is actually received or paid out",
+      "context": "'The accruals principle or accruals method means that events in a particular reporting period, for example sales of goods or purchases of supplies, are recorded in that period, rather than when money is actually received or paid out, which may happen in a later period.'"
+    },
+    {
+      "id": "u40-v02",
+      "term": "accruals principle",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "'The accruals principle or accruals method means that events in a particular reporting period, for example sales of goods or purchases of supplies, are recorded in that period, rather than when money is actually received or paid out, which may happen in a later period.'"
+    },
+    {
+      "id": "u40-v03",
+      "term": "COGS (cost of goods sold)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Then we show the cost of goods sold (COGS), for example labour costs — the cost of employees' salaries — and the cost of materials."
+    },
+    {
+      "id": "u40-v04",
+      "term": "corporation tax",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "'Of course, we pay tax on our profits and in the UK this is called corporation tax.'"
+    },
+    {
+      "id": "u40-v05",
+      "term": "cost of goods sold (COGS)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Then we show the cost of goods sold (COGS), for example labour costs — the cost of employees' salaries — and the cost of materials."
+    },
+    {
+      "id": "u40-v06",
+      "term": "distribute",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u40-v07",
+      "term": "dividend",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "'From the profit after tax, we usually pay dividends to shareholders, and you can see the figure for dividends per share."
+    },
+    {
+      "id": "u40-v08",
+      "term": "earnings",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: Profit after tax is also referred to as earnings."
+    },
+    {
+      "id": "u40-v09",
+      "term": "earnings per share (EPS)",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "'You can look at profitability in terms of earnings per share (EPS), even if some of these earnings are retained — kept by the company and not paid out in dividends.'"
+    },
+    {
+      "id": "u40-v10",
+      "term": "general expenses",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The costs related to making these sales such as salespeople's salaries, rent for buildings, etc",
+      "context": "'Then we take away general expenses — the costs related to making these sales such as salespeople's salaries, rent for buildings, etc."
+    },
+    {
+      "id": "u40-v11",
+      "term": "income statement",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: Sales are also referred to as turnover in BrE. The profit and loss account is called the income statement in the US."
+    },
+    {
+      "id": "u40-v12",
+      "term": "interest payable",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "'Then we subtract the interest payable on money we have borrowed in the form of bonds and bank loans."
+    },
+    {
+      "id": "u40-v13",
+      "term": "labour costs",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The cost of employees' salaries",
+      "context": "Then we show the cost of goods sold (COGS), for example labour costs — the cost of employees' salaries — and the cost of materials."
+    },
+    {
+      "id": "u40-v14",
+      "term": "loss",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The money we lose",
+      "context": "'The profit and loss (P&L) account records the profit — the money we make — or the loss — the money we lose — during a particular reporting period, using the accruals principle."
+    },
+    {
+      "id": "u40-v15",
+      "term": "omit the dividend",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "However, when business is bad, we may not do this — we may pass, omit or skip the dividend."
+    },
+    {
+      "id": "u40-v16",
+      "term": "operating profit",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This leaves us with our operating profit."
+    },
+    {
+      "id": "u40-v17",
+      "term": "P&L (profit and loss) account",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u40-v18",
+      "term": "pass the dividend",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "However, when business is bad, we may not do this — we may pass, omit or skip the dividend."
+    },
+    {
+      "id": "u40-v19",
+      "term": "pre-tax profit",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This gives the profit on ordinary activities before tax or pre-tax profit."
+    },
+    {
+      "id": "u40-v20",
+      "term": "profit",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The money we make",
+      "context": "'The profit and loss (P&L) account records the profit — the money we make — or the loss — the money we lose — during a particular reporting period, using the accruals principle."
+    },
+    {
+      "id": "u40-v21",
+      "term": "profit after tax",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "'From the profit after tax, we usually pay dividends to shareholders, and you can see the figure for dividends per share."
+    },
+    {
+      "id": "u40-v22",
+      "term": "profit and loss (P&L) account",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "'The profit and loss (P&L) account records the profit — the money we make — or the loss — the money we lose — during a particular reporting period, using the accruals principle."
+    },
+    {
+      "id": "u40-v23",
+      "term": "profit on ordinary activities before tax",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This gives the profit on ordinary activities before tax or pre-tax profit."
+    },
+    {
+      "id": "u40-v24",
+      "term": "reporting period",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "'The accruals principle or accruals method means that events in a particular reporting period, for example sales of goods or purchases of supplies, are recorded in that period, rather than when money is actually received or paid out, which may happen in a later period.'"
+    },
+    {
+      "id": "u40-v25",
+      "term": "retain",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u40-v26",
+      "term": "retained earnings",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Some of the profit to invest in our future activities (see Unit 42)",
+      "context": "We keep retained earnings — some of the profit to invest in our future activities (see Unit 42)."
+    },
+    {
+      "id": "u40-v27",
+      "term": "sales",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "'The accruals principle or accruals method means that events in a particular reporting period, for example sales of goods or purchases of supplies, are recorded in that period, rather than when money is actually received or paid out, which may happen in a later period.'"
+    },
+    {
+      "id": "u40-v28",
+      "term": "skip the dividend",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "However, when business is bad, we may not do this — we may pass, omit or skip the dividend."
+    },
+    {
+      "id": "u40-v29",
+      "term": "turnover",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: Sales are also referred to as turnover in BrE. The profit and loss account is called the income statement in the US."
+    },
+    {
+      "id": "u40-v30",
+      "term": "Accruals accounting",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u40-v31",
+      "term": "accruals principle or accruals method",
+      "section": "A",
+      "inIndex": false,
+      "definition": "The principle that events in a particular reporting period, for example sales of goods or purchases of supplies, are recorded in that period, rather than when money is actually received or paid out",
+      "context": "'The accruals principle or accruals method means that events in a particular reporting period, for example sales of goods or purchases of supplies, are recorded in that period, rather than when money is actually received or paid out, which may happen in a later period.'"
+    },
+    {
+      "id": "u40-v32",
+      "term": "Profit and loss",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "'The profit and loss (P&L) account records the profit — the money we make — or the loss — the money we lose — during a particular reporting period, using the accruals principle."
+    },
+    {
+      "id": "u40-v33",
+      "term": "cost of goods sold (COGS)",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Then we show the cost of goods sold (COGS), for example labour costs — the cost of employees' salaries — and the cost of materials."
+    },
+    {
+      "id": "u40-v34",
+      "term": "depreciation",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "There is also the cost of depreciation — this is not an actual sum of money paid out, but is shown in the accounts to allow for the way that equipment wears out and declines in value over time and will have to be replaced (see Unit 41)."
+    },
+    {
+      "id": "u40-v35",
+      "term": "exceptional items",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "'Sometimes there are exceptional items to report, for example the cost of closing a particular operation, but fortunately this does not happen very often."
+    },
+    {
+      "id": "u40-v38",
+      "term": "dividends",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "'From the profit after tax, we usually pay dividends to shareholders, and you can see the figure for dividends per share."
+    },
+    {
+      "id": "u40-v39",
+      "term": "per share",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "'From the profit after tax, we usually pay dividends to shareholders, and you can see the figure for dividends per share."
+    },
+    {
+      "id": "u40-v40",
+      "term": "pass, omit or skip the dividend",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "However, when business is bad, we may not do this — we may pass, omit or skip the dividend."
+    },
+    {
+      "id": "u40-v41",
+      "term": "Pass, omit or skip a dividend",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: Pass, omit or skip a dividend occur in this order of frequency. There is no difference in meaning."
+    },
+    {
+      "id": "u40-v42",
+      "term": "earnings per share (EPS)",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "'You can look at profitability in terms of earnings per share (EPS), even if some of these earnings are retained — kept by the company and not paid out in dividends.'"
+    },
+    {
+      "id": "u40-v43",
+      "term": "retained",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "We keep retained earnings — some of the profit to invest in our future activities (see Unit 42)."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "40.1",
+      "instruction": "Match words from the box to make expressions in A, B and C opposite. The first one has been done for you as an example.",
+      "lines": [
+        "Match words from the box to make expressions in A, B and C opposite. The first one has been done for you as an example.",
+        "accruals exceptional interest payable profit retained",
+        "account expenses items period profit and loss",
+        "earnings general operating principle reporting"
+      ],
+      "answerKey": [
+        "accruals principle",
+        "exceptional items",
+        "general expenses",
+        "interest payable",
+        "operating profit",
+        "profit and loss account",
+        "reporting period",
+        "retained earnings"
+      ]
+    },
+    {
+      "exerciseRef": "40.2",
+      "instruction": "Now complete each sentence with the correct expression from 40.1 above.",
+      "lines": [
+        "Now complete each sentence with the correct expression from 40.1 above.",
+        "1 Our _____ runs from 1 April to 31 March.",
+        "2 The company's _____ before exceptional items has increased by 10 per cent this year.",
+        "3 We have decided to keep £250,000 from our profits as _____ and not distribute this to the shareholders.",
+        "4 One of the _____ in the profit and loss account this year related to the restructuring costs of our operations in Korea.",
+        "5 With the _____, of course, postponing or bringing forward cash payments has no effect.",
+        "6 During the early months of the loan, the amount of _____ each month on this type of loan is relatively high.",
+        "7 The _____ eventually arrives at a figure for profit to shareholders, after the deduction of all expenses including debt interest and taxes.",
+        "8 The cost of new operations in Argentina caused _____ to increase to £60.5 million from £51.9 million."
+      ],
+      "answerKey": [
+        "1 reporting period",
+        "2 operating profit",
+        "3 retained earnings",
+        "4 exceptional items",
+        "5 accruals principle",
+        "6 interest payable",
+        "7 profit and loss account",
+        "8 general expenses"
+      ]
+    },
+    {
+      "exerciseRef": "40.3",
+      "instruction": "Are the statements containing expressions from B and C opposite true or false in the context of a company's profit and loss account?",
+      "lines": [
+        "Are the statements containing expressions from B and C opposite true or false in the context of a company's profit and loss account?",
+        "1 The cost of goods sold is the total cost related to selling something.",
+        "2 Selling and general expenses include the salaries of the salesforce.",
+        "3 Depreciation represents an actual amount of money paid out to suppliers of equipment.",
+        "4 Operating profit is the same as pre-tax profit.",
+        "5 If a company has a bank loan and/or has borrowed money in the form of bonds, it has to show interest payable in its accounts.",
+        "6 Exceptional items are paid out every year and relate to the normal operations of the business.",
+        "7 A figure for profit after tax relates to what is left after corporation tax has been paid.",
+        "8 If a company shows a figure for retained earnings from a particular period, it has paid out all the profit from the period to shareholders.",
+        "9 EPS and dividends per share are the same thing."
+      ],
+      "answerKey": [
+        "1 false",
+        "2 true",
+        "3 false",
+        "4 false",
+        "5 true",
+        "6 false",
+        "7 true",
+        "8 false",
+        "9 false"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "40.1",
+      "instruction": "Match words from the box to make expressions in A, B and C opposite. (Example: accruals principle)",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Match the first and second parts to form the 8 accounting expressions from A, B and C opposite.",
+          "kind": "pair_match",
+          "matchPairs": [
+            { "left": "accruals", "right": "principle" },
+            { "left": "exceptional", "right": "items" },
+            { "left": "general", "right": "expenses" },
+            { "left": "interest", "right": "payable" },
+            { "left": "operating", "right": "profit" },
+            { "left": "profit and loss", "right": "account" },
+            { "left": "reporting", "right": "period" },
+            { "left": "retained", "right": "earnings" }
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "40.2",
+      "instruction": "Now complete each sentence with the correct expression from 40.1 above.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Our _____ runs from 1 April to 31 March.",
+          "kind": "word_bank",
+          "slots": ["reporting period"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "The company's _____ before exceptional items has increased by 10 per cent this year.",
+          "kind": "word_bank",
+          "slots": ["operating profit"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "We have decided to keep £250,000 from our profits as _____ and not distribute this to the shareholders.",
+          "kind": "word_bank",
+          "slots": ["retained earnings"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "One of the _____ in the profit and loss account this year related to the restructuring costs of our operations in Korea.",
+          "kind": "word_bank",
+          "slots": ["exceptional items"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "With the _____, of course, postponing or bringing forward cash payments has no effect.",
+          "kind": "word_bank",
+          "slots": ["accruals principle"]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "During the early months of the loan, the amount of _____ each month on this type of loan is relatively high.",
+          "kind": "word_bank",
+          "slots": ["interest payable"]
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "The _____ eventually arrives at a figure for profit to shareholders, after the deduction of all expenses including debt interest and taxes.",
+          "kind": "word_bank",
+          "slots": ["profit and loss account"]
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "The cost of new operations in Argentina caused _____ to increase to £60.5 million from £51.9 million.",
+          "kind": "word_bank",
+          "slots": ["general expenses"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "40.3",
+      "instruction": "Are the statements containing expressions from B and C opposite true or false in the context of a company's profit and loss account?",
+      "sharedChoices": [
+        { "label": "True", "value": "true" },
+        { "label": "False", "value": "false" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "The cost of goods sold is the total cost related to selling something.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Selling and general expenses include the salaries of the salesforce.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Depreciation represents an actual amount of money paid out to suppliers of equipment.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Operating profit is the same as pre-tax profit.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "If a company has a bank loan and/or has borrowed money in the form of bonds, it has to show interest payable in its accounts.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Exceptional items are paid out every year and relate to the normal operations of the business.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "A figure for profit after tax relates to what is left after corporation tax has been paid.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "If a company shows a figure for retained earnings from a particular period, it has paid out all the profit from the period to shareholders.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "9",
+          "prompt": "EPS and dividends per share are the same thing.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Describe the profit (or loss) of a company in the news recently."
+  ],
+  "overToYouSampleAnswer": [
+    "General Motors recently made a loss of $39 billion in the third quarter of its financial year, the second-worst loss in US corporate history."
+  ]
+}

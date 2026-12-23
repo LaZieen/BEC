@@ -1,0 +1,518 @@
+{
+  "unit": 58,
+  "category": "The Global Economy",
+  "title": "International aid",
+  "bookTheoryPage": 124,
+  "bookExercisePage": 125,
+  "pdfPages": [
+    125,
+    126
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Humanitarian aid",
+      "paragraphs": [
+        "When there are extreme situations, aid agencies such as Oxfam or Médecins sans Frontières play an important role. These situations include: war; natural disasters such as earthquakes, floods, epidemics — widespread disease; and famine — when people do not have enough to eat, for example following crop failure, when crops are not produced as usual. Emergency relief is provided in the form of supplies, medical assistance, and so on. This is part of humanitarian aid. Aid agencies are NGOs (non-government organizations) even if in some cases they are totally or partially funded by governments."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Development aid",
+      "paragraphs": [
+        "Aid agencies also contribute to economic development through specific development projects. These projects may use intermediate technology — equipment and machinery suited to local conditions that local people can operate and maintain.",
+        "Some of these projects are designed to improve infrastructure, a country's water supplies, roads, etc.",
+        "Some provide seed money for small businesses — the money they need to start up — until they become viable and able to develop by themselves.",
+        "This is development aid, referred to technically as official development assistance (ODA)."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "The aims of aid",
+      "paragraphs": [
+        "Development aid often also comes from donor countries. Some countries are more generous than others, giving a higher proportion of their national wealth. The places to which aid is sent and the uses to which it is put are influenced by pressure groups such as the NGOs mentioned above. Governments receiving aid are recipients. Some donors give tied aid — they require the recipients to use the money to purchase equipment, etc. from them.",
+        "Many would say that the purpose of aid is poverty reduction. But there is a lot of discussion about how this can be achieved. Some experts say that the best use of aid is to invest in projects that contribute to economic development."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u58-v01",
+      "term": "aid agency",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u58-v02",
+      "term": "donor country",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u58-v03",
+      "term": "earthquake",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u58-v04",
+      "term": "economic development",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Aid agencies also contribute to economic development through specific development projects."
+    },
+    {
+      "id": "u58-v05",
+      "term": "emergency relief",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Provided in the form of supplies, medical assistance, and so on",
+      "context": "Emergency relief is provided in the form of supplies, medical assistance, and so on."
+    },
+    {
+      "id": "u58-v06",
+      "term": "epidemic",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u58-v07",
+      "term": "famine",
+      "section": "A",
+      "inIndex": true,
+      "definition": "When people do not have enough to eat, for example following crop failure, when crops are not produced as usual",
+      "context": "These situations include: war; natural disasters such as earthquakes, floods, epidemics — widespread disease; and famine — when people do not have enough to eat, for example following crop failure, when crops are not produced as usual."
+    },
+    {
+      "id": "u58-v08",
+      "term": "flood",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u58-v09",
+      "term": "generous",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some countries are more generous than others, giving a higher proportion of their national wealth."
+    },
+    {
+      "id": "u58-v10",
+      "term": "humanitarian aid",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is part of humanitarian aid."
+    },
+    {
+      "id": "u58-v11",
+      "term": "infrastructure",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some of these projects are designed to improve infrastructure, a country's water supplies, roads, etc."
+    },
+    {
+      "id": "u58-v12",
+      "term": "intermediate technology",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Equipment and machinery suited to local conditions that local people can operate and maintain",
+      "context": "These projects may use intermediate technology — equipment and machinery suited to local conditions that local people can operate and maintain."
+    },
+    {
+      "id": "u58-v13",
+      "term": "natural disaster",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u58-v14",
+      "term": "NGO (non-government organization)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u58-v15",
+      "term": "non-government organization (NGO)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u58-v16",
+      "term": "ODA (official development assistance)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is development aid, referred to technically as official development assistance (ODA)."
+    },
+    {
+      "id": "u58-v17",
+      "term": "official development assistance (ODA)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is development aid, referred to technically as official development assistance (ODA)."
+    },
+    {
+      "id": "u58-v18",
+      "term": "poverty reduction",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Many would say that the purpose of aid is poverty reduction."
+    },
+    {
+      "id": "u58-v19",
+      "term": "pressure group",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u58-v20",
+      "term": "recipient",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u58-v21",
+      "term": "seed money",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The money they need to start up",
+      "context": "Some provide seed money for small businesses — the money they need to start up — until they become viable and able to develop by themselves."
+    },
+    {
+      "id": "u58-v22",
+      "term": "tied aid",
+      "section": "C",
+      "inIndex": true,
+      "definition": "When donors require the recipients to use the money to purchase equipment, etc. from them",
+      "context": "Some donors give tied aid — they require the recipients to use the money to purchase equipment, etc. from them."
+    },
+    {
+      "id": "u58-v23",
+      "term": "viable",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some provide seed money for small businesses — the money they need to start up — until they become viable and able to develop by themselves."
+    },
+    {
+      "id": "u58-v24",
+      "term": "wealth",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some countries are more generous than others, giving a higher proportion of their national wealth."
+    },
+    {
+      "id": "u58-v25",
+      "term": "aid agencies",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "When there are extreme situations, aid agencies such as Oxfam or Médecins sans Frontières play an important role."
+    },
+    {
+      "id": "u58-v26",
+      "term": "natural disasters",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "These situations include: war; natural disasters such as earthquakes, floods, epidemics — widespread disease; and famine — when people do not have enough to eat, for example following crop failure, when crops are not produced as usual."
+    },
+    {
+      "id": "u58-v27",
+      "term": "epidemics",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Widespread disease",
+      "context": "These situations include: war; natural disasters such as earthquakes, floods, epidemics — widespread disease; and famine — when people do not have enough to eat, for example following crop failure, when crops are not produced as usual."
+    },
+    {
+      "id": "u58-v28",
+      "term": "crop failure",
+      "section": "A",
+      "inIndex": false,
+      "definition": "When crops are not produced as usual",
+      "context": "These situations include: war; natural disasters such as earthquakes, floods, epidemics — widespread disease; and famine — when people do not have enough to eat, for example following crop failure, when crops are not produced as usual."
+    },
+    {
+      "id": "u58-v29",
+      "term": "Development aid",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "This is development aid, referred to technically as official development assistance (ODA)."
+    },
+    {
+      "id": "u58-v30",
+      "term": "development projects",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Aid agencies also contribute to economic development through specific development projects."
+    },
+    {
+      "id": "u58-v31",
+      "term": "official development assistance (ODA)",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "This is development aid, referred to technically as official development assistance (ODA)."
+    },
+    {
+      "id": "u58-v33",
+      "term": "donor countries",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Development aid often also comes from donor countries."
+    },
+    {
+      "id": "u58-v34",
+      "term": "pressure groups",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "The places to which aid is sent and the uses to which it is put are influenced by pressure groups such as the NGOs mentioned above."
+    },
+    {
+      "id": "u58-v35",
+      "term": "recipients",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Governments receiving aid are recipients."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "58.1",
+      "instruction": "Complete the sentences with expressions from A and B opposite.",
+      "lines": [
+        "1 International _____ have promised about $600 million to help earthquake victims survive the winter.",
+        "2 Any opportunity to prepare for the effects of extreme changes in climate can help nations prevent heavy rains from becoming floods, a drought from becoming a _____, and an outbreak of disease from becoming an _____.",
+        "3 Insurance companies have traditionally offered policies to farmers covering catastrophic weather and resulting major _____.",
+        "4 Emergency _____ all too often arrives in the wrong quantity at the wrong time, flooding in when no adequate channels exist to allocate it.",
+        "5 The squadron has a mission to provide _____ aid in developing nations, as well as help with disaster relief.",
+        "6 Trickle Up is an organization that provides _____ to people in developing nations who want to start small businesses.",
+        "7 Natural _____, such as the cyclone and flooding that hit Bangladesh recently, wiped out many people's stocks of food."
+      ],
+      "answerKey": [
+        "1 aid agencies 5 humanitarian",
+        "2 famine, epidemic 6 seed money",
+        "3 crop failure 7 disasters",
+        "4 relief"
+      ]
+    },
+    {
+      "exerciseRef": "58.2",
+      "instruction": "Match the newspaper headlines (1-7) with a word or expression from B or C opposite.",
+      "lines": [
+        "1 New online tracking system links coffee makers to markets",
+        "2 Sri Lankan women's group to start textile factory thanks to long-term loan",
+        "3 Hundreds of protestors call for the cancelling of Third World debt",
+        "4 Angola to receive cash from Italy to develop telecommunications, using Italian contractors",
+        "5 Use of clockwork radios in Ethiopia revolutionizes life in remote villages",
+        "7 Mobile phone use in Latin America doubles in three years",
+        "Note: Headline 6 and the original answer key for 58.2 were not captured in the source OCR."
+      ],
+      "answerKey": [
+        "(Suggested answers — original answer key not captured in source OCR)",
+        "1 development project / economic development",
+        "2 seed money",
+        "3 pressure groups",
+        "4 tied aid",
+        "5 intermediate technology",
+        "7 infrastructure / economic development"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "58.1",
+      "instruction": "Complete the sentences with expressions from A and B opposite.",
+      "distractorPool": [
+        "donor countries",
+        "tied aid",
+        "infrastructure"
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "International _____ have promised about $600 million to help earthquake victims survive the winter.",
+          "kind": "word_bank",
+          "slots": [
+            "aid agencies"
+          ],
+          "displayAnswer": "aid agencies"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Any opportunity to prepare for the effects of extreme changes in climate can help nations prevent heavy rains from becoming floods, a drought from becoming a _____, and an outbreak of disease from becoming an _____.",
+          "kind": "word_bank",
+          "slots": [
+            "famine",
+            "epidemic"
+          ],
+          "displayAnswer": "famine, epidemic"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Insurance companies have traditionally offered policies to farmers covering catastrophic weather and resulting major _____.",
+          "kind": "word_bank",
+          "slots": [
+            "crop failure"
+          ],
+          "displayAnswer": "crop failure"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Emergency _____ all too often arrives in the wrong quantity at the wrong time, flooding in when no adequate channels exist to allocate it.",
+          "kind": "word_bank",
+          "slots": [
+            "relief"
+          ],
+          "displayAnswer": "relief"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "The squadron has a mission to provide _____ aid in developing nations, as well as help with disaster relief.",
+          "kind": "word_bank",
+          "slots": [
+            "humanitarian"
+          ],
+          "displayAnswer": "humanitarian"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Trickle Up is an organization that provides _____ to people in developing nations who want to start small businesses.",
+          "kind": "word_bank",
+          "slots": [
+            "seed money"
+          ],
+          "displayAnswer": "seed money"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "Natural _____, such as the cyclone and flooding that hit Bangladesh recently, wiped out many people's stocks of food.",
+          "kind": "word_bank",
+          "slots": [
+            "disasters"
+          ],
+          "acceptedAnswers": [
+            "disasters",
+            "natural disasters"
+          ],
+          "displayAnswer": "disasters (natural disasters)"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "58.2",
+      "instruction": "Match the newspaper headlines with a word or expression from B or C opposite.",
+      "contextPassage": "Note: Headline 6 and the original answer key for 58.2 were not captured in the source OCR. Suggested answers below match the 6 available headlines to key expressions from sections B and C.",
+      "sharedChoices": [
+        {
+          "label": "development project / economic development",
+          "value": "development"
+        },
+        {
+          "label": "seed money",
+          "value": "seed_money"
+        },
+        {
+          "label": "pressure groups",
+          "value": "pressure_groups"
+        },
+        {
+          "label": "tied aid",
+          "value": "tied_aid"
+        },
+        {
+          "label": "intermediate technology",
+          "value": "intermediate_technology"
+        },
+        {
+          "label": "infrastructure",
+          "value": "infrastructure"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "New online tracking system links coffee makers to markets",
+          "kind": "choice",
+          "correctChoice": "development",
+          "displayAnswer": "development project / economic development"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Sri Lankan women's group to start textile factory thanks to long-term loan",
+          "kind": "choice",
+          "correctChoice": "seed_money",
+          "displayAnswer": "seed money"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Hundreds of protestors call for the cancelling of Third World debt",
+          "kind": "choice",
+          "correctChoice": "pressure_groups",
+          "displayAnswer": "pressure groups"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Angola to receive cash from Italy to develop telecommunications, using Italian contractors",
+          "kind": "choice",
+          "correctChoice": "tied_aid",
+          "displayAnswer": "tied aid"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Use of clockwork radios in Ethiopia revolutionizes life in remote villages",
+          "kind": "choice",
+          "correctChoice": "intermediate_technology",
+          "displayAnswer": "intermediate technology"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "Mobile phone use in Latin America doubles in three years",
+          "kind": "choice",
+          "correctChoice": "infrastructure",
+          "displayAnswer": "infrastructure / economic development"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Can a country exist on humanitarian aid alone? Why? / Why not?"
+  ],
+  "overToYouSampleAnswer": [
+    "No. A country needs long-term economic development that goes beyond humanitarian aid provided to relieve immediate difficulties."
+  ]
+}

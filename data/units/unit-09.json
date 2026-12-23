@@ -1,0 +1,516 @@
+{
+  "unit": 9,
+  "category": "The Human Dimension",
+  "title": "Team building",
+  "bookTheoryPage": 26,
+  "bookExercisePage": 27,
+  "pdfPages": [
+    27,
+    28
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Teams",
+      "paragraphs": [
+        "In some (but not all) situations, tasks can be achieved more easily by teams with a common purpose rather than by individuals. Of course, it's important to develop teamwork through team building so as to get the best from the team. The level of engagement and commitment is the degree to which team members feel involved with the team.",
+        "Here are some frequent combinations with 'team':",
+        "• team leader — the person in charge of the team",
+        "• team effort — the work done together by the team",
+        "• team performance — the results that the team produces",
+        "• team dynamics — the way the team works together",
+        "• team effectiveness — the degree to which the team produces results",
+        "• team learning — when people learn in teams rather than individually"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Team players",
+      "paragraphs": [
+        "Meredith Belbin* has identified these types of team members or Team Roles:",
+        "a The Implementer converts the team's plan into something achievable.",
+        "b The Coordinator is a confident member who sets objectives and defines team members' roles.",
+        "c The Shaper defines issues, shapes ideas and leads the action.",
+        "d The Plant is a creative and imaginative person who supplies original ideas and solves problems.",
+        "e The Resource Investigator communicates with the outside world and explores opportunities.",
+        "f The Monitor Evaluator sees all the possibilities, evaluates situations objectively and sees what is realistically achievable.",
+        "g The Team Worker builds the team, supports others and reduces conflict.",
+        "h The Completer Finisher meets deadlines, corrects mistakes and makes sure nothing is forgotten."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Stages of team life",
+      "paragraphs": [
+        "The typical team goes through a series of stages:",
+        "a Forming — The group is anxious and feels dependent on a leader. The group tries to discover how it is going to operate and what the 'normal' ways of working will be.",
+        "b Storming — The atmosphere may be one of conflict between members, who may resist control from any one person. There may be the feeling that the task cannot be achieved.",
+        "c Norming — At this stage, members of the group feel closer together and the conflicts are forgotten. Members of the group will start to support each other. There is increasingly the feeling that it is possible to achieve the task.",
+        "d Performing — The group is carrying out the task for which it was formed. Members feel safe enough to express differences of opinion in relation to others.",
+        "e Mourning — The group's work is finished, and its members begin to have pleasant memories of their activities and achievements."
+      ]
+    }
+  ],
+  "footnotes": [
+    "* Management Teams: Why They Succeed or Fail, Butterworth-Heinemann, 1996."
+  ],
+  "vocabulary": [
+    {
+      "id": "u09-v01",
+      "term": "commitment",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The degree to which team members feel involved with the team",
+      "context": "The level of engagement and commitment is the degree to which team members feel involved with the team."
+    },
+    {
+      "id": "u09-v02",
+      "term": "common purpose",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "In some (but not all) situations, tasks can be achieved more easily by teams with a common purpose rather than by individuals."
+    },
+    {
+      "id": "u09-v03",
+      "term": "Completer Finisher",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Meets deadlines, corrects mistakes and makes sure nothing is forgotten",
+      "context": "h The Completer Finisher meets deadlines, corrects mistakes and makes sure nothing is forgotten."
+    },
+    {
+      "id": "u09-v04",
+      "term": "distribute",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u09-v05",
+      "term": "engagement",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The degree to which team members feel involved with the team",
+      "context": "The level of engagement and commitment is the degree to which team members feel involved with the team."
+    },
+    {
+      "id": "u09-v06",
+      "term": "forming",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The stage when a group is anxious and feels dependent on a leader",
+      "context": "a Forming — The group is anxious and feels dependent on a leader."
+    },
+    {
+      "id": "u09-v07",
+      "term": "individual (n)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "In some (but not all) situations, tasks can be achieved more easily by teams with a common purpose rather than by individuals."
+    },
+    {
+      "id": "u09-v08",
+      "term": "Monitor Evaluator",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Sees all the possibilities, evaluates situations objectively and sees what is realistically achievable",
+      "context": "f The Monitor Evaluator sees all the possibilities, evaluates situations objectively and sees what is realistically achievable."
+    },
+    {
+      "id": "u09-v09",
+      "term": "mourning",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The stage when a group's work is finished and members recall their achievements fondly",
+      "context": "e Mourning — The group's work is finished, and its members begin to have pleasant memories of their activities and achievements."
+    },
+    {
+      "id": "u09-v10",
+      "term": "norming",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The stage when members feel closer together, conflicts are forgotten, and they support each other",
+      "context": "c Norming — At this stage, members of the group feel closer together and the conflicts are forgotten."
+    },
+    {
+      "id": "u09-v11",
+      "term": "performing",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The stage when a group is carrying out the task for which it was formed",
+      "context": "d Performing — The group is carrying out the task for which it was formed."
+    },
+    {
+      "id": "u09-v12",
+      "term": "Plant",
+      "section": "B",
+      "inIndex": true,
+      "definition": "A creative and imaginative person who supplies original ideas and solves problems",
+      "context": "d The Plant is a creative and imaginative person who supplies original ideas and solves problems."
+    },
+    {
+      "id": "u09-v13",
+      "term": "Resource Investigator",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Communicates with the outside world and explores opportunities",
+      "context": "e The Resource Investigator communicates with the outside world and explores opportunities."
+    },
+    {
+      "id": "u09-v14",
+      "term": "Shaper",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Defines issues, shapes ideas and leads the action",
+      "context": "c The Shaper defines issues, shapes ideas and leads the action."
+    },
+    {
+      "id": "u09-v15",
+      "term": "storming",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The stage when there may be conflict between members and resistance to control",
+      "context": "b Storming — The atmosphere may be one of conflict between members, who may resist control from any one person."
+    },
+    {
+      "id": "u09-v16",
+      "term": "team",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Of course, it's important to develop teamwork through team building so as to get the best from the team."
+    },
+    {
+      "id": "u09-v17",
+      "term": "team building",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Of course, it's important to develop teamwork through team building so as to get the best from the team."
+    },
+    {
+      "id": "u09-v18",
+      "term": "team dynamics",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The way the team works together",
+      "context": "• team dynamics — the way the team works together"
+    },
+    {
+      "id": "u09-v19",
+      "term": "team effectiveness",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The degree to which the team produces results",
+      "context": "• team effectiveness — the degree to which the team produces results"
+    },
+    {
+      "id": "u09-v20",
+      "term": "team leader",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The person in charge of the team",
+      "context": "• team leader — the person in charge of the team"
+    },
+    {
+      "id": "u09-v21",
+      "term": "team learning",
+      "section": "A",
+      "inIndex": true,
+      "definition": "When people learn in teams rather than individually",
+      "context": "• team learning — when people learn in teams rather than individually"
+    },
+    {
+      "id": "u09-v22",
+      "term": "team performance",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The results that the team produces",
+      "context": "• team performance — the results that the team produces"
+    },
+    {
+      "id": "u09-v23",
+      "term": "team player",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u09-v24",
+      "term": "Team Worker",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Builds the team, supports others and reduces conflict",
+      "context": "g The Team Worker builds the team, supports others and reduces conflict."
+    },
+    {
+      "id": "u09-v25",
+      "term": "teamwork",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Of course, it's important to develop teamwork through team building so as to get the best from the team."
+    },
+    {
+      "id": "u09-v30",
+      "term": "team effort",
+      "section": "A",
+      "inIndex": false,
+      "definition": "The work done together by the team",
+      "context": "• team effort — the work done together by the team"
+    },
+    {
+      "id": "u09-v35",
+      "term": "Team Roles",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Meredith Belbin* has identified these types of team members or Team Roles:"
+    },
+    {
+      "id": "u09-v36",
+      "term": "Implementer",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Converts the team's plan into something achievable",
+      "context": "a The Implementer converts the team's plan into something achievable."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "9.1",
+      "instruction": "Look at A opposite. Then read the article and answer the questions.",
+      "lines": [
+        "In many manufacturing industries, a daily meeting is used to keep the plant running smoothly; but this level of daily communication is seldom employed in knowledge work or administration.",
+        "Sarah manages a team of nurses. Sitting together in the morning and building positive emotion, energy, and shared tasks for the day helps build their focus on the work of the whole unit. Shared knowledge helps limit mistakes and keep people engaged in learning. And knowing who may need help distributes the work of the unit across the formal team structures. The practice of daily meeting and discussion of tasks is another crucial way in which Sarah builds engagement.",
+        "Sarah's transparency in terms of performance requirements is another leadership practice that reinforces engagement. Once a month, Sarah shares information with the group that shows the unit's overall productivity numbers and their clinic-by-clinic performance. This monthly meeting, to discuss the unit's performance and the breakdown of each team's performance, creates performance pressure for all members of the team.",
+        "1 What is Sarah's job?",
+        "2 Two types of meeting are mentioned. How often does each of them happen?",
+        "3 How are knowledge work and administration different from manufacturing?",
+        "4 What are the advantages of regular meetings?",
+        "5 What negative things can regular meetings prevent?",
+        "6 What is the advantage of the monthly meetings?"
+      ],
+      "answerKey": [
+        "(sample answers)",
+        "1 She manages a team of nurses.",
+        "2 Daily and monthly.",
+        "3 There tend to be fewer daily meetings.",
+        "4 They encourage positive emotion and energy, and sharing out tasks for the day, and help nurses to think about the unit's work as a whole. Knowing who may need help allows the work of the unit to be shared out among team members. Meetings also keep people engaged in learning and develop commitment.",
+        "5 They help limit mistakes.",
+        "6 The monthly meetings encourage nurses to think about the performance of their own and other teams."
+      ]
+    },
+    {
+      "exerciseRef": "9.2",
+      "instruction": "Look at the types of team members in B opposite and say if these statements are true or false.",
+      "lines": [
+        "1 Implementers are not interested in final results.",
+        "2 Coordinators tend to take a leading, organizing role.",
+        "3 Shapers tend to follow what other people say.",
+        "4 Plants can be useful in providing new ideas when the team has run out of steam.",
+        "5 Some Resource Investigators probably need to use the internet.",
+        "6 Monitor Evaluators are not good at seeing all sides of a problem.",
+        "7 Team Workers may help to defuse arguments between members.",
+        "8 Completer Finishers are bad at finishing things on time."
+      ],
+      "answerKey": [
+        "1 false",
+        "2 true",
+        "3 false",
+        "4 true",
+        "5 true",
+        "6 false",
+        "7 true",
+        "8 false"
+      ]
+    },
+    {
+      "exerciseRef": "9.3",
+      "instruction": "Members of a team brought together to work on a design project said the following things. Match what they said (1-5) with the stages (a-e) in C opposite.",
+      "lines": [
+        "1 We had such a great time working together.",
+        "2 We need to appoint a leader.",
+        "3 We're starting to get along and support each other — I think we can do this.",
+        "4 Who does Ana think she is, taking over and behaving like she's in charge?",
+        "5 We're really making progress now and we get on so well together."
+      ],
+      "answerKey": [
+        "1 e 2 a 3 c 4 b 5 d"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "9.1",
+      "instruction": "Look at A opposite. Then read the article and answer the questions.",
+      "contextPassage": "In many manufacturing industries, a daily meeting is used to keep the plant running smoothly; but this level of daily communication is seldom employed in knowledge work or administration.\n\nSarah manages a team of nurses. Sitting together in the morning and building positive emotion, energy, and shared tasks for the day helps build their focus on the work of the whole unit. Shared knowledge helps limit mistakes and keep people engaged in learning. And knowing who may need help distributes the work of the unit across the formal team structures. The practice of daily meeting and discussion of tasks is another crucial way in which Sarah builds engagement.\n\nSarah's transparency in terms of performance requirements is another leadership practice that reinforces engagement. Once a month, Sarah shares information with the group that shows the unit's overall productivity numbers and their clinic-by-clinic performance. This monthly meeting, to discuss the unit's performance and the breakdown of each team's performance, creates performance pressure for all members of the team.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "What is Sarah's job?",
+          "kind": "self_check",
+          "displayAnswer": "She manages a team of nurses."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Two types of meeting are mentioned. How often does each of them happen?",
+          "kind": "self_check",
+          "displayAnswer": "Daily and monthly."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "How are knowledge work and administration different from manufacturing?",
+          "kind": "self_check",
+          "displayAnswer": "There tend to be fewer daily meetings."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "What are the advantages of regular meetings?",
+          "kind": "self_check",
+          "displayAnswer": "They encourage positive emotion and energy, and sharing out tasks for the day, and help nurses to think about the unit's work as a whole. Knowing who may need help allows the work of the unit to be shared out among team members. Meetings also keep people engaged in learning and develop commitment."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "What negative things can regular meetings prevent?",
+          "kind": "self_check",
+          "displayAnswer": "They help limit mistakes."
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "What is the advantage of the monthly meetings?",
+          "kind": "self_check",
+          "displayAnswer": "The monthly meetings encourage nurses to think about the performance of their own and other teams."
+        }
+      ]
+    },
+    {
+      "exerciseRef": "9.2",
+      "instruction": "Look at the types of team members in B opposite and say if these statements are true or false.",
+      "sharedChoices": [
+        { "label": "True", "value": "true" },
+        { "label": "False", "value": "false" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Implementers are not interested in final results.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Coordinators tend to take a leading, organizing role.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Shapers tend to follow what other people say.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Plants can be useful in providing new ideas when the team has run out of steam.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Some Resource Investigators probably need to use the internet.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Monitor Evaluators are not good at seeing all sides of a problem.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "Team Workers may help to defuse arguments between members.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "Completer Finishers are bad at finishing things on time.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "9.3",
+      "instruction": "Members of a team brought together to work on a design project said the following things. Match what they said (1-5) with the stages (a-e) in C opposite.",
+      "sharedChoices": [
+        { "label": "a — Forming", "value": "a" },
+        { "label": "b — Storming", "value": "b" },
+        { "label": "c — Norming", "value": "c" },
+        { "label": "d — Performing", "value": "d" },
+        { "label": "e — Mourning", "value": "e" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "We had such a great time working together.",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — Mourning"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "We need to appoint a leader.",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — Forming"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "We're starting to get along and support each other — I think we can do this.",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — Norming"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Who does Ana think she is, taking over and behaving like she's in charge?",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — Storming"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "We're really making progress now and we get on so well together.",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — Performing"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "What teams have you worked in or are you working in?",
+    "Do you recognize the types in B opposite in your team?",
+    "What role do you usually play?"
+  ],
+  "overToYouSampleAnswer": [
+    "• I've worked in a number of teams on big engineering projects.",
+    "• Yes, we work well as a team — perhaps because someone performs each role.",
+    "• I'm a Completer. I like to ensure that project deadlines are met, any mistakes corrected, and nothing forgotten or omitted."
+  ]
+}

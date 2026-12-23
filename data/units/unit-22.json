@@ -1,0 +1,735 @@
+{
+  "unit": 22,
+  "category": "Competitive Strategy",
+  "title": "Risk and uncertainty",
+  "bookTheoryPage": 52,
+  "bookExercisePage": 53,
+  "pdfPages": [
+    53,
+    54
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Incurring risks",
+      "paragraphs": [
+        "Businesses take, run, confront or, more formally, incur risks of different kinds. They have to deal with uncertainty, not knowing what is going to happen in the future. Experts in risk analysis try to calculate the probability, the likelihood or, more informally, the odds of different events happening in the future.",
+        "Business managers have to think about these kinds of risk for their organization:",
+        "a economic — the state of the economy as a whole might affect its performance",
+        "b financial — it might suffer from bad business decisions, and/or from unwillingness of investors and lenders to continue funding it",
+        "c human — its employees or managers might make a harmful mistake",
+        "d regulatory — its activities might be restricted in new ways, or become illegal",
+        "e environmental — its activities might damage rivers, the atmosphere, etc.",
+        "f reputational — its activities or behaviour might be criticized, with its performance suffering",
+        "Managers attempt to reduce or mitigate risk. It can be minimized, but never completely eliminated — removed. Risk analysts and others talk about worst-case scenarios — the worst possible combination of negative future events."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Attitudes to risk",
+      "paragraphs": [
+        "Attitudes to risk — how people feel about it — vary widely.",
+        "Adrienne is an entrepreneur. Entrepreneurs are known for their willingness to take risks — their risk appetite. She is a risk-taker who has started several businesses — two of them failed but one is very profitable. She tries to analyze the risk factors involved in a potential business — the things that will contribute to its success or failure.",
+        "Bernardo runs the family business founded by his grandfather. He is more risk-averse — he has a low risk appetite and is very cautious. For example, he tries to limit his risk exposure by only trying to enter new markets where he is sure of success. He believes in risk avoidance. His risk strategy — his plan for dealing with risk — is basically to avoid it as much as possible."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Insurance",
+      "paragraphs": [
+        "You can reduce uncertainty and take out insurance against negative future events. For example, businesses can insure against risks such as damage to their property, theft of equipment and goods, negligence — actions (or inaction) by employees that harm other people — to maintain business continuity and against the cost of business interruption (see Unit 21).",
+        "The insurer will ask what level of cover is required — how much the insured business will receive if it makes a claim. The insured firm agrees to an excess — a particular amount that will be deducted if it makes a claim. In relation to all this information, the insurer issues an insurance policy, and tells the business how much it will have to pay monthly or yearly in insurance premiums for the particular insurance cover.",
+        "Insurance companies have risk analysts who calculate the probability of various future events, and how much the company will have to pay out if they happen."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u22-v01",
+      "term": "attitude to risk",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v02",
+      "term": "business continuity",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "For example, businesses can insure against risks such as damage to their property, theft of equipment and goods, negligence — actions (or inaction) by employees that harm other people — to maintain business continuity and against the cost of business interruption (see Unit 21)."
+    },
+    {
+      "id": "u22-v03",
+      "term": "business interruption",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "For example, businesses can insure against risks such as damage to their property, theft of equipment and goods, negligence — actions (or inaction) by employees that harm other people — to maintain business continuity and against the cost of business interruption (see Unit 21)."
+    },
+    {
+      "id": "u22-v04",
+      "term": "calculate likelihood",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v05",
+      "term": "calculate odds",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v06",
+      "term": "calculate probability",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v07",
+      "term": "cautious",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "He is more risk-averse — he has a low risk appetite and is very cautious."
+    },
+    {
+      "id": "u22-v08",
+      "term": "confront risks",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v09",
+      "term": "deal with uncertainty",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "They have to deal with uncertainty, not knowing what is going to happen in the future."
+    },
+    {
+      "id": "u22-v10",
+      "term": "economic risk",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v11",
+      "term": "eliminate risk",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v12",
+      "term": "entrepreneur",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Adrienne is an entrepreneur."
+    },
+    {
+      "id": "u22-v13",
+      "term": "excess",
+      "section": "C",
+      "inIndex": true,
+      "definition": "A particular amount that will be deducted if it makes a claim",
+      "context": "The insured firm agrees to an excess — a particular amount that will be deducted if it makes a claim."
+    },
+    {
+      "id": "u22-v14",
+      "term": "family-owned businesses",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v15",
+      "term": "financial risk",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v16",
+      "term": "human risk",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v17",
+      "term": "incur risks",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Businesses take, run, confront or, more formally, incur risks of different kinds."
+    },
+    {
+      "id": "u22-v18",
+      "term": "insurance cover",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "In relation to all this information, the insurer issues an insurance policy, and tells the business how much it will have to pay monthly or yearly in insurance premiums for the particular insurance cover."
+    },
+    {
+      "id": "u22-v19",
+      "term": "insurance policy",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "In relation to all this information, the insurer issues an insurance policy, and tells the business how much it will have to pay monthly or yearly in insurance premiums for the particular insurance cover."
+    },
+    {
+      "id": "u22-v20",
+      "term": "insurance premiums",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "In relation to all this information, the insurer issues an insurance policy, and tells the business how much it will have to pay monthly or yearly in insurance premiums for the particular insurance cover."
+    },
+    {
+      "id": "u22-v21",
+      "term": "insure against risks",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "For example, businesses can insure against risks such as damage to their property, theft of equipment and goods, negligence — actions (or inaction) by employees that harm other people — to maintain business continuity and against the cost of business interruption (see Unit 21)."
+    },
+    {
+      "id": "u22-v22",
+      "term": "insurer",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "The insurer will ask what level of cover is required — how much the insured business will receive if it makes a claim."
+    },
+    {
+      "id": "u22-v23",
+      "term": "low risk appetite",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "He is more risk-averse — he has a low risk appetite and is very cautious."
+    },
+    {
+      "id": "u22-v24",
+      "term": "make a claim",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v25",
+      "term": "minimize risk",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v26",
+      "term": "mitigate risk",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Managers attempt to reduce or mitigate risk."
+    },
+    {
+      "id": "u22-v27",
+      "term": "negligence",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Actions (or inaction) by employees that harm other people",
+      "context": "For example, businesses can insure against risks such as damage to their property, theft of equipment and goods, negligence — actions (or inaction) by employees that harm other people — to maintain business continuity and against the cost of business interruption (see Unit 21)."
+    },
+    {
+      "id": "u22-v28",
+      "term": "odds",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Experts in risk analysis try to calculate the probability, the likelihood or, more informally, the odds of different events happening in the future."
+    },
+    {
+      "id": "u22-v29",
+      "term": "open-door policy",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v30",
+      "term": "pay out",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Insurance companies have risk analysts who calculate the probability of various future events, and how much the company will have to pay out if they happen."
+    },
+    {
+      "id": "u22-v31",
+      "term": "policy & strategy",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v32",
+      "term": "reduce risk",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v33",
+      "term": "reduce uncertainty",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v34",
+      "term": "reputational risk",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v35",
+      "term": "risk analysis",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Experts in risk analysis try to calculate the probability, the likelihood or, more informally, the odds of different events happening in the future."
+    },
+    {
+      "id": "u22-v36",
+      "term": "risk appetite",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Entrepreneurs are known for their willingness to take risks — their risk appetite."
+    },
+    {
+      "id": "u22-v37",
+      "term": "risk avoidance",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "He believes in risk avoidance."
+    },
+    {
+      "id": "u22-v38",
+      "term": "risk exposure",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "For example, he tries to limit his risk exposure by only trying to enter new markets where he is sure of success."
+    },
+    {
+      "id": "u22-v39",
+      "term": "risk factor",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v40",
+      "term": "risk strategy",
+      "section": "B",
+      "inIndex": true,
+      "definition": "His plan for dealing with risk",
+      "context": "His risk strategy — his plan for dealing with risk — is basically to avoid it as much as possible."
+    },
+    {
+      "id": "u22-v41",
+      "term": "risk taker",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v42",
+      "term": "risk-averse",
+      "section": "B",
+      "inIndex": true,
+      "definition": "He has a low risk appetite and is very cautious",
+      "context": "He is more risk-averse — he has a low risk appetite and is very cautious."
+    },
+    {
+      "id": "u22-v43",
+      "term": "run risks",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v44",
+      "term": "take out insurance",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "You can reduce uncertainty and take out insurance against negative future events."
+    },
+    {
+      "id": "u22-v45",
+      "term": "take risks",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Their risk appetite",
+      "context": "Entrepreneurs are known for their willingness to take risks — their risk appetite."
+    },
+    {
+      "id": "u22-v46",
+      "term": "worst-case scenario",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u22-v49",
+      "term": "calculate",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Experts in risk analysis try to calculate the probability, the likelihood or, more informally, the odds of different events happening in the future."
+    },
+    {
+      "id": "u22-v50",
+      "term": "probability",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Experts in risk analysis try to calculate the probability, the likelihood or, more informally, the odds of different events happening in the future."
+    },
+    {
+      "id": "u22-v51",
+      "term": "likelihood",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Experts in risk analysis try to calculate the probability, the likelihood or, more informally, the odds of different events happening in the future."
+    },
+    {
+      "id": "u22-v52",
+      "term": "economic",
+      "section": "A",
+      "inIndex": false,
+      "definition": "The state of the economy as a whole might affect its performance",
+      "context": "a economic — the state of the economy as a whole might affect its performance"
+    },
+    {
+      "id": "u22-v53",
+      "term": "financial",
+      "section": "A",
+      "inIndex": false,
+      "definition": "It might suffer from bad business decisions, and/or from unwillingness of investors and lenders to continue funding it",
+      "context": "b financial — it might suffer from bad business decisions, and/or from unwillingness of investors and lenders to continue funding it"
+    },
+    {
+      "id": "u22-v54",
+      "term": "human",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Its employees or managers might make a harmful mistake",
+      "context": "c human — its employees or managers might make a harmful mistake"
+    },
+    {
+      "id": "u22-v55",
+      "term": "environmental",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Its activities might damage rivers, the atmosphere, etc.",
+      "context": "e environmental — its activities might damage rivers, the atmosphere, etc."
+    },
+    {
+      "id": "u22-v56",
+      "term": "reputational",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Its activities or behaviour might be criticized, with its performance suffering",
+      "context": "f reputational — its activities or behaviour might be criticized, with its performance suffering"
+    },
+    {
+      "id": "u22-v57",
+      "term": "reduce or mitigate risk",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Managers attempt to reduce or mitigate risk."
+    },
+    {
+      "id": "u22-v58",
+      "term": "minimized",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "It can be minimized, but never completely eliminated — removed."
+    },
+    {
+      "id": "u22-v59",
+      "term": "eliminated",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Removed",
+      "context": "It can be minimized, but never completely eliminated — removed."
+    },
+    {
+      "id": "u22-v60",
+      "term": "worst-case scenarios",
+      "section": "A",
+      "inIndex": false,
+      "definition": "The worst possible combination of negative future events",
+      "context": "Risk analysts and others talk about worst-case scenarios — the worst possible combination of negative future events."
+    },
+    {
+      "id": "u22-v62",
+      "term": "risk-taker",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "She is a risk-taker who has started several businesses — two of them failed but one is very profitable."
+    },
+    {
+      "id": "u22-v63",
+      "term": "risk factors",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "She tries to analyze the risk factors involved in a potential business — the things that will contribute to its success or failure."
+    },
+    {
+      "id": "u22-v65",
+      "term": "reduce uncertainty",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "You can reduce uncertainty and take out insurance against negative future events."
+    },
+    {
+      "id": "u22-v67",
+      "term": "cover",
+      "section": "C",
+      "inIndex": false,
+      "definition": "How much the insured business will receive if it makes a claim",
+      "context": "The insurer will ask what level of cover is required — how much the insured business will receive if it makes a claim."
+    },
+    {
+      "id": "u22-v68",
+      "term": "makes a claim",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "The insurer will ask what level of cover is required — how much the insured business will receive if it makes a claim."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "22.1",
+      "instruction": "Match these situations for the different companies below with the types of risk a-f in A opposite.",
+      "lines": [
+        "1 The government tells housebuilders that houses will have to be better able to resist fire.",
+        "2 A retailer sees reports that activity across the economy as a whole might decrease.",
+        "3 A waste recycling plant fears that poisonous chemicals will leak into nearby rivers.",
+        "4 A travel company's cruise ship is involved in a collision and lots of people see this on TV.",
+        "5 A power company finds that workers have been falsifying safety reports.",
+        "6 Shares in a car company fall when sales of its new models are disappointing."
+      ],
+      "answerKey": [
+        "1 d 2 a 3 e",
+        "4 f 5 c 6 b"
+      ]
+    },
+    {
+      "exerciseRef": "22.2",
+      "instruction": "Executives from various companies are talking about their attitudes to risk. Use appropriate forms of combinations containing 'risk' in B opposite to complete what they say.",
+      "lines": [
+        "1 We have managers whose job is to find the right combination between activities that are risky, and those that are less risky — they are the ones who work on our company's _____.",
+        "2 When we look to export to new markets, there's always the things that can go wrong — we have to look at all the _____.",
+        "3 We've invested heavily in some politically unstable countries, so we have a certain degree of _____. (2 possibilities)",
+        "4 We put money into what we consider to be the safest activities — you could say that we have a high level of _____.",
+        "5 The economy of our country needs people like this if new companies are going to be started — we need people who are real _____.",
+        "6 We are a solid business growing at 2 per cent a year. We stick to what we know and have a low _____."
+      ],
+      "answerKey": [
+        "1 risk strategy",
+        "2 risk factors",
+        "3 risk appetite, risk exposure",
+        "4 risk avoidance",
+        "5 risk-takers",
+        "6 risk appetite"
+      ]
+    },
+    {
+      "exerciseRef": "22.3",
+      "instruction": "Look at C opposite and put these events into the correct order.",
+      "lines": [
+        "a Two weeks later, Greta made a claim for €550,000 for compensation to guests for their inconvenience, lost income for cancelled bookings and the cost of new door locks.",
+        "b The insurance company agreed to provide cover of €1 million for this specific risk, and an excess of €25,000. She paid a monthly premium of €500.",
+        "c The claim took the insurance company six months to investigate and then they paid out €500,000 after deducting the excess.",
+        "d She was very glad to have obtained this cover because, one day, computer hackers attacked the hotel's computer system so that guests were unable to lock and unlock their room doors with their key cards — about 20 guests were locked in and another dozen or so were locked out as it was impossible to open the doors manually.",
+        "e When the insurance company paid out, Greta was relieved that she had insured against this worst-case scenario, even if she had not realized exactly what it would consist of!",
+        "f Greta had to call locksmiths to open the doors, and she had to cancel guest reservations for the following week while the locks were changed.",
+        "g A hotel owner in Austria, Greta Schmidt, took out insurance against business interruption, in addition to other more usual forms of insurance against fire, damage to buildings and so on."
+      ],
+      "answerKey": [
+        "g b d f a c e"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "22.1",
+      "instruction": "Match these situations for the different companies below with the types of risk a–f in A opposite.",
+      "sharedChoices": [
+        { "label": "a — economic", "value": "a" },
+        { "label": "b — financial", "value": "b" },
+        { "label": "c — human", "value": "c" },
+        { "label": "d — regulatory", "value": "d" },
+        { "label": "e — environmental", "value": "e" },
+        { "label": "f — reputational", "value": "f" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "The government tells housebuilders that houses will have to be better able to resist fire.",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — regulatory"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "A retailer sees reports that activity across the economy as a whole might decrease.",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — economic"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "A waste recycling plant fears that poisonous chemicals will leak into nearby rivers.",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — environmental"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "A travel company's cruise ship is involved in a collision and lots of people see this on TV.",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — reputational"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "A power company finds that workers have been falsifying safety reports.",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — human"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Shares in a car company fall when sales of its new models are disappointing.",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — financial"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "22.2",
+      "instruction": "Executives from various companies are talking about their attitudes to risk. Use appropriate forms of combinations containing 'risk' in B opposite to complete what they say.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "We have managers whose job is to find the right combination between activities that are risky, and those that are less risky — they are the ones who work on our company's _____.",
+          "kind": "word_bank",
+          "slots": ["risk strategy"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "When we look to export to new markets, there's always the things that can go wrong — we have to look at all the _____.",
+          "kind": "word_bank",
+          "slots": ["risk factors"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "We've invested heavily in some politically unstable countries, so we have a certain degree of _____. (2 possibilities)",
+          "kind": "word_bank",
+          "slots": ["risk exposure"],
+          "displayAnswer": "risk exposure / risk appetite",
+          "acceptedAnswers": ["risk exposure", "risk appetite"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "We put money into what we consider to be the safest activities — you could say that we have a high level of _____.",
+          "kind": "word_bank",
+          "slots": ["risk avoidance"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "The economy of our country needs people like this if new companies are going to be started — we need people who are real _____.",
+          "kind": "word_bank",
+          "slots": ["risk-takers"]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "We are a solid business growing at 2 per cent a year. We stick to what we know and have a low _____.",
+          "kind": "word_bank",
+          "slots": ["risk appetite"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "22.3",
+      "instruction": "Look at C opposite and put these events into the correct order.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Put the events from Greta Schmidt's hotel insurance claim into the correct chronological order.",
+          "kind": "ordering",
+          "correctOrder": [
+            "A hotel owner in Austria, Greta Schmidt, took out insurance against business interruption, in addition to other more usual forms of insurance against fire, damage to buildings and so on.",
+            "The insurance company agreed to provide cover of €1 million for this specific risk, and an excess of €25,000. She paid a monthly premium of €500.",
+            "She was very glad to have obtained this cover because, one day, computer hackers attacked the hotel's computer system so that guests were unable to lock and unlock their room doors with their key cards — about 20 guests were locked in and another dozen or so were locked out as it was impossible to open the doors manually.",
+            "Greta had to call locksmiths to open the doors, and she had to cancel guest reservations for the following week while the locks were changed.",
+            "Two weeks later, Greta made a claim for €550,000 for compensation to guests for their inconvenience, lost income for cancelled bookings and the cost of new door locks.",
+            "The claim took the insurance company six months to investigate and then they paid out €500,000 after deducting the excess.",
+            "When the insurance company paid out, Greta was relieved that she had insured against this worst-case scenario, even if she had not realized exactly what it would consist of!"
+          ]
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "If you work, are you a risk-taker, or are you risk-averse? Give examples. If you don't work, think about a job you would like and decide if you would like to be a risk-taker."
+  ],
+  "overToYouSampleAnswer": [
+    "I guess I'm a risk-taker. I like trying new things. I have an appetite for risk — it may all go wrong, but I like the excitement. For example, I was a bit of an entrepreneur even before I left university — I started a business selling electric bikes to my fellow students, and this turned into a full-time job after I graduated."
+  ]
+}

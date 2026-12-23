@@ -1,0 +1,526 @@
+{
+  "unit": 38,
+  "category": "The Internet and Its Uses",
+  "title": "Intellectual property",
+  "bookTheoryPage": 84,
+  "bookExercisePage": 85,
+  "pdfPages": [
+    85,
+    86
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Downloading",
+      "paragraphs": [
+        "Joe Reggiano is a music industry executive:",
+        "'Sales of CDs have decreased dramatically. People can download music from online music stores such as iTunes for very reasonable amounts. We license the stores to do this. We even organize downloads of concerts just after they have happened. So the whole business model in our industry is changing. This is the new way to generate revenue — make money — with our content, in other words our music, pay royalties to its creators — the performers — and make a profit and stay in business.",
+        "'Of course, illegal downloading and file sharing, when people make copies for their friends on peer-to-peer (P2P) sites, is still going on. But we think that legal downloading is a better alternative for consumers.'"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Copyright infringement",
+      "paragraphs": [
+        "Julia Kaprisky is a film industry executive:",
+        "'We have problems with films appearing on the internet even before their release — before they come out in cinemas. And when they do come out, there are people who pirate our films by using cameras in cinemas. This piracy is infringing our copyright. Content providers like film companies face a big challenge through copyright theft such as this. Our assets — our films — are our intellectual property. The companies can only be profitable if these assets are copyrighted and protected.",
+        "'Everything on the internet is in digitized form — the language of computers and the internet. People can make perfect copies of music or films without any loss of quality. We have technical means of encryption so that records and films cannot be copied. We also use a system of electronic or digital watermarks — technical means to identify the source of all material. But of course, there will always be people who find ways of breaking this encryption; our defences will have to become more and more technically advanced.'",
+        "Note: Another form of digitized is digitalized."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Digital rights management",
+      "paragraphs": [
+        "Julia Kaprisky continues:",
+        "'There is a lot of discussion about digital rights management (DRM). Some people say that films and music should not be copy-protected, but we argue that films need to make money and be profitable if we are going to be able to pay film makers, actors, etc. and to invest in new films.",
+        "'We want a system of digital rights management to make sure that people pay for the films that they watch. We want total copyright protection for all our products whereby we receive payment for all use of our property. We want to fight any idea that a record or film can be \"free\".'"
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u38-v01",
+      "term": "assets",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Our films — our intellectual property",
+      "context": "Our assets — our films — are our intellectual property."
+    },
+    {
+      "id": "u38-v02",
+      "term": "business model",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "So the whole business model in our industry is changing."
+    },
+    {
+      "id": "u38-v03",
+      "term": "contract (v)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u38-v04",
+      "term": "copyright protection",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "We want total copyright protection for all our products whereby we receive payment for all use of our property."
+    },
+    {
+      "id": "u38-v05",
+      "term": "copyright theft",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Content providers like film companies face a big challenge through copyright theft such as this."
+    },
+    {
+      "id": "u38-v06",
+      "term": "defend a market",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u38-v07",
+      "term": "download",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "People can download music from online music stores such as iTunes for very reasonable amounts."
+    },
+    {
+      "id": "u38-v08",
+      "term": "DRM (digital rights management)",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "'There is a lot of discussion about digital rights management (DRM)."
+    },
+    {
+      "id": "u38-v09",
+      "term": "encrypt",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u38-v10",
+      "term": "file sharing",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "'Of course, illegal downloading and file sharing, when people make copies for their friends on peer-to-peer (P2P) sites, is still going on."
+    },
+    {
+      "id": "u38-v11",
+      "term": "generate revenue",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Make money",
+      "context": "This is the new way to generate revenue — make money — with our content, in other words our music, pay royalties to its creators — the performers — and make a profit and stay in business."
+    },
+    {
+      "id": "u38-v12",
+      "term": "illegal downloading",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "'Of course, illegal downloading and file sharing, when people make copies for their friends on peer-to-peer (P2P) sites, is still going on."
+    },
+    {
+      "id": "u38-v13",
+      "term": "infringe copyright",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u38-v14",
+      "term": "intellectual property",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Our assets — our films — are our intellectual property."
+    },
+    {
+      "id": "u38-v15",
+      "term": "license (v)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "We license the stores to do this."
+    },
+    {
+      "id": "u38-v16",
+      "term": "online music store",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u38-v17",
+      "term": "P2P (peer-to-peer) site",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u38-v18",
+      "term": "peer-to-peer (P2P) site",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u38-v19",
+      "term": "piracy",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Infringing our copyright",
+      "context": "This piracy is infringing our copyright."
+    },
+    {
+      "id": "u38-v20",
+      "term": "pirate",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "And when they do come out, there are people who pirate our films by using cameras in cinemas."
+    },
+    {
+      "id": "u38-v21",
+      "term": "protect",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u38-v22",
+      "term": "release",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Before they come out in cinemas",
+      "context": "'We have problems with films appearing on the internet even before their release — before they come out in cinemas."
+    },
+    {
+      "id": "u38-v23",
+      "term": "royalties",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is the new way to generate revenue — make money — with our content, in other words our music, pay royalties to its creators — the performers — and make a profit and stay in business."
+    },
+    {
+      "id": "u38-v24",
+      "term": "Downloading",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "'Of course, illegal downloading and file sharing, when people make copies for their friends on peer-to-peer (P2P) sites, is still going on."
+    },
+    {
+      "id": "u38-v29",
+      "term": "content",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "This is the new way to generate revenue — make money — with our content, in other words our music, pay royalties to its creators — the performers — and make a profit and stay in business."
+    },
+    {
+      "id": "u38-v30",
+      "term": "creators",
+      "section": "A",
+      "inIndex": false,
+      "definition": "The performers",
+      "context": "This is the new way to generate revenue — make money — with our content, in other words our music, pay royalties to its creators — the performers — and make a profit and stay in business."
+    },
+    {
+      "id": "u38-v32",
+      "term": "Copyright infringement",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "This piracy is infringing our copyright."
+    },
+    {
+      "id": "u38-v34",
+      "term": "assets",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Our films",
+      "context": "Our assets — our films — are our intellectual property."
+    },
+    {
+      "id": "u38-v35",
+      "term": "copyrighted",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The companies can only be profitable if these assets are copyrighted and protected."
+    },
+    {
+      "id": "u38-v36",
+      "term": "protected",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The companies can only be profitable if these assets are copyrighted and protected."
+    },
+    {
+      "id": "u38-v37",
+      "term": "digitized",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "'Everything on the internet is in digitized form — the language of computers and the internet."
+    },
+    {
+      "id": "u38-v38",
+      "term": "encryption",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "We have technical means of encryption so that records and films cannot be copied."
+    },
+    {
+      "id": "u38-v40",
+      "term": "watermarks",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Technical means to identify the source of all material",
+      "context": "We also use a system of electronic or digital watermarks — technical means to identify the source of all material."
+    },
+    {
+      "id": "u38-v41",
+      "term": "Digital rights management",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "'There is a lot of discussion about digital rights management (DRM)."
+    },
+    {
+      "id": "u38-v44",
+      "term": "copy-protected",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Some people say that films and music should not be copy-protected, but we argue that films need to make money and be profitable if we are going to be able to pay film makers, actors, etc. and to invest in new films."
+    },
+    {
+      "id": "u38-v45",
+      "term": "digitalized",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Another form of digitized",
+      "context": "Note: Another form of digitized is digitalized."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "38.1",
+      "instruction": "Complete the table with words from A, B and C opposite.",
+      "lines": [
+        "Verb | Noun",
+        "copyright | _____",
+        "download | _____",
+        "encrypt | _____",
+        "_____ | infringement",
+        "pirate | _____",
+        "protect | _____"
+      ],
+      "answerKey": [
+        "Verb | Noun",
+        "copyright | copyright",
+        "download | download",
+        "encrypt | encryption",
+        "infringe | infringement",
+        "pirate | piracy",
+        "protect | protection"
+      ]
+    },
+    {
+      "exerciseRef": "38.2",
+      "instruction": "Now match the nouns in 38.1 above with these definitions.",
+      "lines": [
+        "This is when:",
+        "1 legal means are used to prevent a film or recording from being copied (2 words)",
+        "2 technical means are used to prevent a film or recording from being copied",
+        "3 a rule or law is broken",
+        "4 a film or a recording is obtained from a website",
+        "5 a film or recording is copied illegally"
+      ],
+      "answerKey": [
+        "1 copyright protection",
+        "2 encryption",
+        "3 infringement",
+        "4 download",
+        "5 piracy"
+      ]
+    },
+    {
+      "exerciseRef": "38.3",
+      "instruction": "Complete the extracts with appropriate forms of these expressions from A, B and C opposite.",
+      "lines": [
+        "Expressions: content, copyright (x 3), digital rights, download (x 2), file-sharing, license, peer-to-peer, piracy (x 2)",
+        "1 When a reader pays to (1) _____ articles, they should not be afflicted with what the free software movement and its campaigners call \"digital restrictions management\" (and what its proponents call \"(2) _____ management\"). And the reader should not be required to accept any form of end-user (3) _____ agreement about what she is or isn't allowed to do with the articles she (4) _____. That should be governed by (5) _____ law alone.",
+        "2 The UK's major internet service providers are this week sending \"educational letters\" to customers who have been using their connection to access films, TV shows and music illegally, as part of a government campaign to crack down on (6) _____. ISPs won't monitor customers' activities themselves, but will instead rely on data from anti-(7) _____ firm MarkMonitor. The system will only apply to (8) _____ that is (9) _____, so any customers exclusively using illegal streaming services won't be targeted. This is part of a campaign acting for (10) _____ holders who think their (11) _____ has been shared without their permission."
+      ],
+      "answerKey": [
+        "1 download, digital rights, license, downloads, copyright",
+        "2 piracy, piracy, file-sharing, peer-to-peer, copyright, copyrighted content"
+      ]
+    }
+  ],
+  "overToYou": [
+    "Do you think it's acceptable to download music and films from file-sharing sites on the internet? Why? / Why not?"
+  ],
+  "overToYouSampleAnswer": [
+    "I think it's acceptable, because groups these days have lots of other ways of making money from concerts, and so on. Music companies have to find new ways of generating revenues — the idea of selling songs through download sites is just a hangover from the days of selling records."
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "38.1",
+      "instruction": "Complete the table with words from A, B and C opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Complete the missing verb and noun forms in the table.",
+          "kind": "table_fill",
+          "tableHeaders": ["Verb", "Noun"],
+          "tableRows": [
+            ["copyright", "_____"],
+            ["download", "_____"],
+            ["encrypt", "_____"],
+            ["_____", "infringement"],
+            ["pirate", "_____"],
+            ["protect", "_____"]
+          ],
+          "slots": ["copyright", "download", "encryption", "infringe", "piracy", "protection"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "38.2",
+      "instruction": "Now match the nouns in 38.1 above with these definitions.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "This is when legal means are used to prevent a film or recording from being copied (2 words): _____",
+          "kind": "word_bank",
+          "slots": ["copyright protection"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "This is when technical means are used to prevent a film or recording from being copied: _____",
+          "kind": "word_bank",
+          "slots": ["encryption"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "This is when a rule or law is broken: _____",
+          "kind": "word_bank",
+          "slots": ["infringement"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "This is when a film or a recording is obtained from a website: _____",
+          "kind": "word_bank",
+          "slots": ["download"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "This is when a film or recording is copied illegally: _____",
+          "kind": "word_bank",
+          "slots": ["piracy"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "38.3",
+      "instruction": "Complete the extracts with appropriate forms of these expressions from A, B and C opposite: content, copyright (x 3), digital rights, download (x 2), file-sharing, license, peer-to-peer, piracy (x 2).",
+      "contextPassage": "Extract 1\nWhen a reader pays to (1) _____ articles, they should not be afflicted with what the free software movement and its campaigners call \"digital restrictions management\" (and what its proponents call \"(2) _____ management\"). And the reader should not be required to accept any form of end-user (3) _____ agreement about what she is or isn't allowed to do with the articles she (4) _____. That should be governed by (5) _____ law alone.\n\nExtract 2\nThe UK's major internet service providers are this week sending \"educational letters\" to customers who have been using their connection to access films, TV shows and music illegally, as part of a government campaign to crack down on (6) _____. ISPs won't monitor customers' activities themselves, but will instead rely on data from anti-(7) _____ firm MarkMonitor. The system will only apply to (8) _____ that is (9) _____, so any customers exclusively using illegal streaming services won't be targeted. This is part of a campaign acting for (10) _____ holders who think their (11) _____ has been shared without their permission.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "When a reader pays to _____ articles, they should not be afflicted with digital restrictions management.",
+          "kind": "word_bank",
+          "slots": ["download"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "...(and what its proponents call \"_____ management\").",
+          "kind": "word_bank",
+          "slots": ["digital rights"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "And the reader should not be required to accept any form of end-user _____ agreement...",
+          "kind": "word_bank",
+          "slots": ["license"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "...about what she is or isn't allowed to do with the articles she _____.",
+          "kind": "word_bank",
+          "slots": ["downloads"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "That should be governed by _____ law alone.",
+          "kind": "word_bank",
+          "slots": ["copyright"]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "...as part of a government campaign to crack down on _____.",
+          "kind": "word_bank",
+          "slots": ["piracy"]
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "ISPs will instead rely on data from anti-_____ firm MarkMonitor.",
+          "kind": "word_bank",
+          "slots": ["piracy"]
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "The system will only apply to _____...",
+          "kind": "word_bank",
+          "slots": ["file-sharing"]
+        },
+        {
+          "numberLabel": "9",
+          "prompt": "...that is _____, so any customers exclusively using illegal streaming services won't be targeted.",
+          "kind": "word_bank",
+          "slots": ["peer-to-peer"]
+        },
+        {
+          "numberLabel": "10",
+          "prompt": "This is part of a campaign acting for _____ holders...",
+          "kind": "word_bank",
+          "slots": ["copyright"]
+        },
+        {
+          "numberLabel": "11",
+          "prompt": "...who think their _____ has been shared without their permission.",
+          "kind": "word_bank",
+          "slots": ["copyrighted content"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "unit": 14,
+  "category": "Quality",
+  "title": "Quality and people",
+  "bookTheoryPage": 36,
+  "bookExercisePage": 37,
+  "pdfPages": [
+    37,
+    38
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Investors in People",
+      "paragraphs": [
+        "There are models and frameworks that emphasize the human dimension in improving quality.",
+        "Investors in People is a framework developed in the UK. It sets a level of good practice for training and development of people to achieve business goals. It is used by more than 14,000 organizations in 75 countries.",
+        "The Investors in People Standard is based on four key principles:",
+        "a Commitment to invest in people to achieve business goals.",
+        "b Planning how skills, individuals and teams are to be developed to achieve these goals.",
+        "c Action to develop and use necessary skills in a well-defined and continuing programme directly tied to business objectives.",
+        "d Evaluating outcomes — the results of training and development for individuals' progress towards goals, the value achieved and future needs."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "The EFQM Excellence Model",
+      "paragraphs": [
+        "The EFQM Excellence Model was developed by EFQM, a non-profit organization set up by leading European companies to 'help European businesses make better products and deliver improved services through the effective use of leading-edge management practices'. In the EFQM model, people are very much part of the wider quality picture. The model refers to company stakeholders — not only its employees, shareholders and customers, but the community as a whole. The model refers to:",
+        "• Partnerships & resources — the materials, skills and knowledge used by the firm",
+        "• Strategy — the firm's strategies (see Unit 16)",
+        "• People — the way that employees are managed",
+        "• Leadership — the way the organization is led",
+        "• Processes, products and services — how all the above are combined and exploited",
+        "The five factors above that contribute to quality are enablers.",
+        "Results are the outcome of the factors above. They can be measured in terms of:",
+        "• Business results — the final outcome, i.e. the profits made by the firm",
+        "• Customer results — the way customers feel about the firm",
+        "• Society results — the effect of the firm's products and activities on society",
+        "• People results — the way managers, employees, shareholders and other stakeholders feel about the firm"
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u14-v01",
+      "term": "action",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "c Action to develop and use necessary skills in a well-defined and continuing programme directly tied to business objectives."
+    },
+    {
+      "id": "u14-v02",
+      "term": "business results",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The final outcome, i.e. the profits made by the firm",
+      "context": "• Business results — the final outcome, i.e. the profits made by the firm"
+    },
+    {
+      "id": "u14-v03",
+      "term": "commitment",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "a Commitment to invest in people to achieve business goals."
+    },
+    {
+      "id": "u14-v04",
+      "term": "EFQM Excellence Model",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The EFQM Excellence Model was developed by EFQM, a non-profit organization set up by leading European companies to 'help European businesses make better products and deliver improved services through the effective use of leading-edge management practices'."
+    },
+    {
+      "id": "u14-v05",
+      "term": "framework",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Investors in People is a framework developed in the UK."
+    },
+    {
+      "id": "u14-v06",
+      "term": "good practice",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "It sets a level of good practice for training and development of people to achieve business goals."
+    },
+    {
+      "id": "u14-v07",
+      "term": "Investors in People",
+      "section": "A",
+      "inIndex": true,
+      "definition": "A framework developed in the UK",
+      "context": "Investors in People is a framework developed in the UK."
+    },
+    {
+      "id": "u14-v08",
+      "term": "Investors in People Standard",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Based on four key principles",
+      "context": "The Investors in People Standard is based on four key principles:"
+    },
+    {
+      "id": "u14-v09",
+      "term": "leadership",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The way the organization is led",
+      "context": "• Leadership — the way the organization is led"
+    },
+    {
+      "id": "u14-v10",
+      "term": "model",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "In the EFQM model, people are very much part of the wider quality picture."
+    },
+    {
+      "id": "u14-v11",
+      "term": "people management",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u14-v12",
+      "term": "people satisfaction",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u14-v13",
+      "term": "planning",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "b Planning how skills, individuals and teams are to be developed to achieve these goals."
+    },
+    {
+      "id": "u14-v14",
+      "term": "process",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u14-v15",
+      "term": "resources",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The materials, skills and knowledge used by the firm",
+      "context": "• Partnerships & resources — the materials, skills and knowledge used by the firm"
+    },
+    {
+      "id": "u14-v16",
+      "term": "stakeholder",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u14-v17",
+      "term": "strategy",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The firm's strategies (see Unit 16)",
+      "context": "• Strategy — the firm's strategies (see Unit 16)"
+    },
+    {
+      "id": "u14-v18",
+      "term": "models",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "There are models and frameworks that emphasize the human dimension in improving quality."
+    },
+    {
+      "id": "u14-v19",
+      "term": "frameworks",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "There are models and frameworks that emphasize the human dimension in improving quality."
+    },
+    {
+      "id": "u14-v22",
+      "term": "stakeholders",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Not only its employees, shareholders and customers, but the community as a whole",
+      "context": "The model refers to company stakeholders — not only its employees, shareholders and customers, but the community as a whole."
+    },
+    {
+      "id": "u14-v23",
+      "term": "Partnerships",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "• Partnerships & resources — the materials, skills and knowledge used by the firm"
+    },
+    {
+      "id": "u14-v24",
+      "term": "strategies",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "• Strategy — the firm's strategies (see Unit 16)"
+    },
+    {
+      "id": "u14-v26",
+      "term": "Processes, products and services",
+      "section": "B",
+      "inIndex": false,
+      "definition": "How all the above are combined and exploited",
+      "context": "• Processes, products and services — how all the above are combined and exploited"
+    },
+    {
+      "id": "u14-v27",
+      "term": "enablers",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The five factors above that contribute to quality are enablers."
+    },
+    {
+      "id": "u14-v28",
+      "term": "Results",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "d Evaluating outcomes — the results of training and development for individuals' progress towards goals, the value achieved and future needs."
+    },
+    {
+      "id": "u14-v29",
+      "term": "Customer results",
+      "section": "B",
+      "inIndex": false,
+      "definition": "The way customers feel about the firm",
+      "context": "• Customer results — the way customers feel about the firm"
+    },
+    {
+      "id": "u14-v30",
+      "term": "Society results",
+      "section": "B",
+      "inIndex": false,
+      "definition": "The effect of the firm's products and activities on society",
+      "context": "• Society results — the effect of the firm's products and activities on society"
+    },
+    {
+      "id": "u14-v31",
+      "term": "People results",
+      "section": "B",
+      "inIndex": false,
+      "definition": "The way managers, employees, shareholders and other stakeholders feel about the firm",
+      "context": "• People results — the way managers, employees, shareholders and other stakeholders feel about the firm"
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "14.1",
+      "instruction": "A firm decided to introduce Investors in People principles. Look at the reports from the management and match them with the four principles in A opposite (a-d). There are two statements relating to each principle.",
+      "lines": [
+        "1 We have a committee of managers to work on the planning of skills development for individuals and teams in their departments.",
+        "2 We've announced in the internal company newspaper that we are going to apply the principles.",
+        "4 We sent all employees on a three-day quality training course.",
+        "5 We asked groups of employees to contribute ideas on ways of improving their skills.",
+        "6 I've asked all our managers to report verbally on the progress of their employees in working towards the goals.",
+        "7 I was sent on a training course with the other managers. We learned how to improve our management techniques.",
+        "8 We've announced on our customer website that we're going to apply the Investors in People principles."
+      ],
+      "answerKey": [
+        "1 b 2 a 4 c 5 b 6 d 7 c 8 a"
+      ]
+    },
+    {
+      "exerciseRef": "14.2",
+      "instruction": "Complete the EFQM Excellence Model using the factors in B opposite.",
+      "lines": [
+        "Enablers: (1) people management, (2) policy & strategy, (3) resources, leadership, processes.",
+        "Results: (4) people satisfaction, (5) customer satisfaction, (6) impact on society, business results."
+      ],
+      "answerKey": [
+        "1 people management",
+        "2 policy & strategy",
+        "3 resources",
+        "4 people satisfaction",
+        "5 customer satisfaction",
+        "6 impact on society"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "14.1",
+      "instruction": "A firm decided to introduce Investors in People principles. Look at the reports from the management and match them with the four principles in A opposite (a–d). There are two statements relating to each principle.",
+      "contextPassage": "Note: Statement 3 is missing from the source scan (its original key entry was d — Evaluating outcomes). Match the 7 available management reports below.",
+      "sharedChoices": [
+        {
+          "label": "a — Commitment to invest in people to achieve business goals",
+          "value": "a"
+        },
+        {
+          "label": "b — Planning how skills, individuals and teams are to be developed",
+          "value": "b"
+        },
+        {
+          "label": "c — Action to develop and use necessary skills",
+          "value": "c"
+        },
+        {
+          "label": "d — Evaluating outcomes (progress, value achieved and future needs)",
+          "value": "d"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "We have a committee of managers to work on the planning of skills development for individuals and teams in their departments.",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — Planning"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "We've announced in the internal company newspaper that we are going to apply the principles.",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — Commitment"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "We sent all employees on a three-day quality training course.",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — Action"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "We asked groups of employees to contribute ideas on ways of improving their skills.",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — Planning"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "I've asked all our managers to report verbally on the progress of their employees in working towards the goals.",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — Evaluating outcomes"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "I was sent on a training course with the other managers. We learned how to improve our management techniques.",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — Action"
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "We've announced on our customer website that we're going to apply the Investors in People principles.",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — Commitment"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "14.2",
+      "instruction": "Complete the EFQM Excellence Model using the factors in B opposite.",
+      "contextPassage": "Enablers: (1) _____, (2) _____, (3) _____, leadership, processes.\nResults: (4) _____, (5) _____, (6) _____, business results.\n\n(Note: This exercise uses the classic EFQM answer-key labels: people management, policy & strategy, resources, people satisfaction, customer satisfaction, impact on society — corresponding to People, Strategy, Partnerships & resources, People results, Customer results, and Society results in Section B.)",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Enablers (1): _____ — the way that employees are managed",
+          "kind": "word_bank",
+          "slots": [
+            "people management"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Enablers (2): _____ — the firm's strategies",
+          "kind": "word_bank",
+          "slots": [
+            "policy & strategy"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Enablers (3): _____ — the materials, skills and knowledge used by the firm",
+          "kind": "word_bank",
+          "slots": [
+            "resources"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Results (4): _____ — the way managers, employees, shareholders and other stakeholders feel about the firm",
+          "kind": "word_bank",
+          "slots": [
+            "people satisfaction"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Results (5): _____ — the way customers feel about the firm",
+          "kind": "word_bank",
+          "slots": [
+            "customer satisfaction"
+          ]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Results (6): _____ — the effect of the firm's products and activities on society",
+          "kind": "word_bank",
+          "slots": [
+            "impact on society"
+          ]
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Describe your own organization, or one you know, in terms of the EFQM model."
+  ],
+  "overToYouSampleAnswer": [
+    "The leadership of my business school is in the hands of the director. With her colleagues, she makes decisions on people management, recruiting the best teachers in their respective areas. The policy and strategy of the school are both directed to becoming the leading business school in the country by recruiting the best staff and students. Resources include a state-of-the-art campus just outside the capital city. Processes include lectures, tutorials and written work. These are the enablers.",
+    "Results include people satisfaction: lecturers are very happy with their jobs and rarely move to other institutions. The 'customers' — the students — give very high evaluations in their course questionnaires. The impact on society is harder to judge, but society surely benefits from having well-qualified managers running companies. And the business results of the school are very good; it has a special status and does not talk about profits, but it certainly makes money."
+  ]
+}

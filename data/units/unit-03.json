@@ -1,0 +1,476 @@
+{
+  "unit": 3,
+  "category": "The Human Dimension",
+  "title": "Management styles 2",
+  "bookTheoryPage": 14,
+  "bookExercisePage": 15,
+  "pdfPages": [
+    15,
+    16
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Hygiene factors",
+      "paragraphs": [
+        "Yolanda, the car rental manager we met in the previous unit, went on a management course. She looked at the work of Frederick Herzberg*, who studied what motivates employees. Here are the notes she took:",
+        "Some aspects of work can lead to dissatisfaction if they are not at a high enough standard.",
+        "These are what Herzberg calls the hygiene factors:",
+        "• supervision — the way employees are managed",
+        "• policy — the overall purpose and goals of the organization",
+        "• working conditions — the place where you work, hours worked, etc.",
+        "• salary",
+        "• peer relationships — how you relate to and work with others on the same level of the organization",
+        "• security — level of confidence about the future of your job"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Motivator factors",
+      "paragraphs": [
+        "• achievement — the feeling that you have been successful in reaching your goals",
+        "• recognition — the feeling that your employers understand and value what you do by giving positive feedback, which means telling you what a good job you are doing",
+        "• the work itself — the nature and interest of the job",
+        "• responsibility — when you are in charge of something and its success or failure",
+        "• advancement — how far you will be promoted in the organization and/or how far you will go up the career ladder",
+        "• personal growth — how you develop personally in your work, and your opportunities to do this",
+        "Note: Note the spelling of career."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Empowerment",
+      "paragraphs": [
+        "Now look at the more recent idea of empowerment (see Unit 2).",
+        "Empowerment is the idea that decisions, where possible, should be made by employees who are close to the issues or problems to be solved, without having to consult their managers further up the hierarchy. In other words, managers have to delegate as much as possible. Delegation is one of the keys to employees being empowered in this way. Also, organizations become less hierarchical, with fewer management levels."
+      ]
+    }
+  ],
+  "footnotes": [
+    "*Work and the Nature of Man, 'One More Time: How Do You Motivate Employees?' Harvard Business Review, 2008."
+  ],
+  "vocabulary": [
+    {
+      "id": "u03-v01",
+      "term": "achievement",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The feeling that you have been successful in reaching your goals",
+      "context": "• achievement — the feeling that you have been successful in reaching your goals"
+    },
+    {
+      "id": "u03-v02",
+      "term": "advancement",
+      "section": "B",
+      "inIndex": true,
+      "definition": "How far you will be promoted in the organization and/or how far you will go up the career ladder",
+      "context": "• advancement — how far you will be promoted in the organization and/or how far you will go up the career ladder"
+    },
+    {
+      "id": "u03-v03",
+      "term": "career ladder",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• advancement — how far you will be promoted in the organization and/or how far you will go up the career ladder"
+    },
+    {
+      "id": "u03-v04",
+      "term": "delegate",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "In other words, managers have to delegate as much as possible."
+    },
+    {
+      "id": "u03-v05",
+      "term": "delegation",
+      "section": "C",
+      "inIndex": true,
+      "definition": "One of the keys to employees being empowered in this way",
+      "context": "Delegation is one of the keys to employees being empowered in this way."
+    },
+    {
+      "id": "u03-v06",
+      "term": "dissatisfaction",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some aspects of work can lead to dissatisfaction if they are not at a high enough standard."
+    },
+    {
+      "id": "u03-v07",
+      "term": "empower",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u03-v08",
+      "term": "hierarchical",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Also, organizations become less hierarchical, with fewer management levels."
+    },
+    {
+      "id": "u03-v09",
+      "term": "hierarchy",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Empowerment is the idea that decisions, where possible, should be made by employees who are close to the issues or problems to be solved, without having to consult their managers further up the hierarchy."
+    },
+    {
+      "id": "u03-v10",
+      "term": "hygiene factors",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These are what Herzberg calls the hygiene factors:"
+    },
+    {
+      "id": "u03-v11",
+      "term": "management level",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u03-v12",
+      "term": "motivator factor",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u03-v13",
+      "term": "peer relationship",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u03-v14",
+      "term": "personal growth",
+      "section": "B",
+      "inIndex": true,
+      "definition": "How you develop personally in your work, and your opportunities to do this",
+      "context": "• personal growth — how you develop personally in your work, and your opportunities to do this"
+    },
+    {
+      "id": "u03-v15",
+      "term": "policy",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The overall purpose and goals of the organization",
+      "context": "• policy — the overall purpose and goals of the organization"
+    },
+    {
+      "id": "u03-v16",
+      "term": "positive feedback",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Telling you what a good job you are doing",
+      "context": "• recognition — the feeling that your employers understand and value what you do by giving positive feedback, which means telling you what a good job you are doing"
+    },
+    {
+      "id": "u03-v17",
+      "term": "recognition",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The feeling that your employers understand and value what you do by giving positive feedback",
+      "context": "• recognition — the feeling that your employers understand and value what you do by giving positive feedback, which means telling you what a good job you are doing"
+    },
+    {
+      "id": "u03-v18",
+      "term": "responsibility",
+      "section": "B",
+      "inIndex": true,
+      "definition": "When you are in charge of something and its success or failure",
+      "context": "• responsibility — when you are in charge of something and its success or failure"
+    },
+    {
+      "id": "u03-v19",
+      "term": "salary",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• salary"
+    },
+    {
+      "id": "u03-v20",
+      "term": "security",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Level of confidence about the future of your job",
+      "context": "• security — level of confidence about the future of your job"
+    },
+    {
+      "id": "u03-v21",
+      "term": "supervision",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The way employees are managed",
+      "context": "• supervision — the way employees are managed"
+    },
+    {
+      "id": "u03-v22",
+      "term": "the work itself",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The nature and interest of the job",
+      "context": "• the work itself — the nature and interest of the job"
+    },
+    {
+      "id": "u03-v23",
+      "term": "working conditions",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The place where you work, hours worked, etc.",
+      "context": "• working conditions — the place where you work, hours worked, etc."
+    },
+    {
+      "id": "u03-v24",
+      "term": "peer relationships",
+      "section": "A",
+      "inIndex": false,
+      "definition": "How you relate to and work with others on the same level of the organization",
+      "context": "• peer relationships — how you relate to and work with others on the same level of the organization"
+    },
+    {
+      "id": "u03-v25",
+      "term": "motivator factors",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u03-v26",
+      "term": "career",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: Note the spelling of career."
+    },
+    {
+      "id": "u03-v27",
+      "term": "empowerment",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Now look at the more recent idea of empowerment (see Unit 2)."
+    },
+    {
+      "id": "u03-v28",
+      "term": "consult",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Empowerment is the idea that decisions, where possible, should be made by employees who are close to the issues or problems to be solved, without having to consult their managers further up the hierarchy."
+    },
+    {
+      "id": "u03-v29",
+      "term": "empowered",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Delegation is one of the keys to employees being empowered in this way."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "3.1",
+      "instruction": "Look at this job advertisement. Match the underlined items (1-6) with the hygiene factors in A opposite.",
+      "lines": [
+        "DUVAL & SMITH — LEGAL TRANSLATOR (ENGLISH-FRENCH)",
+        "Paris · (1) €80,000",
+        "Large Anglo-French law firm seeks legal translator to translate and correct French and English legal documents. Legal qualifications and experience essential.",
+        "Based in the firm's busy translation department, you will work (2) under the head of translation (3) as part of a team of five translators (4) in line with the overall policies of the firm.",
+        "You will work (5) a 35-hour week, with a (6) one-year contract in the first instance.",
+        "Email CV to jmartin@duvalandsmith.fr"
+      ],
+      "answerKey": [
+        "1 salary",
+        "2 supervision",
+        "3 peer relationships",
+        "4 policy",
+        "5 working conditions",
+        "6 security"
+      ]
+    },
+    {
+      "exerciseRef": "3.2",
+      "instruction": "Vanessa Holt got the job in the advertisement in 3.1 above. Three months later, she writes an email to a friend. Complete the gaps in the email using expressions from B opposite.",
+      "lines": [
+        "From: vanessaholt@aol.com",
+        "To: jane.rourke@hotmail.com",
+        "Subject: Back to the UK?",
+        "Date: 14 November",
+        "Hi Jane, How are you? I've been at Duval and Smith, an Anglo-French law firm in Paris, for three months now.",
+        "I've had experience of translating a lot of different documents, so (1) _____ is interesting enough, but I don't get any (2) _____ for the work I do — my boss never says anything.",
+        "He never gives us any (3) _____ — for example, he never lets us deal with clients directly. I never get a sense of (4) _____ — my boss takes all the credit for the work we do.",
+        "There are quite good opportunities for promotion and (5) _____ at Duval and Smith, but I'm not sure I want to stay. I think there must be better opportunities elsewhere for me to develop, and as (6) _____ is important to me, I've decided to move back to the UK and look for a job there.",
+        "So hope to see you in London soon — I'll give you a call.",
+        "All the best, Vanessa"
+      ],
+      "answerKey": [
+        "1 the work itself",
+        "2 recognition",
+        "3 responsibility",
+        "4 achievement",
+        "5 advancement",
+        "6 personal growth"
+      ]
+    },
+    {
+      "exerciseRef": "3.3",
+      "instruction": "Complete this table with words from C opposite.",
+      "lines": [
+        "Verb | Noun | Adjective",
+        "empower | _____ | empowered",
+        "consult | consultation | consulted",
+        "— | hierarchy | hierarchical",
+        "delegate | _____ | delegated"
+      ],
+      "answerKey": [
+        "Verb | Noun | Adjective",
+        "empower | empowerment | empowered",
+        "consult | consultation | consulted",
+        "— | hierarchy | hierarchical",
+        "delegate | delegation | delegated"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "3.1",
+      "instruction": "Look at this job advertisement. Match the underlined items (1-6) with the hygiene factors in A opposite.",
+      "contextPassage": "DUVAL & SMITH — LEGAL TRANSLATOR (ENGLISH-FRENCH)\nParis · (1) €80,000\n\nLarge Anglo-French law firm seeks legal translator to translate and correct French and English legal documents. Legal qualifications and experience essential.\n\nBased in the firm's busy translation department, you will work (2) under the head of translation (3) as part of a team of five translators (4) in line with the overall policies of the firm.\n\nYou will work (5) a 35-hour week, with a (6) one-year contract in the first instance.\n\nEmail CV to jmartin@duvalandsmith.fr",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Paris · **€80,000**",
+          "kind": "word_bank",
+          "slots": ["salary"],
+          "displayAnswer": "salary"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Based in the firm's busy translation department, you will work **under the head of translation**...",
+          "kind": "word_bank",
+          "slots": ["supervision"],
+          "displayAnswer": "supervision"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "...**as part of a team of five translators**...",
+          "kind": "word_bank",
+          "slots": ["peer relationships"],
+          "displayAnswer": "peer relationships"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "...**in line with the overall policies of the firm**.",
+          "kind": "word_bank",
+          "slots": ["policy"],
+          "displayAnswer": "policy"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "You will work **a 35-hour week**,...",
+          "kind": "word_bank",
+          "slots": ["working conditions"],
+          "displayAnswer": "working conditions"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "...with a **one-year contract** in the first instance.",
+          "kind": "word_bank",
+          "slots": ["security"],
+          "displayAnswer": "security"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "3.2",
+      "instruction": "Vanessa Holt got the job in the advertisement in 3.1 above. Three months later, she writes an email to a friend. Complete the gaps in the email using expressions from B opposite.",
+      "contextPassage": "From: vanessaholt@aol.com\nTo: jane.rourke@hotmail.com\nSubject: Back to the UK?\nDate: 14 November\n\nHi Jane, How are you? I've been at Duval and Smith, an Anglo-French law firm in Paris, for three months now.\n\nI've had experience of translating a lot of different documents, so (1) _____ is interesting enough, but I don't get any (2) _____ for the work I do — my boss never says anything.\n\nHe never gives us any (3) _____ — for example, he never lets us deal with clients directly. I never get a sense of (4) _____ — my boss takes all the credit for the work we do.\n\nThere are quite good opportunities for promotion and (5) _____ at Duval and Smith, but I'm not sure I want to stay. I think there must be better opportunities elsewhere for me to develop, and as (6) _____ is important to me, I've decided to move back to the UK and look for a job there.\n\nSo hope to see you in London soon — I'll give you a call.\n\nAll the best, Vanessa",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "I've had experience of translating a lot of different documents, so _____ is interesting enough.",
+          "kind": "word_bank",
+          "slots": ["the work itself"],
+          "displayAnswer": "the work itself"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "I don't get any _____ for the work I do — my boss never says anything.",
+          "kind": "word_bank",
+          "slots": ["recognition"],
+          "displayAnswer": "recognition"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "He never gives us any _____ — for example, he never lets us deal with clients directly.",
+          "kind": "word_bank",
+          "slots": ["responsibility"],
+          "displayAnswer": "responsibility"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "I never get a sense of _____ — my boss takes all the credit for the work we do.",
+          "kind": "word_bank",
+          "slots": ["achievement"],
+          "displayAnswer": "achievement"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "There are quite good opportunities for promotion and _____ at Duval and Smith, but I'm not sure I want to stay.",
+          "kind": "word_bank",
+          "slots": ["advancement"],
+          "displayAnswer": "advancement"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "I think there must be better opportunities elsewhere for me to develop, and as _____ is important to me, I've decided to move back to the UK and look for a job there.",
+          "kind": "word_bank",
+          "slots": ["personal growth"],
+          "displayAnswer": "personal growth"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "3.3",
+      "instruction": "Complete this table with words from C opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Complete the missing forms in the table.",
+          "kind": "table_fill",
+          "tableHeaders": ["Verb", "Noun", "Adjective"],
+          "tableRows": [
+            ["empower", "_____", "empowered"],
+            ["consult", "consultation", "consulted"],
+            ["—", "hierarchy", "hierarchical"],
+            ["delegate", "_____", "delegated"]
+          ],
+          "slots": ["empowerment", "delegation"],
+          "displayAnswer": "empowerment, delegation"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Describe your own organization, or one you would like to work for, in relation to Herzberg's motivator factors."
+  ],
+  "overToYouSampleAnswer": [
+    "I sell packaging equipment to food manufacturers. I have a great sense of achievement when I reach my sales objective for the year. If we do a good job, we get recognition in the form of a generous bonus and positive feedback from our sales manager. The work itself is fascinating — I have a technical background, and the technical progress in packaging machinery has been amazing since I started out. There are good opportunities for advancement — I hope to become sales team leader next year. And in terms of personal growth, the company I work for is great — we are encouraged to go on training courses in areas that are unrelated to our work. I'm learning to play the classical guitar at the moment."
+  ]
+}

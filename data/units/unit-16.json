@@ -1,0 +1,585 @@
+{
+  "unit": 16,
+  "category": "Competitive Strategy",
+  "title": "Strategic thinking",
+  "bookTheoryPage": 40,
+  "bookExercisePage": 41,
+  "pdfPages": [
+    41,
+    42
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Strategy",
+      "paragraphs": [
+        "A strategy (countable) is a plan or series of plans for achieving success. Strategy (uncountable) is the study of the skills, knowledge, etc. required to make such plans. Strategic success in a commercial organization is often measured in terms of profitability — the amount of money it makes in relation to the amount invested.",
+        "An important part of planning is resource allocation. This is the way that resources such as finance, people and assets — equipment, buildings, know-how, etc. — are used to achieve a particular objective.",
+        "A company's senior executives decide or formulate strategy. Many organizations state their main overall objective or vision in a mission statement.",
+        "A strategy requires commitment. Everyone in the organization must work towards the implementation of the strategy — putting it into practice — and its success."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Word combinations with 'strategic'",
+      "paragraphs": [
+        "Here are some frequent combinations with 'strategic':",
+        "• strategic move — an action with a particular purpose in relation to objectives",
+        "• strategic partnership — when two companies work together towards a specific goal",
+        "• strategic decision — when a company decides something important for its long-term future",
+        "• strategic acquisition — when one company buys another for strategic purposes",
+        "• strategic goal — an objective the company wants to reach",
+        "• strategic vision — when someone has clear ideas about actions to take for future success"
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Companies and markets",
+      "paragraphs": [
+        "When a company:",
+        "a defends a market — it tries to prevent competitors from being successful there.",
+        "b attacks a market — it starts selling there for the first time.",
+        "c establishes a foothold/toehold in a market — it occupies a small part of the market in preparation for gaining a larger part.",
+        "d invades a market — it starts to be very successful there.",
+        "e dominates a market — it is the biggest competitor there.",
+        "f withdraws from a market — it stops selling there."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u16-v01",
+      "term": "assets",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is the way that resources such as finance, people and assets — equipment, buildings, know-how, etc. — are used to achieve a particular objective."
+    },
+    {
+      "id": "u16-v02",
+      "term": "attack a market",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "b attacks a market — it starts selling there for the first time."
+    },
+    {
+      "id": "u16-v03",
+      "term": "commitment",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "A strategy requires commitment."
+    },
+    {
+      "id": "u16-v04",
+      "term": "defend a market",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "a defends a market — it tries to prevent competitors from being successful there."
+    },
+    {
+      "id": "u16-v05",
+      "term": "dominate a market",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "e dominates a market — it is the biggest competitor there."
+    },
+    {
+      "id": "u16-v06",
+      "term": "establish a foothold in a market",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "c establishes a foothold/toehold in a market — it occupies a small part of the market in preparation for gaining a larger part."
+    },
+    {
+      "id": "u16-v07",
+      "term": "formulate strategy",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "A company's senior executives decide or formulate strategy."
+    },
+    {
+      "id": "u16-v08",
+      "term": "implementation",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Everyone in the organization must work towards the implementation of the strategy — putting it into practice — and its success."
+    },
+    {
+      "id": "u16-v09",
+      "term": "invade a market",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "d invades a market — it starts to be very successful there."
+    },
+    {
+      "id": "u16-v10",
+      "term": "mission statement",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Many organizations state their main overall objective or vision in a mission statement."
+    },
+    {
+      "id": "u16-v11",
+      "term": "objective",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is the way that resources such as finance, people and assets — equipment, buildings, know-how, etc. — are used to achieve a particular objective."
+    },
+    {
+      "id": "u16-v12",
+      "term": "planning",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "An important part of planning is resource allocation."
+    },
+    {
+      "id": "u16-v13",
+      "term": "profitability",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The amount of money it makes in relation to the amount invested",
+      "context": "Strategic success in a commercial organization is often measured in terms of profitability — the amount of money it makes in relation to the amount invested."
+    },
+    {
+      "id": "u16-v14",
+      "term": "resource allocation",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "An important part of planning is resource allocation."
+    },
+    {
+      "id": "u16-v15",
+      "term": "resources",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is the way that resources such as finance, people and assets — equipment, buildings, know-how, etc. — are used to achieve a particular objective."
+    },
+    {
+      "id": "u16-v16",
+      "term": "strategic acquisition",
+      "section": "B",
+      "inIndex": true,
+      "definition": "When one company buys another for strategic purposes",
+      "context": "• strategic acquisition — when one company buys another for strategic purposes"
+    },
+    {
+      "id": "u16-v17",
+      "term": "strategic decision",
+      "section": "B",
+      "inIndex": true,
+      "definition": "When a company decides something important for its long-term future",
+      "context": "• strategic decision — when a company decides something important for its long-term future"
+    },
+    {
+      "id": "u16-v18",
+      "term": "strategic goal",
+      "section": "B",
+      "inIndex": true,
+      "definition": "An objective the company wants to reach",
+      "context": "• strategic goal — an objective the company wants to reach"
+    },
+    {
+      "id": "u16-v19",
+      "term": "strategic partnership",
+      "section": "B",
+      "inIndex": true,
+      "definition": "When two companies work together towards a specific goal",
+      "context": "• strategic partnership — when two companies work together towards a specific goal"
+    },
+    {
+      "id": "u16-v20",
+      "term": "strategic success",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Strategic success in a commercial organization is often measured in terms of profitability — the amount of money it makes in relation to the amount invested."
+    },
+    {
+      "id": "u16-v21",
+      "term": "strategic vision",
+      "section": "B",
+      "inIndex": true,
+      "definition": "When someone has clear ideas about actions to take for future success",
+      "context": "• strategic vision — when someone has clear ideas about actions to take for future success"
+    },
+    {
+      "id": "u16-v22",
+      "term": "strategy",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "A strategy (countable) is a plan or series of plans for achieving success."
+    },
+    {
+      "id": "u16-v23",
+      "term": "vision",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Many organizations state their main overall objective or vision in a mission statement."
+    },
+    {
+      "id": "u16-v24",
+      "term": "withdraw from a market",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "f withdraws from a market — it stops selling there."
+    },
+    {
+      "id": "u16-v29",
+      "term": "move",
+      "section": "B",
+      "inIndex": false,
+      "definition": "an action with a particular purpose in relation to objectives",
+      "context": "• strategic move — an action with a particular purpose in relation to objectives"
+    },
+    {
+      "id": "u16-v30",
+      "term": "partnership",
+      "section": "B",
+      "inIndex": false,
+      "definition": "when two companies work together towards a specific goal",
+      "context": "• strategic partnership — when two companies work together towards a specific goal"
+    },
+    {
+      "id": "u16-v31",
+      "term": "decision",
+      "section": "B",
+      "inIndex": false,
+      "definition": "when a company decides something important for its long-term future",
+      "context": "• strategic decision — when a company decides something important for its long-term future"
+    },
+    {
+      "id": "u16-v32",
+      "term": "strategic",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Strategic success in a commercial organization is often measured in terms of profitability — the amount of money it makes in relation to the amount invested."
+    },
+    {
+      "id": "u16-v33",
+      "term": "acquisition",
+      "section": "B",
+      "inIndex": false,
+      "definition": "when one company buys another for strategic purposes",
+      "context": "• strategic acquisition — when one company buys another for strategic purposes"
+    },
+    {
+      "id": "u16-v34",
+      "term": "goal",
+      "section": "B",
+      "inIndex": false,
+      "definition": "an objective the company wants to reach",
+      "context": "• strategic goal — an objective the company wants to reach"
+    },
+    {
+      "id": "u16-v36",
+      "term": "defends",
+      "section": "C",
+      "inIndex": false,
+      "definition": "it tries to prevent competitors from being successful there",
+      "context": "a defends a market — it tries to prevent competitors from being successful there."
+    },
+    {
+      "id": "u16-v37",
+      "term": "attacks",
+      "section": "C",
+      "inIndex": false,
+      "definition": "it starts selling there for the first time",
+      "context": "b attacks a market — it starts selling there for the first time."
+    },
+    {
+      "id": "u16-v39",
+      "term": "invades",
+      "section": "C",
+      "inIndex": false,
+      "definition": "it starts to be very successful there",
+      "context": "d invades a market — it starts to be very successful there."
+    },
+    {
+      "id": "u16-v40",
+      "term": "dominates",
+      "section": "C",
+      "inIndex": false,
+      "definition": "it is the biggest competitor there",
+      "context": "e dominates a market — it is the biggest competitor there."
+    },
+    {
+      "id": "u16-v41",
+      "term": "withdraws from",
+      "section": "C",
+      "inIndex": false,
+      "definition": "it stops selling there",
+      "context": "f withdraws from a market — it stops selling there."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "16.1",
+      "instruction": "Here are some questions from shareholders at the annual meeting of a car company. Complete the chief executive's answers with appropriate forms of expressions from A opposite.",
+      "lines": [
+        "1 Q: Why has the company bought out one of its biggest rivals?",
+        "A: This was part of our _____ to broaden our customer base.",
+        "2 Q: Some of our plants have very low productivity. What are you doing about this?",
+        "A: We have taken steps to ensure that our _____ are used more effectively. This is an important part of our strategic _____ process.",
+        "3 Q: Why are you closing one of the plants?",
+        "A: This is an issue of _____. We don't have infinite financial resources and we want to concentrate investment on the most profitable models.",
+        "4 Q: Where can we read about the company's goals and values?",
+        "A: Our main objectives are in the company's _____."
+      ],
+      "answerKey": [
+        "1 strategy",
+        "2 resources, planning",
+        "3 resource allocation",
+        "4 mission statement"
+      ]
+    },
+    {
+      "exerciseRef": "16.2",
+      "instruction": "Match the two parts of these extracts containing expressions from B opposite.",
+      "lines": [
+        "1 As large retail chains such as J. C. Penney make strategic",
+        "2 Rockwell has direct ties to ...",
+        "3 [omitted in source scan]",
+        "4 [omitted in source scan]",
+        "5 [omitted in source scan]",
+        "6 Howard Schultz, the founder and leader of Starbucks, had the strategic",
+        "Options:",
+        "a vision ... [rest of sentence omitted in source scan]",
+        "b moves to stand-alone stores, what are traditional shopping malls to do?",
+        "c objective of building close ties with local universities and research organizations.",
+        "d partnerships in the US include Case Western Reserve University and Cleveland State University.",
+        "e acquisitions as well as focus on our own organic growth.'",
+        "f decision to concentrate on telecommunications and become a leading supplier of mobile telephone technology and networks."
+      ],
+      "answerKey": [
+        "1 b 2 d 3 e 4 c 5 f 6 a"
+      ]
+    },
+    {
+      "exerciseRef": "16.3",
+      "instruction": "Rewrite this article, replacing the numbered phrases with appropriate forms of expressions from C opposite. You can use some expressions more than once.",
+      "lines": [
+        "McDonald's arrived in China quite early and (1) was the biggest competitor by the time Burger King decided to (2) open restaurants there.",
+        "Burger King did not have the resources to (3) aggressively enter the market, so it (4) occupied a small part of the market by opening just a small restaurant in Shanghai in order to test it.",
+        "This was successful, so Burger King decided to open restaurants in cities all over China. Five years later, McDonald's (5) was still the biggest company in the market, with a 20 per cent market share.",
+        "Meanwhile, one of their competitors, Schlotzsky's Deli, had already given up and decided to (6) leave the market."
+      ],
+      "answerKey": [
+        "1 dominated the market",
+        "2 attack the market",
+        "3 invade",
+        "4 established a foothold/toehold",
+        "5 still dominated",
+        "6 withdraw from"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "16.1",
+      "instruction": "Here are some questions from shareholders at the annual meeting of a car company. Complete the chief executive's answers with appropriate forms of expressions from A opposite.",
+      "distractorPool": [
+        "commitment",
+        "implementation",
+        "profitability"
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Q: Why has the company bought out one of its biggest rivals?\nA: This was part of our _____ to broaden our customer base.",
+          "kind": "word_bank",
+          "slots": [
+            "strategy"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Q: Some of our plants have very low productivity. What are you doing about this?\nA: We have taken steps to ensure that our _____ are used more effectively. This is an important part of our strategic _____ process.",
+          "kind": "word_bank",
+          "slots": [
+            "resources",
+            "planning"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Q: Why are you closing one of the plants?\nA: This is an issue of _____. We don't have infinite financial resources and we want to concentrate investment on the most profitable models.",
+          "kind": "word_bank",
+          "slots": [
+            "resource allocation"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Q: Where can we read about the company's goals and values?\nA: Our main objectives are in the company's _____.",
+          "kind": "word_bank",
+          "slots": [
+            "mission statement"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "16.2",
+      "instruction": "Match the two parts of these extracts containing expressions from B opposite.",
+      "contextPassage": "Note: In the source OCR scan, items 3–5's opening clauses and the ending of option (a) were omitted. Intact stems are shown verbatim; missing stems indicate the target 'strategic' collocation from Section B.",
+      "sharedChoices": [
+        {
+          "label": "a — vision ... [ending omitted in source scan]",
+          "value": "a"
+        },
+        {
+          "label": "b — moves to stand-alone stores, what are traditional shopping malls to do?",
+          "value": "b"
+        },
+        {
+          "label": "c — objective of building close ties with local universities and research organizations.",
+          "value": "c"
+        },
+        {
+          "label": "d — partnerships in the US include Case Western Reserve University and Cleveland State University.",
+          "value": "d"
+        },
+        {
+          "label": "e — acquisitions as well as focus on our own organic growth.'",
+          "value": "e"
+        },
+        {
+          "label": "f — decision to concentrate on telecommunications and become a leading supplier of mobile telephone technology and networks.",
+          "value": "f"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "As large retail chains such as J. C. Penney make strategic _____",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — moves to stand-alone stores, what are traditional shopping malls to do?"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Rockwell has direct ties to ... [end omitted: 'strategic _____']",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — partnerships in the US include Case Western Reserve University and Cleveland State University."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "[Opening clause omitted in source scan — tests 'strategic acquisition']",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — acquisitions as well as focus on our own organic growth.'"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "[Opening clause omitted in source scan — tests 'strategic objective']",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — objective of building close ties with local universities and research organizations."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "[Opening clause omitted in source scan — tests 'strategic decision']",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — decision to concentrate on telecommunications and become a leading supplier of mobile telephone technology and networks."
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Howard Schultz, the founder and leader of Starbucks, had the strategic _____",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — vision ..."
+        }
+      ]
+    },
+    {
+      "exerciseRef": "16.3",
+      "instruction": "Rewrite this article, replacing the highlighted phrases with appropriate forms of expressions from C opposite. You can use some expressions more than once.",
+      "contextPassage": "McDonald's arrived in China quite early and (1) **was the biggest competitor** by the time Burger King decided to (2) **open restaurants there**.\n\nBurger King did not have the resources to (3) **aggressively enter the market**, so it (4) **occupied a small part of the market** by opening just a small restaurant in Shanghai in order to test it.\n\nThis was successful, so Burger King decided to open restaurants in cities all over China. Five years later, McDonald's (5) **was still the biggest company in the market**, with a 20 per cent market share.\n\nMeanwhile, one of their competitors, Schlotzsky's Deli, had already given up and decided to (6) **leave the market**.",
+      "distractorPool": [
+        "defended the market",
+        "withdraws from"
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "McDonald's arrived in China quite early and **was the biggest competitor** by the time...",
+          "kind": "word_bank",
+          "slots": [
+            "dominated the market"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "...by the time Burger King decided to **open restaurants there**.",
+          "kind": "word_bank",
+          "slots": [
+            "attack the market"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Burger King did not have the resources to **aggressively enter the market**,",
+          "kind": "word_bank",
+          "slots": [
+            "invade"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "...so it **occupied a small part of the market** by opening just a small restaurant in Shanghai in order to test it.",
+          "kind": "word_bank",
+          "slots": [
+            "established a foothold"
+          ],
+          "displayAnswer": "established a foothold / established a toehold",
+          "acceptedAnswers": [
+            "established a foothold",
+            "established a toehold"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Five years later, McDonald's **was still the biggest company in the market**, with a 20 per cent market share.",
+          "kind": "word_bank",
+          "slots": [
+            "still dominated"
+          ]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Meanwhile, one of their competitors, Schlotzsky's Deli, had already given up and decided to **leave the market**.",
+          "kind": "word_bank",
+          "slots": [
+            "withdraw from"
+          ]
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Think about your organization or one you would like to work for. Look at its website and find its mission statement. If it doesn't have one, what would you suggest?"
+  ],
+  "overToYouSampleAnswer": [
+    "Eli Lilly's mission statement is 'to create and deliver innovative pharmaceutical-based healthcare solutions that enable people to live longer, healthier and more active lives'."
+  ]
+}

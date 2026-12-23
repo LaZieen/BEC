@@ -1,0 +1,910 @@
+{
+  "unit": 47,
+  "category": "Boom and Bust",
+  "title": "The business cycle",
+  "bookTheoryPage": 102,
+  "bookExercisePage": 103,
+  "pdfPages": [
+    103,
+    104
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Key indicators",
+      "paragraphs": [
+        "To assess the state of a country's economy, commentators look at key indicators such as:",
+        "a the jobs market — how many people are in employment and how many are out of work or unemployed.",
+        "b disposable incomes — what people have available to spend after buying essentials such as food, electricity, etc.",
+        "c retail sales / consumer spending — how much people are spending in the shops. This is related to consumer borrowing — how much people have borrowed in loans, on their credit cards, etc.",
+        "d the property or housing market — house prices, and the price and availability of mortgages — loans to buy property. Interest rates decided by a country's central bank — how much it costs to borrow money — are very important in this context.",
+        "e inflation — how fast prices are rising.",
+        "f financial markets, including the stock market for company shares.",
+        "g the trade balance — how much the country is importing and exporting. If it exports more than it imports, it has a trade surplus; if it imports more than it exports, it has a trade gap.",
+        "h exchange rate — the value of a country's currency.",
+        "i government spending — the amount that the government is paying for everything that it provides. There is a budget surplus when a government takes in more in taxes than it spends; there is a budget deficit when a government takes in less in taxes than it spends.",
+        "Note: property, housing: BrE and AmE; real estate: AmE only."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "The business cycle",
+      "paragraphs": [
+        "Economic growth is when a country's economic activity increases. Typically, when the economy recovers from a trough — its lowest point — there is a period of recovery when growth starts to pick up — speed up. This is followed by a phase of prosperity when people and companies have money to spend and feel confident about the future. These two phases make up a period of expansion.",
+        "The economy then peaks or reaches its peak — highest point — and starts to decline — grow more slowly. The economy may even shrink in a period of contraction or contract in a slowdown — get smaller — before it reaches a trough or bottoms out and starts to grow again. This is the economic or business cycle."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Boom and bust",
+      "paragraphs": [
+        "When the economy is booming — growing fast — commentators start to talk about the risks or signs of overheating, with key indicators getting out of control, and a loss of economic stability. They talk about the need for a soft landing, with the government aiming to bring economic activity back to more sustainable levels — ones that can be continued — without the economy going into recession — technically, a period of declining activity lasting two consecutive quarters (six months) or more.",
+        "A long period of severe recession is a depression or a slump. This whole process is referred to, slightly informally, as the boom and bust cycle."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u47-v01",
+      "term": "boom and bust cycle",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "This whole process is referred to, slightly informally, as the boom and bust cycle."
+    },
+    {
+      "id": "u47-v02",
+      "term": "booming",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Growing fast",
+      "context": "When the economy is booming — growing fast — commentators start to talk about the risks or signs of overheating, with key indicators getting out of control, and a loss of economic stability."
+    },
+    {
+      "id": "u47-v03",
+      "term": "borrowing",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is related to consumer borrowing — how much people have borrowed in loans, on their credit cards, etc."
+    },
+    {
+      "id": "u47-v04",
+      "term": "bottom out",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The economy may even shrink in a period of contraction or contract in a slowdown — get smaller — before it reaches a trough or bottoms out and starts to grow again."
+    },
+    {
+      "id": "u47-v05",
+      "term": "budget",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "There is a budget surplus when a government takes in more in taxes than it spends; there is a budget deficit when a government takes in less in taxes than it spends."
+    },
+    {
+      "id": "u47-v06",
+      "term": "budget deficit",
+      "section": "A",
+      "inIndex": true,
+      "definition": "When a government takes in less in taxes than it spends",
+      "context": "There is a budget surplus when a government takes in more in taxes than it spends; there is a budget deficit when a government takes in less in taxes than it spends."
+    },
+    {
+      "id": "u47-v07",
+      "term": "business cycle",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is the economic or business cycle."
+    },
+    {
+      "id": "u47-v08",
+      "term": "central bank",
+      "section": "A",
+      "inIndex": true,
+      "definition": "How much it costs to borrow money",
+      "context": "Interest rates decided by a country's central bank — how much it costs to borrow money — are very important in this context."
+    },
+    {
+      "id": "u47-v09",
+      "term": "culture intervention",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u47-v10",
+      "term": "decline",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Grow more slowly",
+      "context": "The economy then peaks or reaches its peak — highest point — and starts to decline — grow more slowly."
+    },
+    {
+      "id": "u47-v11",
+      "term": "disposable income",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "b disposable incomes — what people have available to spend after buying essentials such as food, electricity, etc."
+    },
+    {
+      "id": "u47-v12",
+      "term": "economic cycle",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is the economic or business cycle."
+    },
+    {
+      "id": "u47-v13",
+      "term": "economic growth",
+      "section": "B",
+      "inIndex": true,
+      "definition": "When a country's economic activity increases",
+      "context": "Economic growth is when a country's economic activity increases."
+    },
+    {
+      "id": "u47-v14",
+      "term": "economic stability",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "When the economy is booming — growing fast — commentators start to talk about the risks or signs of overheating, with key indicators getting out of control, and a loss of economic stability."
+    },
+    {
+      "id": "u47-v15",
+      "term": "financial market",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "f financial markets, including the stock market for company shares."
+    },
+    {
+      "id": "u47-v16",
+      "term": "government spending",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The amount that the government is paying for everything that it provides",
+      "context": "i government spending — the amount that the government is paying for everything that it provides."
+    },
+    {
+      "id": "u47-v17",
+      "term": "house prices",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "d the property or housing market — house prices, and the price and availability of mortgages — loans to buy property."
+    },
+    {
+      "id": "u47-v18",
+      "term": "housing market",
+      "section": "A",
+      "inIndex": true,
+      "definition": "House prices, and the price and availability of mortgages",
+      "context": "d the property or housing market — house prices, and the price and availability of mortgages — loans to buy property."
+    },
+    {
+      "id": "u47-v19",
+      "term": "in employment",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "a the jobs market — how many people are in employment and how many are out of work or unemployed."
+    },
+    {
+      "id": "u47-v20",
+      "term": "inflation",
+      "section": "A",
+      "inIndex": true,
+      "definition": "How fast prices are rising",
+      "context": "e inflation — how fast prices are rising."
+    },
+    {
+      "id": "u47-v21",
+      "term": "interest rate",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Interest rates decided by a country's central bank — how much it costs to borrow money — are very important in this context."
+    },
+    {
+      "id": "u47-v22",
+      "term": "jobs market",
+      "section": "A",
+      "inIndex": true,
+      "definition": "How many people are in employment and how many are out of work or unemployed",
+      "context": "a the jobs market — how many people are in employment and how many are out of work or unemployed."
+    },
+    {
+      "id": "u47-v23",
+      "term": "key indicator",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "To assess the state of a country's economy, commentators look at key indicators such as:"
+    },
+    {
+      "id": "u47-v24",
+      "term": "mortgage",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "d the property or housing market — house prices, and the price and availability of mortgages — loans to buy property."
+    },
+    {
+      "id": "u47-v25",
+      "term": "out of work",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "a the jobs market — how many people are in employment and how many are out of work or unemployed."
+    },
+    {
+      "id": "u47-v26",
+      "term": "overheating",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "When the economy is booming — growing fast — commentators start to talk about the risks or signs of overheating, with key indicators getting out of control, and a loss of economic stability."
+    },
+    {
+      "id": "u47-v27",
+      "term": "peak",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Highest point",
+      "context": "The economy then peaks or reaches its peak — highest point — and starts to decline — grow more slowly."
+    },
+    {
+      "id": "u47-v28",
+      "term": "pick up",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Speed up",
+      "context": "Typically, when the economy recovers from a trough — its lowest point — there is a period of recovery when growth starts to pick up — speed up."
+    },
+    {
+      "id": "u47-v29",
+      "term": "property market",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "d the property or housing market — house prices, and the price and availability of mortgages — loans to buy property."
+    },
+    {
+      "id": "u47-v30",
+      "term": "prosperity",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is followed by a phase of prosperity when people and companies have money to spend and feel confident about the future."
+    },
+    {
+      "id": "u47-v31",
+      "term": "reach a trough",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The economy may even shrink in a period of contraction or contract in a slowdown — get smaller — before it reaches a trough or bottoms out and starts to grow again."
+    },
+    {
+      "id": "u47-v32",
+      "term": "real estate",
+      "section": "A",
+      "inIndex": true,
+      "definition": "AmE only",
+      "context": "Note: property, housing: BrE and AmE; real estate: AmE only."
+    },
+    {
+      "id": "u47-v33",
+      "term": "recession",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Technically, a period of declining activity lasting two consecutive quarters (six months) or more",
+      "context": "They talk about the need for a soft landing, with the government aiming to bring economic activity back to more sustainable levels — ones that can be continued — without the economy going into recession — technically, a period of declining activity lasting two consecutive quarters (six months) or more."
+    },
+    {
+      "id": "u47-v34",
+      "term": "recover",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Typically, when the economy recovers from a trough — its lowest point — there is a period of recovery when growth starts to pick up — speed up."
+    },
+    {
+      "id": "u47-v35",
+      "term": "recovery",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Typically, when the economy recovers from a trough — its lowest point — there is a period of recovery when growth starts to pick up — speed up."
+    },
+    {
+      "id": "u47-v36",
+      "term": "retail sales",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "c retail sales / consumer spending — how much people are spending in the shops."
+    },
+    {
+      "id": "u47-v37",
+      "term": "risks of overheating",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "When the economy is booming — growing fast — commentators start to talk about the risks or signs of overheating, with key indicators getting out of control, and a loss of economic stability."
+    },
+    {
+      "id": "u47-v38",
+      "term": "severe recession",
+      "section": "C",
+      "inIndex": true,
+      "definition": "A depression or a slump",
+      "context": "A long period of severe recession is a depression or a slump."
+    },
+    {
+      "id": "u47-v39",
+      "term": "shrink",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The economy may even shrink in a period of contraction or contract in a slowdown — get smaller — before it reaches a trough or bottoms out and starts to grow again."
+    },
+    {
+      "id": "u47-v40",
+      "term": "signs of overheating",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "When the economy is booming — growing fast — commentators start to talk about the risks or signs of overheating, with key indicators getting out of control, and a loss of economic stability."
+    },
+    {
+      "id": "u47-v41",
+      "term": "slowdown",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Get smaller",
+      "context": "The economy may even shrink in a period of contraction or contract in a slowdown — get smaller — before it reaches a trough or bottoms out and starts to grow again."
+    },
+    {
+      "id": "u47-v42",
+      "term": "slump",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "A long period of severe recession is a depression or a slump."
+    },
+    {
+      "id": "u47-v43",
+      "term": "stock market",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "f financial markets, including the stock market for company shares."
+    },
+    {
+      "id": "u47-v44",
+      "term": "sustainable level",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "They talk about the need for a soft landing, with the government aiming to bring economic activity back to more sustainable levels — ones that can be continued — without the economy going into recession — technically, a period of declining activity lasting two consecutive quarters (six months) or more."
+    },
+    {
+      "id": "u47-v45",
+      "term": "trade balance",
+      "section": "A",
+      "inIndex": true,
+      "definition": "How much the country is importing and exporting",
+      "context": "g the trade balance — how much the country is importing and exporting."
+    },
+    {
+      "id": "u47-v46",
+      "term": "trade gap",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "If it exports more than it imports, it has a trade surplus; if it imports more than it exports, it has a trade gap."
+    },
+    {
+      "id": "u47-v47",
+      "term": "trade surplus",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "If it exports more than it imports, it has a trade surplus; if it imports more than it exports, it has a trade gap."
+    },
+    {
+      "id": "u47-v48",
+      "term": "trough",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Its lowest point",
+      "context": "Typically, when the economy recovers from a trough — its lowest point — there is a period of recovery when growth starts to pick up — speed up."
+    },
+    {
+      "id": "u47-v49",
+      "term": "unemployed",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "a the jobs market — how many people are in employment and how many are out of work or unemployed."
+    },
+    {
+      "id": "u47-v50",
+      "term": "key indicators",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "To assess the state of a country's economy, commentators look at key indicators such as:"
+    },
+    {
+      "id": "u47-v51",
+      "term": "employment",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "a the jobs market — how many people are in employment and how many are out of work or unemployed."
+    },
+    {
+      "id": "u47-v52",
+      "term": "disposable incomes",
+      "section": "A",
+      "inIndex": false,
+      "definition": "What people have available to spend after buying essentials such as food, electricity, etc",
+      "context": "b disposable incomes — what people have available to spend after buying essentials such as food, electricity, etc."
+    },
+    {
+      "id": "u47-v53",
+      "term": "retail sales / consumer spending",
+      "section": "A",
+      "inIndex": false,
+      "definition": "How much people are spending in the shops",
+      "context": "c retail sales / consumer spending — how much people are spending in the shops."
+    },
+    {
+      "id": "u47-v54",
+      "term": "consumer borrowing",
+      "section": "A",
+      "inIndex": false,
+      "definition": "How much people have borrowed in loans, on their credit cards, etc.",
+      "context": "This is related to consumer borrowing — how much people have borrowed in loans, on their credit cards, etc."
+    },
+    {
+      "id": "u47-v56",
+      "term": "property or housing market",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "d the property or housing market — house prices, and the price and availability of mortgages — loans to buy property."
+    },
+    {
+      "id": "u47-v57",
+      "term": "mortgages",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Loans to buy property",
+      "context": "d the property or housing market — house prices, and the price and availability of mortgages — loans to buy property."
+    },
+    {
+      "id": "u47-v58",
+      "term": "interest rates",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Interest rates decided by a country's central bank — how much it costs to borrow money — are very important in this context."
+    },
+    {
+      "id": "u47-v59",
+      "term": "financial markets",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "f financial markets, including the stock market for company shares."
+    },
+    {
+      "id": "u47-v60",
+      "term": "exchange rate",
+      "section": "A",
+      "inIndex": false,
+      "definition": "The value of a country's currency",
+      "context": "h exchange rate — the value of a country's currency."
+    },
+    {
+      "id": "u47-v61",
+      "term": "currency",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "h exchange rate — the value of a country's currency."
+    },
+    {
+      "id": "u47-v62",
+      "term": "budget surplus",
+      "section": "A",
+      "inIndex": false,
+      "definition": "When a government takes in more in taxes than it spends",
+      "context": "There is a budget surplus when a government takes in more in taxes than it spends; there is a budget deficit when a government takes in less in taxes than it spends."
+    },
+    {
+      "id": "u47-v63",
+      "term": "property, housing",
+      "section": "A",
+      "inIndex": false,
+      "definition": "BrE and AmE",
+      "context": "Note: property, housing: BrE and AmE; real estate: AmE only."
+    },
+    {
+      "id": "u47-v64",
+      "term": "recovers",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Typically, when the economy recovers from a trough — its lowest point — there is a period of recovery when growth starts to pick up — speed up."
+    },
+    {
+      "id": "u47-v66",
+      "term": "expansion",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "These two phases make up a period of expansion."
+    },
+    {
+      "id": "u47-v67",
+      "term": "peaks",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The economy then peaks or reaches its peak — highest point — and starts to decline — grow more slowly."
+    },
+    {
+      "id": "u47-v68",
+      "term": "contraction or contract",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The economy may even shrink in a period of contraction or contract in a slowdown — get smaller — before it reaches a trough or bottoms out and starts to grow again."
+    },
+    {
+      "id": "u47-v69",
+      "term": "reaches a trough or bottoms out",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The economy may even shrink in a period of contraction or contract in a slowdown — get smaller — before it reaches a trough or bottoms out and starts to grow again."
+    },
+    {
+      "id": "u47-v73",
+      "term": "soft landing",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "They talk about the need for a soft landing, with the government aiming to bring economic activity back to more sustainable levels — ones that can be continued — without the economy going into recession — technically, a period of declining activity lasting two consecutive quarters (six months) or more."
+    },
+    {
+      "id": "u47-v74",
+      "term": "sustainable levels",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Ones that can be continued",
+      "context": "They talk about the need for a soft landing, with the government aiming to bring economic activity back to more sustainable levels — ones that can be continued — without the economy going into recession — technically, a period of declining activity lasting two consecutive quarters (six months) or more."
+    },
+    {
+      "id": "u47-v75",
+      "term": "depression",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "A long period of severe recession is a depression or a slump."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "47.1",
+      "instruction": "Match these headlines (1-9) with the issues that they relate to (a-i) in A opposite.",
+      "lines": [
+        "1 Shares in biggest one-day rise for 10 years",
+        "2 Average house price now €300,000",
+        "3 Jobless at lowest for 12 years",
+        "4 CONSUMERS IN RUSH TO MALLS",
+        "5 Dollar falls to 15-year low against yen",
+        "6 Average pay rises 3 per cent — gas, electricity fall",
+        "7 TRADE GAP WIDENS BY RECORD £500 MILLION",
+        "8 Government borrowing rises to unprecedented levels",
+        "9 Consumers and firms hit by price jump shock",
+        "Options:",
+        "a the jobs market",
+        "b disposable incomes",
+        "c retail sales / consumer spending",
+        "d the property or housing market",
+        "e inflation",
+        "f financial markets",
+        "g the trade balance",
+        "h exchange rate",
+        "i government spending"
+      ],
+      "answerKey": [
+        "1 f 2 d 3 a 4 c 5 h 6 b 7 g 8 i 9 e"
+      ]
+    },
+    {
+      "exerciseRef": "47.2",
+      "instruction": "Use nouns from B opposite to complete the labels in this diagram.",
+      "lines": [
+        "1 Upward phase after the lowest point, when growth starts to pick up",
+        "2 Strong upward phase before the peak, when people and companies feel confident",
+        "3 The highest point of the business cycle",
+        "4 The lowest point of the business cycle",
+        "5 Downward phase after the peak, when the economy shrinks",
+        "6 The combined period of recovery and prosperity"
+      ],
+      "answerKey": [
+        "1 recovery 4 trough",
+        "2 prosperity 5 contraction",
+        "3 peak 6 expansion"
+      ]
+    },
+    {
+      "exerciseRef": "47.3",
+      "instruction": "Use correct forms of expressions from C opposite to complete these sentences.",
+      "lines": [
+        "1 Britain's economy _____ for most of the 'Blair decade', growing by 3 or 4 per cent per year.",
+        "2 The Central Bank raised interest rates, a move aimed at reducing the risk of _____ in an economy that is growing at more than 11 per cent per year.",
+        "3 The president said he is concerned but believes the market will find a _____ without substantial government intervention, and will not go into a recession.",
+        "4 Government spending went well beyond sustainable levels during the boom and this threatened _____.",
+        "5 The economy had a sudden reversal and experienced a severe _____ following growth of 8 per cent the previous year.",
+        "6 In the gold industry, _____ cycles last an average of ten years."
+      ],
+      "answerKey": [
+        "1 boomed",
+        "2 overheating",
+        "3 soft landing",
+        "4 economic stability",
+        "5 recession / depression / slump",
+        "6 boom and bust"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "47.1",
+      "instruction": "Match these headlines (1-9) with the issues that they relate to (a-i) in A opposite.",
+      "sharedChoices": [
+        {
+          "label": "a — the jobs market",
+          "value": "a"
+        },
+        {
+          "label": "b — disposable incomes",
+          "value": "b"
+        },
+        {
+          "label": "c — retail sales / consumer spending",
+          "value": "c"
+        },
+        {
+          "label": "d — the property or housing market",
+          "value": "d"
+        },
+        {
+          "label": "e — inflation",
+          "value": "e"
+        },
+        {
+          "label": "f — financial markets",
+          "value": "f"
+        },
+        {
+          "label": "g — the trade balance",
+          "value": "g"
+        },
+        {
+          "label": "h — exchange rate",
+          "value": "h"
+        },
+        {
+          "label": "i — government spending",
+          "value": "i"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Shares in biggest one-day rise for 10 years",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — financial markets"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Average house price now €300,000",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — the property or housing market"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Jobless at lowest for 12 years",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — the jobs market"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "CONSUMERS IN RUSH TO MALLS",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — retail sales / consumer spending"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Dollar falls to 15-year low against yen",
+          "kind": "choice",
+          "correctChoice": "h",
+          "displayAnswer": "h — exchange rate"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Average pay rises 3 per cent — gas, electricity fall",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — disposable incomes"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "TRADE GAP WIDENS BY RECORD £500 MILLION",
+          "kind": "choice",
+          "correctChoice": "g",
+          "displayAnswer": "g — the trade balance"
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "Government borrowing rises to unprecedented levels",
+          "kind": "choice",
+          "correctChoice": "i",
+          "displayAnswer": "i — government spending"
+        },
+        {
+          "numberLabel": "9",
+          "prompt": "Consumers and firms hit by price jump shock",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — inflation"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "47.2",
+      "instruction": "Use nouns from B opposite to complete the labels in this diagram of the business cycle.",
+      "contextPassage": "Business cycle diagram (from lowest point over time):\n(4) lowest point → (1) growth starts to pick up → (2) strong confidence and spending → (3) highest point → (5) economy declines/shrinks\nOverall upward span covering (1) and (2): (6)",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Upward phase just after the economy bottoms out, when growth starts to pick up: _____",
+          "kind": "word_bank",
+          "slots": [
+            "recovery"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Phase before the peak when people and companies have money to spend and feel confident about the future: _____",
+          "kind": "word_bank",
+          "slots": [
+            "prosperity"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The highest point of the business cycle: _____",
+          "kind": "word_bank",
+          "slots": [
+            "peak"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The lowest point of the business cycle: _____",
+          "kind": "word_bank",
+          "slots": [
+            "trough"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Downward phase when the economy shrinks or gets smaller: _____",
+          "kind": "word_bank",
+          "slots": [
+            "contraction"
+          ]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "The combined period made up of recovery and prosperity together: _____",
+          "kind": "word_bank",
+          "slots": [
+            "expansion"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "47.3",
+      "instruction": "Use correct forms of expressions from C opposite to complete these sentences.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Britain's economy _____ for most of the 'Blair decade', growing by 3 or 4 per cent per year.",
+          "kind": "word_bank",
+          "slots": [
+            "boomed"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "The Central Bank raised interest rates, a move aimed at reducing the risk of _____ in an economy that is growing at more than 11 per cent per year.",
+          "kind": "word_bank",
+          "slots": [
+            "overheating"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The president said he is concerned but believes the market will find a _____ without substantial government intervention, and will not go into a recession.",
+          "kind": "word_bank",
+          "slots": [
+            "soft landing"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Government spending went well beyond sustainable levels during the boom and this threatened _____.",
+          "kind": "word_bank",
+          "slots": [
+            "economic stability"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "The economy had a sudden reversal and experienced a severe _____ following growth of 8 per cent the previous year.",
+          "kind": "word_bank",
+          "slots": [
+            "recession"
+          ],
+          "displayAnswer": "recession / depression / slump",
+          "acceptedAnswers": [
+            "recession",
+            "depression",
+            "slump"
+          ]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "In the gold industry, _____ cycles last an average of ten years.",
+          "kind": "word_bank",
+          "slots": [
+            "boom and bust"
+          ],
+          "acceptedAnswers": [
+            "boom and bust",
+            "boom-and-bust"
+          ]
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "At what point in the business cycle is your country right now? What is the state of some of the key indicators?"
+  ],
+  "overToYouSampleAnswer": [
+    "Here in Spain right now, the business cycle is bottoming out, with signs that things will improve next year, when the economy will pick up. But for the moment, unemployment is very high, house prices are falling by 15 per cent per year, inflation is rising and the currency is falling in value."
+  ]
+}

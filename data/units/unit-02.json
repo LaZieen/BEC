@@ -1,0 +1,359 @@
+{
+  "unit": 2,
+  "category": "The Human Dimension",
+  "title": "Management styles 1",
+  "bookTheoryPage": 12,
+  "bookExercisePage": 13,
+  "pdfPages": [
+    13,
+    14
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Motivation 1",
+      "paragraphs": [
+        "Yolanda is a senior manager of a car rental firm:",
+        "'I believe that all our employees can find satisfaction in what they do. We give them responsibility — the idea that the decisions they take have a direct impact on our success — and encourage them to use their initiative — they don't have to ask me about every decision they make. My style of management is participative — employees take part in the decision-making process. They are given a sense of empowerment (see Unit 3).",
+        "'We hope this feeling of empowerment gives employees the feeling that they are valued — with management knowing the effort they make. We believe that all this leads to a higher sense of motivation — interest, enthusiasm and energy — among employees. When everyone feels motivated, morale is good and there is a general feeling of well-being in the organization. This leads to improved job satisfaction.'"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Motivation 2",
+      "paragraphs": [
+        "Xavier is a factory manager:",
+        "'I don't believe in all this talk about motivation. My subordinates — the people working under me — are basically lazy. They need constant supervision — we have to check what they are doing all the time. Some people think this is authoritarian, but I think it's the only way of managing. There have to be clear rules of discipline — you have to be able to tell subordinates what is right and wrong, with a consistent set of disciplinary procedures.",
+        "'Decisions must be imposed from above without consultation — we don't discuss decisions with workers, we just tell them what to do.'"
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Theory X and Theory Y",
+      "paragraphs": [
+        "Xavier believes in what the US management thinker Douglas McGregor in The Human Side of Enterprise called Theory X — the idea that people dislike work and will do everything they can to avoid it.",
+        "Yolanda believes in Theory Y — the more advanced view that, given the right conditions, everyone has the potential to find satisfaction in work."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u02-v01",
+      "term": "authoritarian",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some people think this is authoritarian, but I think it's the only way of managing."
+    },
+    {
+      "id": "u02-v02",
+      "term": "consultation",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Discussing decisions with workers before deciding what to do",
+      "context": "'Decisions must be imposed from above without consultation — we don't discuss decisions with workers, we just tell them what to do.'"
+    },
+    {
+      "id": "u02-v03",
+      "term": "decision-making process",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "My style of management is participative — employees take part in the decision-making process."
+    },
+    {
+      "id": "u02-v04",
+      "term": "disciplinary procedure",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u02-v05",
+      "term": "discipline",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Clear rules telling subordinates what is right and wrong",
+      "context": "There have to be clear rules of discipline — you have to be able to tell subordinates what is right and wrong, with a consistent set of disciplinary procedures."
+    },
+    {
+      "id": "u02-v06",
+      "term": "impose",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u02-v07",
+      "term": "job satisfaction",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "This leads to improved job satisfaction.'"
+    },
+    {
+      "id": "u02-v08",
+      "term": "morale",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The feeling among employees and sense of well-being in an organization",
+      "context": "When everyone feels motivated, morale is good and there is a general feeling of well-being in the organization."
+    },
+    {
+      "id": "u02-v09",
+      "term": "motivation",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Interest, enthusiasm and energy",
+      "context": "We believe that all this leads to a higher sense of motivation — interest, enthusiasm and energy — among employees."
+    },
+    {
+      "id": "u02-v10",
+      "term": "participative",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "My style of management is participative — employees take part in the decision-making process."
+    },
+    {
+      "id": "u02-v11",
+      "term": "responsibility",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The idea that the decisions they take have a direct impact on our success",
+      "context": "We give them responsibility — the idea that the decisions they take have a direct impact on our success — and encourage them to use their initiative — they don't have to ask me about every decision they make."
+    },
+    {
+      "id": "u02-v12",
+      "term": "satisfaction",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "'I believe that all our employees can find satisfaction in what they do."
+    },
+    {
+      "id": "u02-v13",
+      "term": "subordinate",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u02-v14",
+      "term": "supervision",
+      "section": "B",
+      "inIndex": true,
+      "definition": "We have to check what they are doing all the time",
+      "context": "They need constant supervision — we have to check what they are doing all the time."
+    },
+    {
+      "id": "u02-v15",
+      "term": "theory X",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The idea that people dislike work and will do everything they can to avoid it",
+      "context": "Xavier believes in what the US management thinker Douglas McGregor in The Human Side of Enterprise called Theory X — the idea that people dislike work and will do everything they can to avoid it."
+    },
+    {
+      "id": "u02-v16",
+      "term": "theory Y",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The more advanced view that, given the right conditions, everyone has the potential to find satisfaction in work",
+      "context": "Yolanda believes in Theory Y — the more advanced view that, given the right conditions, everyone has the potential to find satisfaction in work."
+    },
+    {
+      "id": "u02-v17",
+      "term": "use your initiative",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u02-v18",
+      "term": "valued",
+      "section": "A",
+      "inIndex": true,
+      "definition": "With management knowing the effort they make",
+      "context": "'We hope this feeling of empowerment gives employees the feeling that they are valued — with management knowing the effort they make."
+    },
+    {
+      "id": "u02-v19",
+      "term": "well-being",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "When everyone feels motivated, morale is good and there is a general feeling of well-being in the organization."
+    },
+    {
+      "id": "u02-v21",
+      "term": "use their initiative",
+      "section": "A",
+      "inIndex": false,
+      "definition": "They don't have to ask me about every decision they make",
+      "context": "We give them responsibility — the idea that the decisions they take have a direct impact on our success — and encourage them to use their initiative — they don't have to ask me about every decision they make."
+    },
+    {
+      "id": "u02-v24",
+      "term": "empowerment",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "They are given a sense of empowerment (see Unit 3)."
+    },
+    {
+      "id": "u02-v26",
+      "term": "subordinates",
+      "section": "B",
+      "inIndex": false,
+      "definition": "The people working under me",
+      "context": "My subordinates — the people working under me — are basically lazy."
+    },
+    {
+      "id": "u02-v27",
+      "term": "disciplinary procedures",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "There have to be clear rules of discipline — you have to be able to tell subordinates what is right and wrong, with a consistent set of disciplinary procedures."
+    },
+    {
+      "id": "u02-v28",
+      "term": "imposed",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "'Decisions must be imposed from above without consultation — we don't discuss decisions with workers, we just tell them what to do.'"
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "2.1",
+      "instruction": "Yolanda's employees are talking about her management style (see A opposite). Replace each underlined item with an expression from A, keeping the rest of the sentence as it is. Pay attention to the grammatical context. The first one has been done as an example.",
+      "lines": [
+        "1 She knows exactly what's involved in our jobs. She makes us feel she understands the effort we make. → valued",
+        "2 She encourages us to do things without asking her first.",
+        "3 The feeling among employees here is very good. We feel really involved and want to work towards the company's goals.",
+        "4 We have a real sense of the idea that our efforts are important for the success of the company.",
+        "5 We have a real sense of liking what we do and feeling good when we achieve specific goals in our work."
+      ],
+      "answerKey": [
+        "2 use our initiative",
+        "3 Morale, motivated",
+        "4 responsibility",
+        "5 job satisfaction"
+      ]
+    },
+    {
+      "exerciseRef": "2.2",
+      "instruction": "Look at B and C opposite. Read the text and answer the questions.",
+      "lines": [
+        "McGregor's ideas about managerial behaviour had a profound effect on management thinking and practice. His ideas give a frame of reference for managerial practice. His Theory Y principles influenced the design and implementation of personnel policies and practices. Today they continue to influence participative styles of management and the continued practice of staff performance appraisal — the evaluation of employees' work.",
+        "McGregor defined theories that he felt underpinned the practices and attitudes of managers in relation to employees. These were evident from their conversations and actions. The two sets of ideas were called Theories X and Y. McGregor was saying that what managers said or exhibited in their behaviour revealed their theories-in-use. These led managers to pursue particular kinds of policies and relationships with employees. Regrettably, McGregor's Theory Y was interpreted and promoted as a 'one-best-way', i.e. Y is the best! Managers or aspects of their behaviour became labelled as Theory X, the bad stereotype, and Theory Y, the good. McGregor's ideas were much informed by Abraham Maslow's model of motivation. People's needs provide the driving force which motivates behaviour. Maslow's ideas suggested that worker dissatisfaction with work was due not to something intrinsic to workers but to poor job design, managerial behaviour and too few opportunities for job satisfaction.",
+        "1 What have the long-term effects of McGregor's thinking been, according to the article?",
+        "2 Which factors reveal whether a manager believes more in Theory X or Theory Y?",
+        "3 Name two things that result from these factors.",
+        "4 Did McGregor think that Theory X or Theory Y represented the best way of doing things?",
+        "5 Who influenced McGregor's thinking? What did this thinker believe to be the main factor in determining people's behaviour?",
+        "6 Is employee dissatisfaction due to something within employees themselves, according to this thinker? Why? / Why not?"
+      ],
+      "answerKey": [
+        "1 McGregor's thinking has influenced participative styles of management and the continued practice of staff performance appraisal.",
+        "2 Managers' beliefs can be seen from the things that they say and do.",
+        "3 These lead to managers having particular policies towards employees and to relate to them in particular ways.",
+        "4 No — he did not think that either Theory X or Y should be taken as a 'model'.",
+        "5 Abraham Maslow. He believed that people's needs provide the driving force which motivates behaviour.",
+        "6 No — Maslow suggested that worker dissatisfaction was due not to something intrinsic to workers, but to poor job design, managerial behaviour and too few opportunities for job satisfaction."
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "2.1",
+      "instruction": "Yolanda's employees are talking about her management style (see A opposite). Replace each highlighted item with an expression from A, keeping the rest of the sentence as it is. Pay attention to the grammatical context.",
+      "contextPassage": "Example (1): She knows exactly what's involved in our jobs. She makes us feel she **understands the effort we make**. → valued",
+      "questions": [
+        {
+          "numberLabel": "2",
+          "prompt": "She encourages us to **do things without asking her first**.",
+          "kind": "word_bank",
+          "slots": ["use our initiative"],
+          "displayAnswer": "use our initiative"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The **feeling among employees** here is very good. We feel really **involved and want to work towards the company's goals**.",
+          "kind": "word_bank",
+          "slots": ["Morale", "motivated"],
+          "displayAnswer": "Morale, motivated"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "We have a real sense of **the idea that our efforts are important for the success of the company**.",
+          "kind": "word_bank",
+          "slots": ["responsibility"],
+          "displayAnswer": "responsibility"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "We have a real sense of **liking what we do and feeling good when we achieve specific goals in our work**.",
+          "kind": "word_bank",
+          "slots": ["job satisfaction"],
+          "displayAnswer": "job satisfaction"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "2.2",
+      "instruction": "Look at B and C opposite. Read the text and answer the questions.",
+      "contextPassage": "McGregor's ideas about managerial behaviour had a profound effect on management thinking and practice. His ideas give a frame of reference for managerial practice. His Theory Y principles influenced the design and implementation of personnel policies and practices. Today they continue to influence participative styles of management and the continued practice of staff performance appraisal — the evaluation of employees' work.\n\nMcGregor defined theories that he felt underpinned the practices and attitudes of managers in relation to employees. These were evident from their conversations and actions. The two sets of ideas were called Theories X and Y. McGregor was saying that what managers said or exhibited in their behaviour revealed their theories-in-use. These led managers to pursue particular kinds of policies and relationships with employees. Regrettably, McGregor's Theory Y was interpreted and promoted as a 'one-best-way', i.e. Y is the best! Managers or aspects of their behaviour became labelled as Theory X, the bad stereotype, and Theory Y, the good. McGregor's ideas were much informed by Abraham Maslow's model of motivation. People's needs provide the driving force which motivates behaviour. Maslow's ideas suggested that worker dissatisfaction with work was due not to something intrinsic to workers but to poor job design, managerial behaviour and too few opportunities for job satisfaction.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "What have the long-term effects of McGregor's thinking been, according to the article?",
+          "kind": "self_check",
+          "displayAnswer": "McGregor's thinking has influenced participative styles of management and the continued practice of staff performance appraisal."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Which factors reveal whether a manager believes more in Theory X or Theory Y?",
+          "kind": "self_check",
+          "displayAnswer": "Managers' beliefs can be seen from the things that they say and do."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Name two things that result from these factors.",
+          "kind": "self_check",
+          "displayAnswer": "These lead managers to pursue particular kinds of policies towards employees and to relate to them in particular ways."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Did McGregor think that Theory X or Theory Y represented the best way of doing things?",
+          "kind": "self_check",
+          "displayAnswer": "No — he did not think that either Theory X or Theory Y should be taken as a 'one-best-way' model."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Who influenced McGregor's thinking? What did this thinker believe to be the main factor in determining people's behaviour?",
+          "kind": "self_check",
+          "displayAnswer": "Abraham Maslow. He believed that people's needs provide the driving force which motivates behaviour."
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Is employee dissatisfaction due to something within employees themselves, according to this thinker? Why? / Why not?",
+          "kind": "self_check",
+          "displayAnswer": "No — Maslow suggested that worker dissatisfaction was due not to something intrinsic to workers, but to poor job design, managerial behaviour and too few opportunities for job satisfaction."
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Write a memo to the head of your organization or one you would like to work for, suggesting ways to encourage initiative among employees."
+  ],
+  "overToYouSampleAnswer": []
+}

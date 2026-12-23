@@ -1,0 +1,822 @@
+{
+  "unit": 48,
+  "category": "Boom and Bust",
+  "title": "Bursting bubbles",
+  "bookTheoryPage": 104,
+  "bookExercisePage": 105,
+  "pdfPages": [
+    105,
+    106
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Bubbles",
+      "paragraphs": [
+        "A bubble is a period when demand for something — the number of people who want to buy it — grows too fast, leading to prices also rising too fast.",
+        "Here are some frequent combinations with 'bubble':",
+        "• economic / financial / speculative bubble",
+        "• real estate / housing / property / mortgage bubble",
+        "Then the bubble bursts, with demand falling very fast. Prices crash, with buyers wanting to sell for whatever they can get, including those who had bought at the top of the market — when prices were highest."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "The credit crunch",
+      "paragraphs": [
+        "The credit crunch of 2007-9 was part of a wider banking crisis. US banks had lent too much money to mortgage borrowers who could not repay. These were called sub-prime or, informally, NINJA — no income, no job or assets — mortgages. The banks had repackaged and sold on these mortgages in the form of new securities — lending — to other financial institutions, who then lent money to yet others on the basis that they would get their money back from repayments of the original mortgages.",
+        "However, the buyers of these securities did not know that the mortgages were high-risk. When house buyers started to default on — stop repaying — their loans, the lenders were in trouble. These defaults meant that what banks thought were valuable securities were in fact toxic — worthless assets. Some commentators blamed light-touch regulation of banks; they said that the government regulators had not been strict enough. And they criticized ratings agencies — commercial organizations that publish risk levels for different securities, who had underestimated the risks. Banks said that they wanted to deleverage — rely less on borrowed money. Some financial institutions were in danger of going out of business, and governments in some countries had to rescue them. Banks refused to lend to each other and to companies and individuals, causing problems in the real economy, with businesses and individuals unable to borrow money in the ways that they had been used to. This in turn led to a full-blown — total — economic crisis."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "The real economy",
+      "paragraphs": [
+        "Following the credit crunch, governments around the world were worried about deflation — a period of falling prices and falling demand, which would be very difficult to end. So they produced stimulus packages — actions designed to increase economic activity, for example by lowering taxes in order to give people more money to spend. They reduced interest rates to nearly zero, meaning that borrowing money was almost cost-free. They started printing money — putting more money into the economy than really existed — in order to increase demand. But critics said that this last move could be dangerous because of the risk of galloping inflation — prices rising very fast — or even stagflation — inflation with no economic growth."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u48-v01",
+      "term": "at the top of the market",
+      "section": "A",
+      "inIndex": true,
+      "definition": "When prices were highest",
+      "context": "Prices crash, with buyers wanting to sell for whatever they can get, including those who had bought at the top of the market — when prices were highest."
+    },
+    {
+      "id": "u48-v02",
+      "term": "banking crisis",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The credit crunch of 2007-9 was part of a wider banking crisis."
+    },
+    {
+      "id": "u48-v03",
+      "term": "bubble",
+      "section": "A",
+      "inIndex": true,
+      "definition": "A period when demand for something — the number of people who want to buy it — grows too fast, leading to prices also rising too fast",
+      "context": "A bubble is a period when demand for something — the number of people who want to buy it — grows too fast, leading to prices also rising too fast."
+    },
+    {
+      "id": "u48-v04",
+      "term": "bubble bursts",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Then the bubble bursts, with demand falling very fast."
+    },
+    {
+      "id": "u48-v05",
+      "term": "default",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "When house buyers started to default on — stop repaying — their loans, the lenders were in trouble."
+    },
+    {
+      "id": "u48-v06",
+      "term": "default on",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Stop repaying",
+      "context": "When house buyers started to default on — stop repaying — their loans, the lenders were in trouble."
+    },
+    {
+      "id": "u48-v07",
+      "term": "deflation",
+      "section": "C",
+      "inIndex": true,
+      "definition": "A period of falling prices and falling demand, which would be very difficult to end",
+      "context": "Following the credit crunch, governments around the world were worried about deflation — a period of falling prices and falling demand, which would be very difficult to end."
+    },
+    {
+      "id": "u48-v08",
+      "term": "deleverage",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Rely less on borrowed money",
+      "context": "Banks said that they wanted to deleverage — rely less on borrowed money."
+    },
+    {
+      "id": "u48-v09",
+      "term": "demand",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "A bubble is a period when demand for something — the number of people who want to buy it — grows too fast, leading to prices also rising too fast."
+    },
+    {
+      "id": "u48-v10",
+      "term": "economic bubble",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• economic / financial / speculative bubble"
+    },
+    {
+      "id": "u48-v11",
+      "term": "financial bubble",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• economic / financial / speculative bubble"
+    },
+    {
+      "id": "u48-v12",
+      "term": "full-blown economic crisis",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This in turn led to a full-blown — total — economic crisis."
+    },
+    {
+      "id": "u48-v13",
+      "term": "galloping inflation",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Prices rising very fast",
+      "context": "But critics said that this last move could be dangerous because of the risk of galloping inflation — prices rising very fast — or even stagflation — inflation with no economic growth."
+    },
+    {
+      "id": "u48-v14",
+      "term": "high-risk",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "However, the buyers of these securities did not know that the mortgages were high-risk."
+    },
+    {
+      "id": "u48-v15",
+      "term": "housing bubble",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• real estate / housing / property / mortgage bubble"
+    },
+    {
+      "id": "u48-v16",
+      "term": "interest rate",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "They reduced interest rates to nearly zero, meaning that borrowing money was almost cost-free."
+    },
+    {
+      "id": "u48-v17",
+      "term": "light-touch regulation",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some commentators blamed light-touch regulation of banks; they said that the government regulators had not been strict enough."
+    },
+    {
+      "id": "u48-v18",
+      "term": "loan",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "When house buyers started to default on — stop repaying — their loans, the lenders were in trouble."
+    },
+    {
+      "id": "u48-v19",
+      "term": "mortgage",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• real estate / housing / property / mortgage bubble"
+    },
+    {
+      "id": "u48-v20",
+      "term": "mortgage bubble",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• real estate / housing / property / mortgage bubble"
+    },
+    {
+      "id": "u48-v21",
+      "term": "NINJA mortgage",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "These were called sub-prime or, informally, NINJA — no income, no job or assets — mortgages."
+    },
+    {
+      "id": "u48-v22",
+      "term": "print money",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "They started printing money — putting more money into the economy than really existed — in order to increase demand."
+    },
+    {
+      "id": "u48-v23",
+      "term": "property bubble",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• real estate / housing / property / mortgage bubble"
+    },
+    {
+      "id": "u48-v24",
+      "term": "ratings agency",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "And they criticized ratings agencies — commercial organizations that publish risk levels for different securities, who had underestimated the risks."
+    },
+    {
+      "id": "u48-v25",
+      "term": "real economy",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Banks refused to lend to each other and to companies and individuals, causing problems in the real economy, with businesses and individuals unable to borrow money in the ways that they had been used to."
+    },
+    {
+      "id": "u48-v26",
+      "term": "real estate bubble",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• real estate / housing / property / mortgage bubble"
+    },
+    {
+      "id": "u48-v27",
+      "term": "regulatory risk",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u48-v28",
+      "term": "repackage",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The banks had repackaged and sold on these mortgages in the form of new securities — lending — to other financial institutions, who then lent money to yet others on the basis that they would get their money back from repayments of the original mortgages."
+    },
+    {
+      "id": "u48-v29",
+      "term": "rescue",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some financial institutions were in danger of going out of business, and governments in some countries had to rescue them."
+    },
+    {
+      "id": "u48-v30",
+      "term": "securities",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The banks had repackaged and sold on these mortgages in the form of new securities — lending — to other financial institutions, who then lent money to yet others on the basis that they would get their money back from repayments of the original mortgages."
+    },
+    {
+      "id": "u48-v31",
+      "term": "sell on",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The banks had repackaged and sold on these mortgages in the form of new securities — lending — to other financial institutions, who then lent money to yet others on the basis that they would get their money back from repayments of the original mortgages."
+    },
+    {
+      "id": "u48-v32",
+      "term": "speculative bubble",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• economic / financial / speculative bubble"
+    },
+    {
+      "id": "u48-v33",
+      "term": "stagflation",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Inflation with no economic growth",
+      "context": "But critics said that this last move could be dangerous because of the risk of galloping inflation — prices rising very fast — or even stagflation — inflation with no economic growth."
+    },
+    {
+      "id": "u48-v34",
+      "term": "stimulus package",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "So they produced stimulus packages — actions designed to increase economic activity, for example by lowering taxes in order to give people more money to spend."
+    },
+    {
+      "id": "u48-v35",
+      "term": "sub-prime mortgage",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "These were called sub-prime or, informally, NINJA — no income, no job or assets — mortgages."
+    },
+    {
+      "id": "u48-v36",
+      "term": "toxic assets",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "These defaults meant that what banks thought were valuable securities were in fact toxic — worthless assets."
+    },
+    {
+      "id": "u48-v38",
+      "term": "economic",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• economic / financial / speculative bubble"
+    },
+    {
+      "id": "u48-v39",
+      "term": "financial",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• economic / financial / speculative bubble"
+    },
+    {
+      "id": "u48-v40",
+      "term": "speculative",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• economic / financial / speculative bubble"
+    },
+    {
+      "id": "u48-v41",
+      "term": "real estate",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• real estate / housing / property / mortgage bubble"
+    },
+    {
+      "id": "u48-v42",
+      "term": "housing",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• real estate / housing / property / mortgage bubble"
+    },
+    {
+      "id": "u48-v43",
+      "term": "property",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• real estate / housing / property / mortgage bubble"
+    },
+    {
+      "id": "u48-v44",
+      "term": "crash",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Prices crash, with buyers wanting to sell for whatever they can get, including those who had bought at the top of the market — when prices were highest."
+    },
+    {
+      "id": "u48-v46",
+      "term": "credit crunch",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The credit crunch of 2007-9 was part of a wider banking crisis."
+    },
+    {
+      "id": "u48-v47",
+      "term": "sub-prime",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "These were called sub-prime or, informally, NINJA — no income, no job or assets — mortgages."
+    },
+    {
+      "id": "u48-v48",
+      "term": "NINJA",
+      "section": "B",
+      "inIndex": false,
+      "definition": "No income, no job or assets",
+      "context": "These were called sub-prime or, informally, NINJA — no income, no job or assets — mortgages."
+    },
+    {
+      "id": "u48-v49",
+      "term": "mortgages",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "These were called sub-prime or, informally, NINJA — no income, no job or assets — mortgages."
+    },
+    {
+      "id": "u48-v50",
+      "term": "repackaged",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The banks had repackaged and sold on these mortgages in the form of new securities — lending — to other financial institutions, who then lent money to yet others on the basis that they would get their money back from repayments of the original mortgages."
+    },
+    {
+      "id": "u48-v51",
+      "term": "loans",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "When house buyers started to default on — stop repaying — their loans, the lenders were in trouble."
+    },
+    {
+      "id": "u48-v52",
+      "term": "defaults",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "These defaults meant that what banks thought were valuable securities were in fact toxic — worthless assets."
+    },
+    {
+      "id": "u48-v53",
+      "term": "toxic",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Worthless assets",
+      "context": "These defaults meant that what banks thought were valuable securities were in fact toxic — worthless assets."
+    },
+    {
+      "id": "u48-v54",
+      "term": "assets",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "These were called sub-prime or, informally, NINJA — no income, no job or assets — mortgages."
+    },
+    {
+      "id": "u48-v55",
+      "term": "regulators",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Some commentators blamed light-touch regulation of banks; they said that the government regulators had not been strict enough."
+    },
+    {
+      "id": "u48-v56",
+      "term": "ratings agencies",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Commercial organizations that publish risk levels for different securities, who had underestimated the risks",
+      "context": "And they criticized ratings agencies — commercial organizations that publish risk levels for different securities, who had underestimated the risks."
+    },
+    {
+      "id": "u48-v57",
+      "term": "full-blown",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "This in turn led to a full-blown — total — economic crisis."
+    },
+    {
+      "id": "u48-v58",
+      "term": "economic crisis",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "This in turn led to a full-blown — total — economic crisis."
+    },
+    {
+      "id": "u48-v60",
+      "term": "stimulus packages",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Actions designed to increase economic activity, for example by lowering taxes in order to give people more money to spend",
+      "context": "So they produced stimulus packages — actions designed to increase economic activity, for example by lowering taxes in order to give people more money to spend."
+    },
+    {
+      "id": "u48-v61",
+      "term": "interest rates",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "They reduced interest rates to nearly zero, meaning that borrowing money was almost cost-free."
+    },
+    {
+      "id": "u48-v62",
+      "term": "printing money",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Putting more money into the economy than really existed",
+      "context": "They started printing money — putting more money into the economy than really existed — in order to increase demand."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "48.1",
+      "instruction": "Match the two parts of these sentences containing expressions from A opposite.",
+      "lines": [
+        "1 During the real estate",
+        "2 One striking difference between the current crisis and recent financial",
+        "3 Students and factory workers were putting much of their savings into stocks, threatening to create a speculative",
+        "4 The bursting of the housing",
+        "5 No-proof loans fed the mortgage",
+        "6 When Hong Kong's property",
+        "7 Yubari continued building tourist sites even after the collapse of Japan's economic",
+        "Options:",
+        "a bubble because buyers listed incomes much higher than what they really earned.",
+        "b bubble also represents a period of lost wealth, even for people who keep their homes.",
+        "c bubble burst, revenue was slashed and the government incurred a budget deficit of HK$32 billion.",
+        "d bubble, as the nation tried to spend its way to recovery.",
+        "e bubble that could end in a damaging and politically explosive crash.",
+        "f bubble, lenders and mortgage brokers sometimes encouraged homeowners to borrow more based on inflated home values.",
+        "g bubbles is that this time it is the developing world that is best positioned to weather the current storm."
+      ],
+      "answerKey": [
+        "1 f 2 g 3 e 4 b 5 a 6 c 7 d"
+      ]
+    },
+    {
+      "exerciseRef": "48.2",
+      "instruction": "Look at the expressions in B opposite. What are these things examples of?",
+      "lines": [
+        "1 the Financial Services Authority, responsible for seeing that UK bank finances are healthy",
+        "2 Standard and Poor, an organization that judges how likely it is that loans will or will not be repaid",
+        "3 manufacturing, retail, etc. as opposed to financial services",
+        "4 when banks are left to decide for themselves which activities are too risky to get involved in, rather than being told what to do by the government",
+        "5 when banks and companies borrow less",
+        "6 when a housebuyer stops repaying their mortgage",
+        "7 debts that lenders discover are never going to be repaid, having previously believed that they would be",
+        "8 when many companies go out of business, unemployment rises to 10 or 20 per cent, and the government doesn't really know what to do"
+      ],
+      "answerKey": [
+        "1 a regulator",
+        "2 a ratings agency",
+        "3 the real economy",
+        "4 light-touch regulation",
+        "5 deleverage",
+        "6 default",
+        "7 toxic assets",
+        "8 full-blown economic crisis"
+      ]
+    },
+    {
+      "exerciseRef": "48.3",
+      "instruction": "Complete the table with words from A, B and C opposite.",
+      "lines": [
+        "Noun | Verb",
+        "crash | _____",
+        "default | _____",
+        "_____ | deflate",
+        "deleveraging | _____",
+        "_____ | regulate",
+        "rescue | _____",
+        "_____ | stimulate"
+      ],
+      "answerKey": [
+        "Noun | Verb",
+        "crash | crash",
+        "default | default",
+        "deflation | deflate",
+        "deleveraging | deleverage",
+        "regulation, regulator | regulate",
+        "rescue | rescue",
+        "stimulus | stimulate"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "48.1",
+      "instruction": "Match the two parts of these sentences containing expressions from A opposite.",
+      "sharedChoices": [
+        {
+          "label": "a — bubble because buyers listed incomes much higher than what they really earned.",
+          "value": "a"
+        },
+        {
+          "label": "b — bubble also represents a period of lost wealth, even for people who keep their homes.",
+          "value": "b"
+        },
+        {
+          "label": "c — bubble burst, revenue was slashed and the government incurred a budget deficit of HK$32 billion.",
+          "value": "c"
+        },
+        {
+          "label": "d — bubble, as the nation tried to spend its way to recovery.",
+          "value": "d"
+        },
+        {
+          "label": "e — bubble that could end in a damaging and politically explosive crash.",
+          "value": "e"
+        },
+        {
+          "label": "f — bubble, lenders and mortgage brokers sometimes encouraged homeowners to borrow more based on inflated home values.",
+          "value": "f"
+        },
+        {
+          "label": "g — bubbles is that this time it is the developing world that is best positioned to weather the current storm.",
+          "value": "g"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "During the real estate ...",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — bubble, lenders and mortgage brokers sometimes encouraged homeowners to borrow more based on inflated home values."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "One striking difference between the current crisis and recent financial ...",
+          "kind": "choice",
+          "correctChoice": "g",
+          "displayAnswer": "g — bubbles is that this time it is the developing world that is best positioned to weather the current storm."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Students and factory workers were putting much of their savings into stocks, threatening to create a speculative ...",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — bubble that could end in a damaging and politically explosive crash."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The bursting of the housing ...",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — bubble also represents a period of lost wealth, even for people who keep their homes."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "No-proof loans fed the mortgage ...",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — bubble because buyers listed incomes much higher than what they really earned."
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "When Hong Kong's property ...",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — bubble burst, revenue was slashed and the government incurred a budget deficit of HK$32 billion."
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "Yubari continued building tourist sites even after the collapse of Japan's economic ...",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — bubble, as the nation tried to spend its way to recovery."
+        }
+      ]
+    },
+    {
+      "exerciseRef": "48.2",
+      "instruction": "Look at the expressions in B opposite. What are these things examples of?",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "the Financial Services Authority, responsible for seeing that UK bank finances are healthy: _____",
+          "kind": "word_bank",
+          "slots": [
+            "a regulator"
+          ],
+          "acceptedAnswers": [
+            "a regulator",
+            "regulator"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Standard and Poor, an organization that judges how likely it is that loans will or will not be repaid: _____",
+          "kind": "word_bank",
+          "slots": [
+            "a ratings agency"
+          ],
+          "acceptedAnswers": [
+            "a ratings agency",
+            "ratings agency"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "manufacturing, retail, etc. as opposed to financial services: _____",
+          "kind": "word_bank",
+          "slots": [
+            "the real economy"
+          ],
+          "acceptedAnswers": [
+            "the real economy",
+            "real economy"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "when banks are left to decide for themselves which activities are too risky to get involved in, rather than being told what to do by the government: _____",
+          "kind": "word_bank",
+          "slots": [
+            "light-touch regulation"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "when banks and companies borrow less: _____",
+          "kind": "word_bank",
+          "slots": [
+            "deleverage"
+          ]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "when a housebuyer stops repaying their mortgage: _____",
+          "kind": "word_bank",
+          "slots": [
+            "default"
+          ]
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "debts that lenders discover are never going to be repaid, having previously believed that they would be: _____",
+          "kind": "word_bank",
+          "slots": [
+            "toxic assets"
+          ]
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "when many companies go out of business, unemployment rises to 10 or 20 per cent, and the government doesn't really know what to do: _____",
+          "kind": "word_bank",
+          "slots": [
+            "full-blown economic crisis"
+          ],
+          "acceptedAnswers": [
+            "full-blown economic crisis",
+            "a full-blown economic crisis"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "48.3",
+      "instruction": "Complete the table with words from A, B and C opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Complete the missing noun and verb forms in the table.",
+          "kind": "table_fill",
+          "tableHeaders": [
+            "Noun",
+            "Verb"
+          ],
+          "tableRows": [
+            [
+              "crash",
+              "_____"
+            ],
+            [
+              "default",
+              "_____"
+            ],
+            [
+              "_____",
+              "deflate"
+            ],
+            [
+              "deleveraging",
+              "_____"
+            ],
+            [
+              "_____, _____",
+              "regulate"
+            ],
+            [
+              "rescue",
+              "_____"
+            ],
+            [
+              "_____",
+              "stimulate"
+            ]
+          ],
+          "slots": [
+            "crash",
+            "default",
+            "deflation",
+            "deleverage",
+            "regulation",
+            "regulator",
+            "rescue",
+            "stimulus"
+          ]
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "How did the credit crunch of 2007-9 affect your country?"
+  ],
+  "overToYouSampleAnswer": [
+    "In France, the credit crunch did not affect us too badly. There was a slowdown — economic growth declined for a while, but there was no actual recession. Declining demand for our products from Europe and the US was partly replaced by demand from Asia."
+  ]
+}

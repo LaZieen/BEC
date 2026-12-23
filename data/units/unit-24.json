@@ -1,0 +1,482 @@
+{
+  "unit": 24,
+  "category": "Marketing",
+  "title": "Customer satisfaction",
+  "bookTheoryPage": 56,
+  "bookExercisePage": 57,
+  "pdfPages": [
+    57,
+    58
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "The four Cs",
+      "paragraphs": [
+        "Susanna Chang, mobile phone marketing manager (see Unit 23), continues: 'The whole marketing effort can be looked at from the point of view of customers, rather than the company, with the four Cs:",
+        "• Customer solution — we aim to find a solution to a customer \"problem\" by offering the right combination of product(s) and service(s) to satisfy particular customer needs. For example, pay-as-you-go was a dream solution for parents worried about children running up big phone bills.",
+        "• Customer cost — the price paid by the customer for the product. It includes the \"price\" related to not buying another product of the same or another type. For example, someone who buys a sophisticated mobile may not then have the money to buy a laptop or tablet that they wanted.",
+        "• Convenience — distributing our products in the way that is most convenient for each type of customer. We have to decide, for instance, how many new shops to open and where they should be. We also have to think about the people who prefer to buy online.",
+        "• Communication with the customer — customers are informed about products through advertising, and so on, but the communication is two-way. Customers also communicate with us, for example through telephone helplines. This is a good way for us to find out more about what our customers want. We can then change or improve our offering, and get ideas for new offerings.",
+        "'Thinking of the marketing mix in these terms helps us maintain a true customer orientation or customer focus.'"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Customer expectations",
+      "paragraphs": [
+        "When customers get what they hoped for, their expectations are met and there is customer satisfaction. Products, sadly, often fall below expectations.",
+        "When expectations are exceeded — you get more than you expected — there may even be customer delight (see Unit 12), but this partly depends on how involved you are in the purchase. There is a difference in your degree of involvement when you buy different products. For example, there is low involvement when you buy something ordinary like petrol, and high involvement when you purchase something emotionally important such as a family holiday."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Customer dissatisfaction",
+      "paragraphs": [
+        "Research shows that 95 per cent of dissatisfied customers don't complain; they just change suppliers. Satisfied customers create new business by telling up to 12 other people. Dissatisfied ones will tell up to 20 people*. Word-of-mouth is a powerful form of advertising. Some say that encouraging customer loyalty or allegiance is important for profitability. They say that customer retention — keeping existing customers — is key. Getting repeat business is five times cheaper than finding new customers.",
+        "Customer defection must be reduced as much as possible of course, but a company can learn from lost customer analysis: analysing its mistakes by asking those who do leave why they defected. Services like mobile phone and broadcasting companies have to reduce churn — the percentage of customers who change suppliers or who stop using the service altogether each year. This is very costly; the companies would prefer, of course, to keep existing customers and add more in order to build their customer base."
+      ]
+    }
+  ],
+  "footnotes": [
+    "*Philip Kotler and Kevin Keller: Marketing Management, Pearson, 2008."
+  ],
+  "vocabulary": [
+    {
+      "id": "u24-v01",
+      "term": "churn",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The percentage of customers who change suppliers or who stop using the service altogether each year",
+      "context": "Services like mobile phone and broadcasting companies have to reduce churn — the percentage of customers who change suppliers or who stop using the service altogether each year."
+    },
+    {
+      "id": "u24-v02",
+      "term": "communication",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• Communication with the customer — customers are informed about products through advertising, and so on, but the communication is two-way."
+    },
+    {
+      "id": "u24-v03",
+      "term": "customer allegiance",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some say that encouraging customer loyalty or allegiance is important for profitability."
+    },
+    {
+      "id": "u24-v04",
+      "term": "customer delight",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "When expectations are exceeded — you get more than you expected — there may even be customer delight (see Unit 12), but this partly depends on how involved you are in the purchase."
+    },
+    {
+      "id": "u24-v05",
+      "term": "customer retention",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Keeping existing customers",
+      "context": "They say that customer retention — keeping existing customers — is key."
+    },
+    {
+      "id": "u24-v06",
+      "term": "customer satisfaction",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "When customers get what they hoped for, their expectations are met and there is customer satisfaction."
+    },
+    {
+      "id": "u24-v07",
+      "term": "customer solution",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• Customer solution — we aim to find a solution to a customer \"problem\" by offering the right combination of product(s) and service(s) to satisfy particular customer needs."
+    },
+    {
+      "id": "u24-v08",
+      "term": "customer dissatisfaction",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u24-v09",
+      "term": "defect (v)",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Customer defection must be reduced as much as possible of course, but a company can learn from lost customer analysis: analysing its mistakes by asking those who do leave why they defected."
+    },
+    {
+      "id": "u24-v10",
+      "term": "defend a market",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u24-v11",
+      "term": "expansion gap",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u24-v12",
+      "term": "fall below expectations",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Products, sadly, often fall below expectations."
+    },
+    {
+      "id": "u24-v13",
+      "term": "four Cs",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Susanna Chang, mobile phone marketing manager (see Unit 23), continues: 'The whole marketing effort can be looked at from the point of view of customers, rather than the company, with the four Cs:"
+    },
+    {
+      "id": "u24-v14",
+      "term": "involved",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "When expectations are exceeded — you get more than you expected — there may even be customer delight (see Unit 12), but this partly depends on how involved you are in the purchase."
+    },
+    {
+      "id": "u24-v15",
+      "term": "involvement",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "There is a difference in your degree of involvement when you buy different products."
+    },
+    {
+      "id": "u24-v16",
+      "term": "lost customer analysis",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Analysing its mistakes by asking those who do leave why they defected",
+      "context": "Customer defection must be reduced as much as possible of course, but a company can learn from lost customer analysis: analysing its mistakes by asking those who do leave why they defected."
+    },
+    {
+      "id": "u24-v17",
+      "term": "repeat business",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Five times cheaper than finding new customers",
+      "context": "Getting repeat business is five times cheaper than finding new customers."
+    },
+    {
+      "id": "u24-v18",
+      "term": "word-of-mouth",
+      "section": "C",
+      "inIndex": true,
+      "definition": "A powerful form of advertising",
+      "context": "Word-of-mouth is a powerful form of advertising."
+    },
+    {
+      "id": "u24-v20",
+      "term": "customer cost",
+      "section": "A",
+      "inIndex": false,
+      "definition": "The price paid by the customer for the product",
+      "context": "• Customer cost — the price paid by the customer for the product."
+    },
+    {
+      "id": "u24-v21",
+      "term": "convenience",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Distributing our products in the way that is most convenient for each type of customer",
+      "context": "• Convenience — distributing our products in the way that is most convenient for each type of customer."
+    },
+    {
+      "id": "u24-v22",
+      "term": "customer orientation",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "'Thinking of the marketing mix in these terms helps us maintain a true customer orientation or customer focus.'"
+    },
+    {
+      "id": "u24-v23",
+      "term": "customer focus",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "'Thinking of the marketing mix in these terms helps us maintain a true customer orientation or customer focus.'"
+    },
+    {
+      "id": "u24-v24",
+      "term": "expectations",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Met and there is customer satisfaction",
+      "context": "When customers get what they hoped for, their expectations are met and there is customer satisfaction."
+    },
+    {
+      "id": "u24-v25",
+      "term": "met",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "When customers get what they hoped for, their expectations are met and there is customer satisfaction."
+    },
+    {
+      "id": "u24-v28",
+      "term": "exceeded",
+      "section": "B",
+      "inIndex": false,
+      "definition": "You get more than you expected",
+      "context": "When expectations are exceeded — you get more than you expected — there may even be customer delight (see Unit 12), but this partly depends on how involved you are in the purchase."
+    },
+    {
+      "id": "u24-v30",
+      "term": "customer loyalty or allegiance",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Important for profitability",
+      "context": "Some say that encouraging customer loyalty or allegiance is important for profitability."
+    },
+    {
+      "id": "u24-v31",
+      "term": "customer defection",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Customer defection must be reduced as much as possible of course, but a company can learn from lost customer analysis: analysing its mistakes by asking those who do leave why they defected."
+    },
+    {
+      "id": "u24-v32",
+      "term": "defected",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Customer defection must be reduced as much as possible of course, but a company can learn from lost customer analysis: analysing its mistakes by asking those who do leave why they defected."
+    },
+    {
+      "id": "u24-v33",
+      "term": "customer base",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "This is very costly; the companies would prefer, of course, to keep existing customers and add more in order to build their customer base."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "24.1",
+      "instruction": "A new customer for Sky satellite television services is talking. Look at A opposite and find which 'C' he is referring to in each of the sentences.",
+      "lines": [
+        "1 I wanted the satellite dish to be installed at a time that suited me.",
+        "2 I had some questions about how to use the service, so I looked at the Sky website. It answered all my queries.",
+        "3 The cost is very reasonable considering all the channels you get.",
+        "4 I wanted a TV service with good reception. The ordinary TV signal in my area is very bad."
+      ],
+      "answerKey": [
+        "1 convenience",
+        "2 communication",
+        "3 customer cost",
+        "4 customer solution"
+      ]
+    },
+    {
+      "exerciseRef": "24.2",
+      "instruction": "Match the two parts of these sentences containing expressions from B and C opposite.",
+      "lines": [
+        "Stems:",
+        "1 The systematic analysis of customer claims constitutes an important source of information on customer",
+        "2 Dreze has researched customer",
+        "3 The company's acquisition of its rival led to customer",
+        "4 Maintaining customer",
+        "5 You can sometimes obtain customer",
+        "Options:",
+        "a loyalty programs for years and says the best programs allow customers to earn points outside the business but redeem them inside.",
+        "b satisfaction, or more likely, on customer dissatisfaction.",
+        "c delight by delivering more than you promise.",
+        "d defections, due to declines in service quality.",
+        "e allegiance results from continuing to provide excellent service, which dissuades your customers from wanting to go elsewhere."
+      ],
+      "answerKey": [
+        "1 b 2 a 3 d 4 e 5 c"
+      ]
+    },
+    {
+      "exerciseRef": "24.3",
+      "instruction": "Match the words and expressions in C opposite to the examples below.",
+      "lines": [
+        "1 A language school that ran courses for a company's employees — the company was so pleased with the result that it asked the school to run more courses. (4 expressions)",
+        "2 The people who use a particular supermarket chain, considered as a group.",
+        "3 A mobile phone company that grew quickly despite not advertising much — users just told their friends how good it was.",
+        "4 A train company with such bad services that 40 per cent of passengers stopped using its trains and took other forms of transport.",
+        "5 A newspaper website where half the subscribers left each year, but were replaced by new subscribers.",
+        "6 The same newspaper website's questionnaire to customers that left, asking them to give their reasons."
+      ],
+      "answerKey": [
+        "1 customer loyalty, customer allegiance, customer retention, repeat business",
+        "2 customer base",
+        "3 word-of-mouth",
+        "4 customer defection",
+        "5 churn",
+        "6 lost customer analysis"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "24.1",
+      "instruction": "A new customer for Sky satellite television services is talking. Look at A opposite and find which 'C' he is referring to in each of the sentences.",
+      "sharedChoices": [
+        { "label": "customer solution", "value": "customer solution" },
+        { "label": "customer cost", "value": "customer cost" },
+        { "label": "convenience", "value": "convenience" },
+        { "label": "communication", "value": "communication" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "I wanted the satellite dish to be installed at a time that suited me.",
+          "kind": "choice",
+          "correctChoice": "convenience",
+          "displayAnswer": "convenience"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "I had some questions about how to use the service, so I looked at the Sky website. It answered all my queries.",
+          "kind": "choice",
+          "correctChoice": "communication",
+          "displayAnswer": "communication"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The cost is very reasonable considering all the channels you get.",
+          "kind": "choice",
+          "correctChoice": "customer cost",
+          "displayAnswer": "customer cost"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "I wanted a TV service with good reception. The ordinary TV signal in my area is very bad.",
+          "kind": "choice",
+          "correctChoice": "customer solution",
+          "displayAnswer": "customer solution"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "24.2",
+      "instruction": "Match the two parts of these sentences containing expressions from B and C opposite.",
+      "sharedChoices": [
+        { "label": "a — loyalty programs for years and says the best programs allow customers to earn points outside the business but redeem them inside.", "value": "a" },
+        { "label": "b — satisfaction, or more likely, on customer dissatisfaction.", "value": "b" },
+        { "label": "c — delight by delivering more than you promise.", "value": "c" },
+        { "label": "d — defections, due to declines in service quality.", "value": "d" },
+        { "label": "e — allegiance results from continuing to provide excellent service, which dissuades your customers from wanting to go elsewhere.", "value": "e" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "The systematic analysis of customer claims constitutes an important source of information on customer ...",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — satisfaction, or more likely, on customer dissatisfaction."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Dreze has researched customer ...",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — loyalty programs for years and says the best programs allow customers to earn points outside the business but redeem them inside."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The company's acquisition of its rival led to customer ...",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — defections, due to declines in service quality."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Maintaining customer ...",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — allegiance results from continuing to provide excellent service, which dissuades your customers from wanting to go elsewhere."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "You can sometimes obtain customer ...",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — delight by delivering more than you promise."
+        }
+      ]
+    },
+    {
+      "exerciseRef": "24.3",
+      "instruction": "Match the words and expressions in C opposite to the examples below.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "A language school that ran courses for a company's employees — the company was so pleased with the result that it asked the school to run more courses. (4 expressions): _____, _____, _____, _____",
+          "kind": "word_bank",
+          "slots": ["customer loyalty", "customer allegiance", "customer retention", "repeat business"],
+          "swapOrderOk": true,
+          "displayAnswer": "customer loyalty, customer allegiance, customer retention, repeat business"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "The people who use a particular supermarket chain, considered as a group: _____",
+          "kind": "word_bank",
+          "slots": ["customer base"],
+          "displayAnswer": "customer base"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "A mobile phone company that grew quickly despite not advertising much — users just told their friends how good it was: _____",
+          "kind": "word_bank",
+          "slots": ["word-of-mouth"],
+          "displayAnswer": "word-of-mouth"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "A train company with such bad services that 40 per cent of passengers stopped using its trains and took other forms of transport: _____",
+          "kind": "word_bank",
+          "slots": ["customer defection"],
+          "displayAnswer": "customer defection"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "A newspaper website where half the subscribers left each year, but were replaced by new subscribers: _____",
+          "kind": "word_bank",
+          "slots": ["churn"],
+          "displayAnswer": "churn"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "The same newspaper website's questionnaire to customers that left, asking them to give their reasons: _____",
+          "kind": "word_bank",
+          "slots": ["lost customer analysis"],
+          "displayAnswer": "lost customer analysis"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Think about coffee shops, clothes shops, supermarkets, airlines, or the make of car that you drive, or would like to drive. Are you / Would you be a loyal customer? How is your loyalty rewarded?"
+  ],
+  "overToYouSampleAnswer": [
+    "I try to use my country's national airline when I fly. They have what they call a Superloyalty card, based on air miles, which gives me a number of advantages. The most important one is free flights, of course. Others include getting priority when I check in, a free lounge..."
+  ]
+}

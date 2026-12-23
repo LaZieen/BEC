@@ -1,0 +1,544 @@
+{
+  "unit": 50,
+  "category": "Corporate Responsibility",
+  "title": "Social reporting",
+  "bookTheoryPage": 108,
+  "bookExercisePage": 109,
+  "pdfPages": [
+    109,
+    110
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Social reporting",
+      "paragraphs": [
+        "In recent years, businesses have been increasingly aware of the importance of social and environmental issues for their reputation. There has been a trend towards commissioning social audits relating to their social performance — these audits evaluate the effect of their behaviour in relation to their employees and to society as a whole. A new dimension in this is companies' attitudes to the now urgent issue of climate change.",
+        "Social audits are part of social reporting — when a company regularly gives information about the social impact of its activities — and supporters say that it is as important as financial reporting. They say that it provides important information for all of a company's stakeholders. This is part of the wider picture of stakeholder theory — the idea that companies have responsibilities not only to employees, customers and shareholders, but to all members of society affected by their activities.",
+        "Critics say that a social audit may just be a public relations exercise, with no real benefits."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Word combinations with 'social'",
+      "paragraphs": [
+        "Here are some frequent word combinations with 'social':",
+        "• social issues — areas of concern, such as unemployment, poverty, etc.",
+        "• social justice — the idea that people should be treated fairly and equitably",
+        "• social programmes — actions by a government to reduce poverty, unemployment, etc.",
+        "• social responsibility — when companies are concerned about the consequences of their activities on the community as a whole",
+        "• social welfare — when work conditions are good and people are happy"
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Labour standards",
+      "paragraphs": [
+        "Companies are also increasingly aware of the importance of their suppliers' reputation. For example, a lot of clothing manufacturing is done by suppliers in developing countries. Companies in this industry are particularly open to criticisms about labour exploitation. Some employ sweatshop labour — underpaid people with terrible working conditions. Another aspect of this is lack of worker representation, for example in workplaces where trade unions (see Unit 5) are banned.",
+        "But many point to progress by leading companies in this area in improving labour standards — for example, ensuring that their suppliers are paying their workers fairly, that they have a good health and safety record, with low levels of illness and accidents, and so on. Companies and their suppliers also do not use child labour — they ensure that workers are above the legal minimum age. They know that, increasingly, they have to be seen to be socially responsible. However, critics say that companies with lower profiles may not be observing these standards."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u50-v01",
+      "term": "child labour",
+      "section": "C",
+      "inIndex": true,
+      "definition": "They ensure that workers are above the legal minimum age",
+      "context": "Companies and their suppliers also do not use child labour — they ensure that workers are above the legal minimum age."
+    },
+    {
+      "id": "u50-v02",
+      "term": "climate change",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "A new dimension in this is companies' attitudes to the now urgent issue of climate change."
+    },
+    {
+      "id": "u50-v03",
+      "term": "ethically managed company",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u50-v04",
+      "term": "health and safety record",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "But many point to progress by leading companies in this area in improving labour standards — for example, ensuring that their suppliers are paying their workers fairly, that they have a good health and safety record, with low levels of illness and accidents, and so on."
+    },
+    {
+      "id": "u50-v05",
+      "term": "impact on society",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u50-v06",
+      "term": "labour exploitation",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies in this industry are particularly open to criticisms about labour exploitation."
+    },
+    {
+      "id": "u50-v07",
+      "term": "labour standards",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "But many point to progress by leading companies in this area in improving labour standards — for example, ensuring that their suppliers are paying their workers fairly, that they have a good health and safety record, with low levels of illness and accidents, and so on."
+    },
+    {
+      "id": "u50-v08",
+      "term": "policy & strategy",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u50-v09",
+      "term": "public relations exercise",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Critics say that a social audit may just be a public relations exercise, with no real benefits."
+    },
+    {
+      "id": "u50-v10",
+      "term": "social audit",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Critics say that a social audit may just be a public relations exercise, with no real benefits."
+    },
+    {
+      "id": "u50-v11",
+      "term": "social issues",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Areas of concern, such as unemployment, poverty, etc.",
+      "context": "• social issues — areas of concern, such as unemployment, poverty, etc."
+    },
+    {
+      "id": "u50-v12",
+      "term": "social justice",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The idea that people should be treated fairly and equitably",
+      "context": "• social justice — the idea that people should be treated fairly and equitably"
+    },
+    {
+      "id": "u50-v13",
+      "term": "social performance",
+      "section": "A",
+      "inIndex": true,
+      "definition": "These audits evaluate the effect of their behaviour in relation to their employees and to society as a whole",
+      "context": "There has been a trend towards commissioning social audits relating to their social performance — these audits evaluate the effect of their behaviour in relation to their employees and to society as a whole."
+    },
+    {
+      "id": "u50-v14",
+      "term": "social programme",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Actions by a government to reduce poverty, unemployment, etc.",
+      "context": "• social programmes — actions by a government to reduce poverty, unemployment, etc."
+    },
+    {
+      "id": "u50-v15",
+      "term": "social reporting",
+      "section": "A",
+      "inIndex": true,
+      "definition": "When a company regularly gives information about the social impact of its activities",
+      "context": "Social audits are part of social reporting — when a company regularly gives information about the social impact of its activities — and supporters say that it is as important as financial reporting."
+    },
+    {
+      "id": "u50-v16",
+      "term": "social responsibility",
+      "section": "B",
+      "inIndex": true,
+      "definition": "When companies are concerned about the consequences of their activities on the community as a whole",
+      "context": "• social responsibility — when companies are concerned about the consequences of their activities on the community as a whole"
+    },
+    {
+      "id": "u50-v17",
+      "term": "social welfare",
+      "section": "B",
+      "inIndex": true,
+      "definition": "When work conditions are good and people are happy",
+      "context": "• social welfare — when work conditions are good and people are happy"
+    },
+    {
+      "id": "u50-v18",
+      "term": "socially responsible",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "They know that, increasingly, they have to be seen to be socially responsible."
+    },
+    {
+      "id": "u50-v19",
+      "term": "stakeholder",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is part of the wider picture of stakeholder theory — the idea that companies have responsibilities not only to employees, customers and shareholders, but to all members of society affected by their activities."
+    },
+    {
+      "id": "u50-v20",
+      "term": "stakeholder theory",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is part of the wider picture of stakeholder theory — the idea that companies have responsibilities not only to employees, customers and shareholders, but to all members of society affected by their activities."
+    },
+    {
+      "id": "u50-v21",
+      "term": "sweatshop labour",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Underpaid people with terrible working conditions",
+      "context": "Some employ sweatshop labour — underpaid people with terrible working conditions."
+    },
+    {
+      "id": "u50-v22",
+      "term": "trade union",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Another aspect of this is lack of worker representation, for example in workplaces where trade unions (see Unit 5) are banned."
+    },
+    {
+      "id": "u50-v23",
+      "term": "worker representation",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Another aspect of this is lack of worker representation, for example in workplaces where trade unions (see Unit 5) are banned."
+    },
+    {
+      "id": "u50-v24",
+      "term": "working conditions",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some employ sweatshop labour — underpaid people with terrible working conditions."
+    },
+    {
+      "id": "u50-v25",
+      "term": "social audits",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "There has been a trend towards commissioning social audits relating to their social performance — these audits evaluate the effect of their behaviour in relation to their employees and to society as a whole."
+    },
+    {
+      "id": "u50-v26",
+      "term": "stakeholders",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "They say that it provides important information for all of a company's stakeholders."
+    },
+    {
+      "id": "u50-v30",
+      "term": "issues",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "In recent years, businesses have been increasingly aware of the importance of social and environmental issues for their reputation."
+    },
+    {
+      "id": "u50-v31",
+      "term": "justice",
+      "section": "B",
+      "inIndex": false,
+      "definition": "the idea that people should be treated fairly and equitably",
+      "context": "• social justice — the idea that people should be treated fairly and equitably"
+    },
+    {
+      "id": "u50-v32",
+      "term": "social",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "In recent years, businesses have been increasingly aware of the importance of social and environmental issues for their reputation."
+    },
+    {
+      "id": "u50-v33",
+      "term": "programmes",
+      "section": "B",
+      "inIndex": false,
+      "definition": "actions by a government to reduce poverty, unemployment, etc.",
+      "context": "• social programmes — actions by a government to reduce poverty, unemployment, etc."
+    },
+    {
+      "id": "u50-v34",
+      "term": "responsibility",
+      "section": "B",
+      "inIndex": false,
+      "definition": "when companies are concerned about the consequences of their activities on the community as a whole",
+      "context": "• social responsibility — when companies are concerned about the consequences of their activities on the community as a whole"
+    },
+    {
+      "id": "u50-v35",
+      "term": "welfare",
+      "section": "B",
+      "inIndex": false,
+      "definition": "when work conditions are good and people are happy",
+      "context": "• social welfare — when work conditions are good and people are happy"
+    },
+    {
+      "id": "u50-v36",
+      "term": "sweatshop",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Some employ sweatshop labour — underpaid people with terrible working conditions."
+    },
+    {
+      "id": "u50-v37",
+      "term": "labour",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Companies in this industry are particularly open to criticisms about labour exploitation."
+    },
+    {
+      "id": "u50-v38",
+      "term": "trade unions",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Another aspect of this is lack of worker representation, for example in workplaces where trade unions (see Unit 5) are banned."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "50.1",
+      "instruction": "Complete these extracts with expressions from A opposite.",
+      "lines": [
+        "1 The management has to be aware of its wider responsibilities to the community, not just employees and shareholders, when presenting new proposals. This is sometimes called _____.",
+        "2 There is a risk that companies in industries that are more renowned for polluting and exploiting than caring and sharing could adopt _____ and use it to highlight their more ethical activities, purely as a _____.",
+        "3 The investment fund Jupiter says it will operate a 'best in class' approach, allowing investment in any UK company that has a good record of _____ within its peer group.",
+        "4 Auditors should also be required to report to a wider interest group than just the shareholders. These _____ could include bankers, customers and suppliers, potential shareholders, employees and even government departments.",
+        "5 A group of experts looking at how company law operates is already considering whether companies should be forced to publish annual _____, giving details of their social and environmental policies."
+      ],
+      "answerKey": [
+        "1 stakeholder theory",
+        "2 social reporting, public relations exercise",
+        "3 social performance",
+        "4 stakeholders",
+        "5 social audits"
+      ]
+    },
+    {
+      "exerciseRef": "50.2",
+      "instruction": "Complete these sentences with expressions from B opposite.",
+      "lines": [
+        "1 The Social Venture Network applies capital to enterprises that reduce poverty and advance social _____.",
+        "2 Organizations have benefited by adopting strategic approaches to environmental and social _____.",
+        "3 Different individual self-interests can have a negative effect on corporate profits and hence reduce overall social _____.",
+        "4 The federal government is facing a harder time obtaining resources to fund social _____.",
+        "5 Toyota is seen by many as the automaker most successful in creating an image of environmental sensitivity and social _____."
+      ],
+      "answerKey": [
+        "1 justice/welfare",
+        "2 issues",
+        "3 welfare",
+        "4 programmes/programs",
+        "5 responsibility"
+      ]
+    },
+    {
+      "exerciseRef": "50.3",
+      "instruction": "Match these expressions from C opposite with the newspaper headlines.",
+      "lines": [
+        "Options:",
+        "a worker representation",
+        "b child labour",
+        "c health and safety record",
+        "d sweatshop labour",
+        "1 Underage children found working in clothing factory",
+        "2 PLANT'S UNION REPRESENTATIVES SACKED",
+        "3 Workers get 25 US cents an hour for a 12-hour day in grim conditions",
+        "4 Factory accidents '30 per cent above national average'"
+      ],
+      "answerKey": [
+        "1 b 2 a 3 d 4 c"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "50.1",
+      "instruction": "Complete these extracts with expressions from A opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "The management has to be aware of its wider responsibilities to the community, not just employees and shareholders, when presenting new proposals. This is sometimes called _____.",
+          "kind": "word_bank",
+          "slots": [
+            "stakeholder theory"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "There is a risk that companies in industries that are more renowned for polluting and exploiting than caring and sharing could adopt _____ and use it to highlight their more ethical activities, purely as a _____.",
+          "kind": "word_bank",
+          "slots": [
+            "social reporting",
+            "public relations exercise"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The investment fund Jupiter says it will operate a 'best in class' approach, allowing investment in any UK company that has a good record of _____ within its peer group.",
+          "kind": "word_bank",
+          "slots": [
+            "social performance"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Auditors should also be required to report to a wider interest group than just the shareholders. These _____ could include bankers, customers and suppliers, potential shareholders, employees and even government departments.",
+          "kind": "word_bank",
+          "slots": [
+            "stakeholders"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "A group of experts looking at how company law operates is already considering whether companies should be forced to publish annual _____, giving details of their social and environmental policies.",
+          "kind": "word_bank",
+          "slots": [
+            "social audits"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "50.2",
+      "instruction": "Complete these sentences with expressions from B opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "The Social Venture Network applies capital to enterprises that reduce poverty and advance social _____.",
+          "kind": "word_bank",
+          "slots": [
+            "justice"
+          ],
+          "displayAnswer": "justice / welfare",
+          "acceptedAnswers": [
+            "justice",
+            "welfare"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Organizations have benefited by adopting strategic approaches to environmental and social _____.",
+          "kind": "word_bank",
+          "slots": [
+            "issues"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Different individual self-interests can have a negative effect on corporate profits and hence reduce overall social _____.",
+          "kind": "word_bank",
+          "slots": [
+            "welfare"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The federal government is facing a harder time obtaining resources to fund social _____.",
+          "kind": "word_bank",
+          "slots": [
+            "programmes"
+          ],
+          "displayAnswer": "programmes / programs",
+          "acceptedAnswers": [
+            "programmes",
+            "programs"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Toyota is seen by many as the automaker most successful in creating an image of environmental sensitivity and social _____.",
+          "kind": "word_bank",
+          "slots": [
+            "responsibility"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "50.3",
+      "instruction": "Match these expressions from C opposite with the newspaper headlines.",
+      "sharedChoices": [
+        {
+          "label": "a — worker representation",
+          "value": "a"
+        },
+        {
+          "label": "b — child labour",
+          "value": "b"
+        },
+        {
+          "label": "c — health and safety record",
+          "value": "c"
+        },
+        {
+          "label": "d — sweatshop labour",
+          "value": "d"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Underage children found working in clothing factory",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — child labour"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "PLANT'S UNION REPRESENTATIVES SACKED",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — worker representation"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Workers get 25 US cents an hour for a 12-hour day in grim conditions",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — sweatshop labour"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Factory accidents '30 per cent above national average'",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — health and safety record"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Find out about social responsibility issues in a company that you are interested in."
+  ],
+  "overToYouSampleAnswer": [
+    "In the tea plantations of southern India, employers have from the beginning invested in the social welfare of their employees by building worker accommodation, schools, etc. and ensuring that working conditions are good."
+  ]
+}

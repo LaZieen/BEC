@@ -1,0 +1,328 @@
+{
+  "unit": 15,
+  "category": "Quality",
+  "title": "Striving for perfection",
+  "bookTheoryPage": 38,
+  "bookExercisePage": 39,
+  "pdfPages": [
+    39,
+    40
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Benchmarking and best practice",
+      "paragraphs": [
+        "Benchmarking is when a firm finds out which company performs a particular task best and models its performance on this best practice — ways of doing things that have produced the best results elsewhere and can be adapted to a new situation. Companies talk about carrying out a benchmarking exercise. To do this, they benchmark themselves against other companies.",
+        "Large companies can measure the performance of different departments in relation to each other in an internal benchmarking exercise.",
+        "Competitive benchmarking involves looking outside the company at how other companies in the same industry do things.",
+        "Functional benchmarking looks at how the same function such as manufacturing or personnel recruitment is done by non-competitors. Companies can learn a lot from firms who are not their direct competitors. For example, a train company can learn how to clean its trains in a better way by looking at how an airline organizes the cleaning of its planes.",
+        "One way of seeing how a competitor's product is made is by reverse engineering — taking the product apart to see how it is made. The same principle can also be applied to services. This technique can also be used in benchmarking.",
+        "Note: Best practice is usually uncountable, but you can also talk about the best practices in a particular area."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Six Sigma quality",
+      "paragraphs": [
+        "Quality can be measured in terms of the number of defects per million parts, operations, etc. For example, with 45,000 defects per million parts, this is Two Sigma quality. With this level of quality, the chances of a manufactured product such as a mobile phone being defective are quite high.",
+        "Motorola was the first company to aim for Six Sigma quality. In manufacturing, Six Sigma quality is when there is less than one defect in 300,000 components. Motorola saved $15 billion over an 11-year period with Six Sigma.",
+        "This idea can also be applied in areas outside manufacturing. In invoicing, for example, it means fewer than three or four mistakes per million transactions.",
+        "Six Sigma quality has been taken up by several other companies.",
+        "And the ultimate goal is zero defects — no defects at all."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u15-v01",
+      "term": "benchmark (someone) against",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u15-v02",
+      "term": "benchmarking",
+      "section": "A",
+      "inIndex": true,
+      "definition": "When a firm finds out which company performs a particular task best and models its performance on this best practice",
+      "context": "Benchmarking is when a firm finds out which company performs a particular task best and models its performance on this best practice — ways of doing things that have produced the best results elsewhere and can be adapted to a new situation."
+    },
+    {
+      "id": "u15-v03",
+      "term": "benchmarking exercise",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies talk about carrying out a benchmarking exercise. To do this, they benchmark themselves against other companies."
+    },
+    {
+      "id": "u15-v04",
+      "term": "best practice",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Usually uncountable, but you can also talk about the best practices in a particular area",
+      "context": "Note: Best practice is usually uncountable, but you can also talk about the best practices in a particular area."
+    },
+    {
+      "id": "u15-v05",
+      "term": "competitive benchmarking",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Competitive benchmarking involves looking outside the company at how other companies in the same industry do things."
+    },
+    {
+      "id": "u15-v06",
+      "term": "defects per million",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Quality can be measured in terms of the number of defects per million parts, operations, etc."
+    },
+    {
+      "id": "u15-v07",
+      "term": "functional benchmarking",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Functional benchmarking looks at how the same function such as manufacturing or personnel recruitment is done by non-competitors."
+    },
+    {
+      "id": "u15-v08",
+      "term": "internal benchmarking",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Large companies can measure the performance of different departments in relation to each other in an internal benchmarking exercise."
+    },
+    {
+      "id": "u15-v09",
+      "term": "meet expectations",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u15-v10",
+      "term": "performance",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Benchmarking is when a firm finds out which company performs a particular task best and models its performance on this best practice — ways of doing things that have produced the best results elsewhere and can be adapted to a new situation."
+    },
+    {
+      "id": "u15-v11",
+      "term": "reverse engineering",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Taking the product apart to see how it is made",
+      "context": "One way of seeing how a competitor's product is made is by reverse engineering — taking the product apart to see how it is made."
+    },
+    {
+      "id": "u15-v12",
+      "term": "Six Sigma quality",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Motorola was the first company to aim for Six Sigma quality."
+    },
+    {
+      "id": "u15-v13",
+      "term": "statistical technique",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u15-v14",
+      "term": "Two Sigma quality",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "For example, with 45,000 defects per million parts, this is Two Sigma quality."
+    },
+    {
+      "id": "u15-v15",
+      "term": "zero defects",
+      "section": "B",
+      "inIndex": true,
+      "definition": "No defects at all",
+      "context": "And the ultimate goal is zero defects — no defects at all."
+    },
+    {
+      "id": "u15-v17",
+      "term": "benchmark themselves against",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "To do this, they benchmark themselves against other companies."
+    },
+    {
+      "id": "u15-v18",
+      "term": "the best practices",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: Best practice is usually uncountable, but you can also talk about the best practices in a particular area."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "15.1",
+      "instruction": "Complete the sentences with appropriate forms of expressions from A opposite.",
+      "lines": [
+        "1 The manufacturers' association wants to help companies improve manufacturing _____, so it's offering a new service designed to help companies _____ themselves against the best in their industries.",
+        "2 Engineers made replacement parts for the cars by copying the shape and dimensions of the original parts, a process known as _____.",
+        "3 Internal _____ looks for internal _____ and tries to establish them throughout the organization.",
+        "4 We use _____ to evaluate the effectiveness of our website against those of our competitors.",
+        "5 Look outside your industry! _____ can teach you a lot — as the firms you are asking for advice are not your competitors, they may be more willing to help."
+      ],
+      "answerKey": [
+        "1 performance, benchmark",
+        "2 reverse engineering",
+        "3 benchmarking, best practices",
+        "4 competitive benchmarking",
+        "5 Functional benchmarking"
+      ]
+    },
+    {
+      "exerciseRef": "15.2",
+      "instruction": "Look at B opposite. Then read this article and answer the questions.",
+      "lines": [
+        "Globalization and instant access to information, products and services continue to change the way our customers conduct business. Today's competitive environment leaves no room for error. We must delight our customers and relentlessly look for new ways to exceed their expectations. This is why Six Sigma quality has become a part of our culture.",
+        "What is Six Sigma? First, what it is not. It is not a secret society, a slogan or a cliché. Six Sigma is a highly disciplined process that helps us focus on developing and delivering near-perfect products and services.",
+        "Why 'Sigma'? The word is a statistical term that measures how far a given process deviates from perfection. The central idea behind Six Sigma is that if you can measure how many 'defects' you have in a process, you can systematically figure out how to eliminate them and get as close to 'zero defects' as possible. To achieve Six Sigma quality, a process must produce no more than 3.4 defects per million opportunities. An 'opportunity' is defined as a chance for non-conformance, or not meeting the required specifications. This means we need to be nearly flawless in executing our key processes.",
+        "KEY CONCEPTS OF SIX SIGMA",
+        "At its core, Six Sigma revolves around a few key concepts:",
+        "• Critical to quality: Attributes — characteristics — most important to the customer",
+        "• Defect: Failing to deliver what the customer wants",
+        "• Process capability: What your process can deliver",
+        "• Variation: What the customer sees and feels",
+        "• Stable operations: Ensuring consistent, predictable processes to improve what the customer sees and feels",
+        "• Design for Six Sigma: Designing to meet manufacturing capability",
+        "1 What is the central idea behind Six Sigma?",
+        "2 What is an 'opportunity' in this context?",
+        "3 What word is used to describe something without faults?",
+        "4 How is 'defect' defined here?",
+        "5 What word is used to describe something without unwanted variations?",
+        "6 What word is used to describe something where you know what you're going to get?"
+      ],
+      "answerKey": [
+        "(sample answers)",
+        "1 If you can measure how many defects you have in a process, you can systematically figure out how to eliminate them and get as close to zero defects as possible.",
+        "2 A chance for non-conformance, i.e. not conforming to the quality criteria.",
+        "3 flawless",
+        "4 Failing to deliver what the customer wants.",
+        "5 consistent",
+        "6 predictable"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "15.1",
+      "instruction": "Complete the sentences with appropriate forms of expressions from A opposite.",
+      "distractorPool": [
+        "benchmarking exercise",
+        "internal benchmarking"
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "The manufacturers' association wants to help companies improve manufacturing _____, so it's offering a new service designed to help companies _____ themselves against the best in their industries.",
+          "kind": "word_bank",
+          "slots": [
+            "performance",
+            "benchmark"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Engineers made replacement parts for the cars by copying the shape and dimensions of the original parts, a process known as _____.",
+          "kind": "word_bank",
+          "slots": [
+            "reverse engineering"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Internal _____ looks for internal _____ and tries to establish them throughout the organization.",
+          "kind": "word_bank",
+          "slots": [
+            "benchmarking",
+            "best practices"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "We use _____ to evaluate the effectiveness of our website against those of our competitors.",
+          "kind": "word_bank",
+          "slots": [
+            "competitive benchmarking"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Look outside your industry! _____ can teach you a lot — as the firms you are asking for advice are not your competitors, they may be more willing to help.",
+          "kind": "word_bank",
+          "slots": [
+            "Functional benchmarking"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "15.2",
+      "instruction": "Look at B opposite. Then read this article and answer the questions.",
+      "contextPassage": "Globalization and instant access to information, products and services continue to change the way our customers conduct business. Today's competitive environment leaves no room for error. We must delight our customers and relentlessly look for new ways to exceed their expectations. This is why Six Sigma quality has become a part of our culture.\n\nWhat is Six Sigma? First, what it is not. It is not a secret society, a slogan or a cliché. Six Sigma is a highly disciplined process that helps us focus on developing and delivering near-perfect products and services.\n\nWhy 'Sigma'? The word is a statistical term that measures how far a given process deviates from perfection. The central idea behind Six Sigma is that if you can measure how many 'defects' you have in a process, you can systematically figure out how to eliminate them and get as close to 'zero defects' as possible. To achieve Six Sigma quality, a process must produce no more than 3.4 defects per million opportunities. An 'opportunity' is defined as a chance for non-conformance, or not meeting the required specifications. This means we need to be nearly flawless in executing our key processes.\n\nKEY CONCEPTS OF SIX SIGMA\nAt its core, Six Sigma revolves around a few key concepts:\n• Critical to quality: Attributes — characteristics — most important to the customer\n• Defect: Failing to deliver what the customer wants\n• Process capability: What your process can deliver\n• Variation: What the customer sees and feels\n• Stable operations: Ensuring consistent, predictable processes to improve what the customer sees and feels\n• Design for Six Sigma: Designing to meet manufacturing capability",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "What is the central idea behind Six Sigma?",
+          "kind": "self_check",
+          "displayAnswer": "If you can measure how many defects you have in a process, you can systematically figure out how to eliminate them and get as close to zero defects as possible."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "What is an 'opportunity' in this context?",
+          "kind": "self_check",
+          "displayAnswer": "A chance for non-conformance, i.e. not conforming to the quality criteria / not meeting the required specifications."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "What word is used to describe something without faults?",
+          "kind": "self_check",
+          "displayAnswer": "flawless"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "How is 'defect' defined here?",
+          "kind": "self_check",
+          "displayAnswer": "Failing to deliver what the customer wants."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "What word is used to describe something without unwanted variations?",
+          "kind": "self_check",
+          "displayAnswer": "consistent"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "What word is used to describe something where you know what you're going to get?",
+          "kind": "self_check",
+          "displayAnswer": "predictable"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Think about your company or one you would like to work for. Then think about one of its competitors. Is it useful to know how effective they are in different areas?"
+  ],
+  "overToYouSampleAnswer": []
+}

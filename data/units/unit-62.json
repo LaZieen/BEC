@@ -1,0 +1,495 @@
+{
+  "unit": 62,
+  "category": "Intercultural Issues",
+  "title": "Intercultural networking",
+  "bookTheoryPage": 132,
+  "bookExercisePage": 133,
+  "pdfPages": [
+    133,
+    134
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "The right attitude",
+      "paragraphs": [
+        "After six months on the design team in Germany, Carlos started to look for work elsewhere. He did this by networking — meeting people from the same profession at conferences and other events, including special networking events designed for this purpose. He found some tips for events like this, designed with a UK audience in mind.",
+        "a Be visible, proactive and friendly",
+        "b Not sure what to talk about?",
+        "c Create a dialogue",
+        "d Manage the business cards",
+        "e Follow up with people",
+        "f Be a resource",
+        "g Be adaptable",
+        "h Have fun!",
+        "Note: dialog: AmE only; dialogue: BrE and AmE."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Good etiquette",
+      "paragraphs": [
+        "Now look at some of the notes that Carlos made about the above tips in an international context.",
+        "• Proximity (see Unit 60), eye contact, etc. — stand a reasonable distance from people, but not too far, and look them in the eye for about half the time.",
+        "• Communicate appropriately, at the right time, etc. — don't talk too much, and don't digress or get off the point.",
+        "• Deference (see Unit 60) / Forms of address — show the right degree of respect and don't be over-familiar.",
+        "• Be careful with humour — probably best not to try to tell jokes at all.",
+        "• Avoid difficult, controversial and sensitive subjects, e.g. politics and religion.",
+        "• Treat business cards with respect (see C below)."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Business cards",
+      "paragraphs": [
+        "In many English-speaking countries, business cards are treated rather casually. But in Asia, they are important. When someone hands over their card, take it with both hands, look at it carefully and treat it with care and respect. Feel free to ask questions (within reason, of course) about the information on it — it's good to show interest in this way, and it will help you to understand the organization that the person works for. Do not write or make notes on it. Store it in a specific place. Hand over your card in return, also with both hands; ensure that you always have a supply with you."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u62-v01",
+      "term": "adaptable",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "g Be adaptable"
+    },
+    {
+      "id": "u62-v02",
+      "term": "deference",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• Deference (see Unit 60) / Forms of address — show the right degree of respect and don't be over-familiar."
+    },
+    {
+      "id": "u62-v03",
+      "term": "hand over",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Hand over your card in return, also with both hands; ensure that you always have a supply with you."
+    },
+    {
+      "id": "u62-v04",
+      "term": "networking",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Meeting people from the same profession at conferences and other events, including special networking events designed for this purpose.",
+      "context": "He did this by networking — meeting people from the same profession at conferences and other events, including special networking events designed for this purpose."
+    },
+    {
+      "id": "u62-v05",
+      "term": "proximity",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• Proximity (see Unit 60), eye contact, etc. — stand a reasonable distance from people, but not too far, and look them in the eye for about half the time."
+    },
+    {
+      "id": "u62-v06",
+      "term": "resource",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "f Be a resource"
+    },
+    {
+      "id": "u62-v07",
+      "term": "visible",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "a Be visible, proactive and friendly"
+    },
+    {
+      "id": "u62-v08",
+      "term": "networking events",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "He did this by networking — meeting people from the same profession at conferences and other events, including special networking events designed for this purpose."
+    },
+    {
+      "id": "u62-v09",
+      "term": "Be visible, proactive and friendly",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "a Be visible, proactive and friendly"
+    },
+    {
+      "id": "u62-v10",
+      "term": "Not sure what to talk about?",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "b Not sure what to talk about?"
+    },
+    {
+      "id": "u62-v11",
+      "term": "Create a dialogue",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "c Create a dialogue"
+    },
+    {
+      "id": "u62-v12",
+      "term": "Manage the business cards",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "d Manage the business cards"
+    },
+    {
+      "id": "u62-v13",
+      "term": "Follow up with people",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "e Follow up with people"
+    },
+    {
+      "id": "u62-v14",
+      "term": "Be a resource",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "f Be a resource"
+    },
+    {
+      "id": "u62-v15",
+      "term": "Be adaptable",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "g Be adaptable"
+    },
+    {
+      "id": "u62-v16",
+      "term": "Have fun!",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "h Have fun!"
+    },
+    {
+      "id": "u62-v17",
+      "term": "dialog",
+      "section": "A",
+      "inIndex": false,
+      "definition": "AmE only (dialogue is used in both BrE and AmE).",
+      "context": "Note: dialog: AmE only; dialogue: BrE and AmE."
+    },
+    {
+      "id": "u62-v18",
+      "term": "hands over",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "When someone hands over their card, take it with both hands, look at it carefully and treat it with care and respect."
+    },
+    {
+      "id": "u62-v19",
+      "term": "take it with both hands, look at it carefully",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "When someone hands over their card, take it with both hands, look at it carefully and treat it with care and respect."
+    },
+    {
+      "id": "u62-v20",
+      "term": "treat it",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "When someone hands over their card, take it with both hands, look at it carefully and treat it with care and respect."
+    },
+    {
+      "id": "u62-v21",
+      "term": "with care and respect",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "When someone hands over their card, take it with both hands, look at it carefully and treat it with care and respect."
+    },
+    {
+      "id": "u62-v22",
+      "term": "ask questions",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Feel free to ask questions (within reason, of course) about the information on it — it's good to show interest in this way, and it will help you to understand the organization that the person works for."
+    },
+    {
+      "id": "u62-v23",
+      "term": "show interest",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Feel free to ask questions (within reason, of course) about the information on it — it's good to show interest in this way, and it will help you to understand the organization that the person works for."
+    },
+    {
+      "id": "u62-v24",
+      "term": "Do not write or make notes",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Do not write or make notes on it."
+    },
+    {
+      "id": "u62-v25",
+      "term": "Store it",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Store it in a specific place."
+    },
+    {
+      "id": "u62-v26",
+      "term": "have a supply with you",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Hand over your card in return, also with both hands; ensure that you always have a supply with you."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "62.1",
+      "instruction": "Match these items of advice (1–8) with the points (a–h) in A opposite.",
+      "lines": [
+        "1 Think about questions such as: 'What makes you interested in ... ?', 'What are you hoping to get out of the meeting?' or 'Do you know any of the other people here?'",
+        "2 Not everyone is a natural networker, but we can all learn how to make more meaningful connections. Set a goal before each event that will keep you focused and interested, like meeting three new people and learning one interesting thing. And above all, enjoy yourself!",
+        "3 Try different ways of staying in touch with the person (phone, email, postcard, lunch, etc.). Make sure that you have something specific to say, based on what you know about them.",
+        "4 Make the first move, in a friendly way. Expect to like people and to enjoy the event. If not, people will sense it and will not connect with you!",
+        "5 Keep your business cards in one pocket and the cards you collect in another pocket. Develop a system for keeping track of the people you want to follow up with (you can carry a pen to make a quick note on the card, or just tear the corner).",
+        "6 Find out what other people value or need most. Put people in your network in touch with each other. This creates a much stronger positive impression than trying to 'sell' yourself. Offer to email an article or resource you have that may be helpful for them.",
+        "7 Don't lecture. Make the goal in your conversations to connect rather than impress. Ask questions and find out more about the other person. Remember, you need at least six encounters before they remember you. Ask permission to stay in touch in a concrete way; suggest a time to call or send an email.",
+        "8 Find out the other person's communication or thinking style and adapt your own message to it. If the person likes facts, don't talk too much about abstract ideas; give them facts and figures."
+      ],
+      "answerKey": [
+        "1 b 2 h 3 e 4 a",
+        "5 d 6 f 7 c 8 g"
+      ]
+    },
+    {
+      "exerciseRef": "62.2",
+      "instruction": "Carlos spoke to an older Chinese engineer, Wang Ya, at a networking event in Asia, and later on the phone. Match what Carlos said (1–6) with the issues in B opposite.",
+      "lines": [
+        "1 We're getting on to politics. Let's not go there!",
+        "2 Ah, Canton. I was there last year for a conference. And here's my card.",
+        "3 Is this a good time to call?",
+        "4 Shall we move over there? The people next to us are getting too close.",
+        "5 There was a Spaniard, an Italian and a Frenchman ...",
+        "6 Mr Wang, it is a great pleasure to meet you. Thank you for making time to speak with me."
+      ],
+      "answerKey": [
+        "1 Avoid difficult, controversial and sensitive subjects, e.g. politics and religion.",
+        "2 Treat business cards with respect.",
+        "3 Communicate appropriately, at the right time, etc.",
+        "4 Proximity, eye contact, etc.",
+        "5 Be careful with humour.",
+        "6 Deference / Forms of address."
+      ]
+    },
+    {
+      "exerciseRef": "62.3",
+      "instruction": "Look at C opposite. Were each of these actions at the networking event in Asia appropriate or inappropriate?",
+      "lines": [
+        "1 When Wang Ya handed over his card and Carlos saw that he worked in Canton, he made a comment about it.",
+        "2 Carlos then handed over his card with one hand.",
+        "3 Two other people were talking nearby. One handed over his card, and the other (following the advice in 62.1, point 5 above) tore the corner as a reminder to make contact later.",
+        "4 The second person then handed over his card in return; the first person looked at it carefully and put it in a special pocket in his briefcase."
+      ],
+      "answerKey": [
+        "1 appropriate 3 inappropriate",
+        "2 inappropriate 4 appropriate"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "62.1",
+      "instruction": "Match these items of advice (1–8) with the points (a–h) in A opposite.",
+      "sharedChoices": [
+        { "label": "a — Be visible, proactive and friendly", "value": "a" },
+        { "label": "b — Not sure what to talk about?", "value": "b" },
+        { "label": "c — Create a dialogue", "value": "c" },
+        { "label": "d — Manage the business cards", "value": "d" },
+        { "label": "e — Follow up with people", "value": "e" },
+        { "label": "f — Be a resource", "value": "f" },
+        { "label": "g — Be adaptable", "value": "g" },
+        { "label": "h — Have fun!", "value": "h" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Think about questions such as: 'What makes you interested in ... ?', 'What are you hoping to get out of the meeting?' or 'Do you know any of the other people here?'",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — Not sure what to talk about?"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Not everyone is a natural networker, but we can all learn how to make more meaningful connections. Set a goal before each event that will keep you focused and interested, like meeting three new people and learning one interesting thing. And above all, enjoy yourself!",
+          "kind": "choice",
+          "correctChoice": "h",
+          "displayAnswer": "h — Have fun!"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Try different ways of staying in touch with the person (phone, email, postcard, lunch, etc.). Make sure that you have something specific to say, based on what you know about them.",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — Follow up with people"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Make the first move, in a friendly way. Expect to like people and to enjoy the event. If not, people will sense it and will not connect with you!",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — Be visible, proactive and friendly"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Keep your business cards in one pocket and the cards you collect in another pocket. Develop a system for keeping track of the people you want to follow up with (you can carry a pen to make a quick note on the card, or just tear the corner).",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — Manage the business cards"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Find out what other people value or need most. Put people in your network in touch with each other. This creates a much stronger positive impression than trying to 'sell' yourself. Offer to email an article or resource you have that may be helpful for them.",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — Be a resource"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "Don't lecture. Make the goal in your conversations to connect rather than impress. Ask questions and find out more about the other person. Remember, you need at least six encounters before they remember you. Ask permission to stay in touch in a concrete way; suggest a time to call or send an email.",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — Create a dialogue"
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "Find out the other person's communication or thinking style and adapt your own message to it. If the person likes facts, don't talk too much about abstract ideas; give them facts and figures.",
+          "kind": "choice",
+          "correctChoice": "g",
+          "displayAnswer": "g — Be adaptable"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "62.2",
+      "instruction": "Carlos spoke to an older Chinese engineer, Wang Ya, at a networking event in Asia, and later on the phone. Match what Carlos said (1–6) with the issues in B opposite.",
+      "contextPassage": "Note: Item 6's original speech bubble text was missing from the OCR scan and has been reconstructed from the unit context.",
+      "sharedChoices": [
+        { "label": "a — Proximity, eye contact, etc.", "value": "a" },
+        { "label": "b — Communicate appropriately, at the right time, etc.", "value": "b" },
+        { "label": "c — Deference / Forms of address", "value": "c" },
+        { "label": "d — Be careful with humour", "value": "d" },
+        { "label": "e — Avoid difficult, controversial and sensitive subjects, e.g. politics and religion", "value": "e" },
+        { "label": "f — Treat business cards with respect", "value": "f" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "\"We're getting on to politics. Let's not go there!\"",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — Avoid difficult, controversial and sensitive subjects, e.g. politics and religion"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "\"Ah, Canton. I was there last year for a conference. And here's my card.\"",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — Treat business cards with respect"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "\"Is this a good time to call?\"",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — Communicate appropriately, at the right time, etc."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "\"Shall we move over there? The people next to us are getting too close.\"",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — Proximity, eye contact, etc."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "\"There was a Spaniard, an Italian and a Frenchman ...\"",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — Be careful with humour"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "\"Mr Wang, it is a great pleasure to meet you. Thank you for making time to speak with me.\"",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — Deference / Forms of address"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "62.3",
+      "instruction": "Look at C opposite. Were each of these actions at the networking event in Asia appropriate or inappropriate?",
+      "sharedChoices": [
+        { "label": "Appropriate", "value": "appropriate" },
+        { "label": "Inappropriate", "value": "inappropriate" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "When Wang Ya handed over his card and Carlos saw that he worked in Canton, he made a comment about it.",
+          "kind": "choice",
+          "correctChoice": "appropriate",
+          "displayAnswer": "Appropriate"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Carlos then handed over his card with one hand.",
+          "kind": "choice",
+          "correctChoice": "inappropriate",
+          "displayAnswer": "Inappropriate"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Two other people were talking nearby. One handed over his card, and the other (following the advice in 62.1, point 5 above) tore the corner as a reminder to make contact later.",
+          "kind": "choice",
+          "correctChoice": "inappropriate",
+          "displayAnswer": "Inappropriate"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The second person then handed over his card in return; the first person looked at it carefully and put it in a special pocket in his briefcase.",
+          "kind": "choice",
+          "correctChoice": "appropriate",
+          "displayAnswer": "Appropriate"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Give six pieces of advice to someone going to a networking event or making contacts at a trade show in your country."
+  ],
+  "overToYouSampleAnswer": [
+    "In South Korea:",
+    "• Keep eye contact for half the time. Don't stare at the person you are talking to.",
+    "• Stand about a metre and a half away. Don't get too close.",
+    "• Don't try to be 'interesting' by talking about difficult subjects like politics.",
+    "• Treat more senior people with respect — don't use first names.",
+    "• Make sure that your business card is up-to-date. Don't make hand-written changes to it.",
+    "• Don't try to make people reveal confidential commercial information."
+  ]
+}

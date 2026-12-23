@@ -1,0 +1,740 @@
+{
+  "unit": 55,
+  "category": "The Global Economy",
+  "title": "Globalization",
+  "bookTheoryPage": 118,
+  "bookExercisePage": 119,
+  "pdfPages": [
+    119,
+    120
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Paths to prosperity",
+      "paragraphs": [
+        "In terms of economic development, the world is divided into:",
+        "• the rich industrialized countries or advanced economies of the West. (The West is taken to include countries such as Japan and Australia.)",
+        "• the developing countries or less-developed countries (LDCs) at various stages of industrialization — they are newly industrialized countries (NICs). Some of these are middle-income countries. And some, such as the Asian tigers — fast-growing economies in SE Asia like Taiwan and Singapore — are reaching Western levels of wealth and prosperity. The BRIC countries — Brazil, Russia, India, China — have also been quickly increasing their income per head — the money earned and the wealth possessed by each person.",
+        "• countries with rural economies — based on agriculture — and very little industry, where most people are very poor. These are sometimes referred to as the Third World. People who want to emphasize the difference between the industrialized and the less-developed countries of the world often refer to the North and the South."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "GDP and GNI",
+      "paragraphs": [
+        "The prosperity of a country is measured in terms of GDP (Gross Domestic Product), which is the value of its economic output — all the goods and services produced there in a year. GDP per capita is the total output of a particular country divided by the number of people living there. High national income can mean high living standards — high levels of wealth for people. This depends on the income distribution of particular countries — the way that money is divided among the people of a country.",
+        "Prosperity can also be measured in terms of GNI (Gross National Income). This includes money coming into a country from investments abroad, minus money leaving the country to go to investors from abroad. This is the new name for what used to be called GNP (Gross National Product)."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Globalizing trends",
+      "paragraphs": [
+        "Globalization is the tendency for the global economy to function as one unit, with increasing interdependence between different parts of the world — what happens in one place affects what happens in another.",
+        "These are some of the factors that are driving globalization. Its supporters say that growth and prosperity will continue to spread thanks to:",
+        "• free movement of capital — money for investment can be easily moved around the world",
+        "• trade liberalization or free trade — obstacles to international trade are gradually being removed",
+        "• shipping costs that are ever-declining thanks to the efficiency of containerization",
+        "• telecommunications and computing costs that have fallen dramatically",
+        "But the credit crunch (see Unit 48) of 2007-9 strengthened criticism of globalization, with some politicians wanting to protect particular companies from foreign competition, for example with tariffs — taxes on imported goods. This is protectionism."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u55-v01",
+      "term": "advanced economy",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• the rich industrialized countries or advanced economies of the West."
+    },
+    {
+      "id": "u55-v02",
+      "term": "Asian tiger",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Fast-growing economies in SE Asia like Taiwan and Singapore",
+      "context": "And some, such as the Asian tigers — fast-growing economies in SE Asia like Taiwan and Singapore — are reaching Western levels of wealth and prosperity."
+    },
+    {
+      "id": "u55-v03",
+      "term": "BRIC countries",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Brazil, Russia, India, China",
+      "context": "The BRIC countries — Brazil, Russia, India, China — have also been quickly increasing their income per head — the money earned and the wealth possessed by each person."
+    },
+    {
+      "id": "u55-v04",
+      "term": "computing costs",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "• telecommunications and computing costs that have fallen dramatically"
+    },
+    {
+      "id": "u55-v05",
+      "term": "containerization",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "• shipping costs that are ever-declining thanks to the efficiency of containerization"
+    },
+    {
+      "id": "u55-v06",
+      "term": "economic output",
+      "section": "B",
+      "inIndex": true,
+      "definition": "All the goods and services produced there in a year",
+      "context": "The prosperity of a country is measured in terms of GDP (Gross Domestic Product), which is the value of its economic output — all the goods and services produced there in a year."
+    },
+    {
+      "id": "u55-v07",
+      "term": "free movement of capital",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Money for investment can be easily moved around the world",
+      "context": "• free movement of capital — money for investment can be easily moved around the world"
+    },
+    {
+      "id": "u55-v08",
+      "term": "free trade",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Obstacles to international trade are gradually being removed",
+      "context": "• trade liberalization or free trade — obstacles to international trade are gradually being removed"
+    },
+    {
+      "id": "u55-v09",
+      "term": "GDP (gross domestic product)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The prosperity of a country is measured in terms of GDP (Gross Domestic Product), which is the value of its economic output — all the goods and services produced there in a year."
+    },
+    {
+      "id": "u55-v10",
+      "term": "GDP per capita",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The total output of a particular country divided by the number of people living there",
+      "context": "GDP per capita is the total output of a particular country divided by the number of people living there."
+    },
+    {
+      "id": "u55-v11",
+      "term": "global economy",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Globalization is the tendency for the global economy to function as one unit, with increasing interdependence between different parts of the world — what happens in one place affects what happens in another."
+    },
+    {
+      "id": "u55-v12",
+      "term": "globalization",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Globalization is the tendency for the global economy to function as one unit, with increasing interdependence between different parts of the world — what happens in one place affects what happens in another."
+    },
+    {
+      "id": "u55-v13",
+      "term": "GNI (gross national income)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Prosperity can also be measured in terms of GNI (Gross National Income)."
+    },
+    {
+      "id": "u55-v14",
+      "term": "GNP (gross national product)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is the new name for what used to be called GNP (Gross National Product)."
+    },
+    {
+      "id": "u55-v15",
+      "term": "gross domestic product (GDP)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The prosperity of a country is measured in terms of GDP (Gross Domestic Product), which is the value of its economic output — all the goods and services produced there in a year."
+    },
+    {
+      "id": "u55-v16",
+      "term": "gross national income (GNI)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Prosperity can also be measured in terms of GNI (Gross National Income)."
+    },
+    {
+      "id": "u55-v17",
+      "term": "gross national product (GNP)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is the new name for what used to be called GNP (Gross National Product)."
+    },
+    {
+      "id": "u55-v18",
+      "term": "income distribution",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The way that money is divided among the people of a country",
+      "context": "This depends on the income distribution of particular countries — the way that money is divided among the people of a country."
+    },
+    {
+      "id": "u55-v19",
+      "term": "industrialization",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• the developing countries or less-developed countries (LDCs) at various stages of industrialization — they are newly industrialized countries (NICs)."
+    },
+    {
+      "id": "u55-v20",
+      "term": "industrialized country",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• the rich industrialized countries or advanced economies of the West."
+    },
+    {
+      "id": "u55-v21",
+      "term": "interdependence",
+      "section": "C",
+      "inIndex": true,
+      "definition": "What happens in one place affects what happens in another",
+      "context": "Globalization is the tendency for the global economy to function as one unit, with increasing interdependence between different parts of the world — what happens in one place affects what happens in another."
+    },
+    {
+      "id": "u55-v22",
+      "term": "LDC (less-developed country)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• the developing countries or less-developed countries (LDCs) at various stages of industrialization — they are newly industrialized countries (NICs)."
+    },
+    {
+      "id": "u55-v23",
+      "term": "less-developed country (LDC)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• the developing countries or less-developed countries (LDCs) at various stages of industrialization — they are newly industrialized countries (NICs)."
+    },
+    {
+      "id": "u55-v24",
+      "term": "living standards",
+      "section": "B",
+      "inIndex": true,
+      "definition": "High levels of wealth for people",
+      "context": "High national income can mean high living standards — high levels of wealth for people."
+    },
+    {
+      "id": "u55-v25",
+      "term": "middle-income country",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Some of these are middle-income countries."
+    },
+    {
+      "id": "u55-v26",
+      "term": "newly industrialized country (NIC)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• the developing countries or less-developed countries (LDCs) at various stages of industrialization — they are newly industrialized countries (NICs)."
+    },
+    {
+      "id": "u55-v27",
+      "term": "NIC (newly industrialized country)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• the developing countries or less-developed countries (LDCs) at various stages of industrialization — they are newly industrialized countries (NICs)."
+    },
+    {
+      "id": "u55-v28",
+      "term": "North",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "People who want to emphasize the difference between the industrialized and the less-developed countries of the world often refer to the North and the South."
+    },
+    {
+      "id": "u55-v29",
+      "term": "prosperity",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "And some, such as the Asian tigers — fast-growing economies in SE Asia like Taiwan and Singapore — are reaching Western levels of wealth and prosperity."
+    },
+    {
+      "id": "u55-v30",
+      "term": "protectionism",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is protectionism."
+    },
+    {
+      "id": "u55-v31",
+      "term": "rural economy",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Based on agriculture",
+      "context": "• countries with rural economies — based on agriculture — and very little industry, where most people are very poor."
+    },
+    {
+      "id": "u55-v32",
+      "term": "shipping costs",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "• shipping costs that are ever-declining thanks to the efficiency of containerization"
+    },
+    {
+      "id": "u55-v33",
+      "term": "South",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "People who want to emphasize the difference between the industrialized and the less-developed countries of the world often refer to the North and the South."
+    },
+    {
+      "id": "u55-v34",
+      "term": "tariff",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Tax on imported goods",
+      "context": "But the credit crunch (see Unit 48) of 2007-9 strengthened criticism of globalization, with some politicians wanting to protect particular companies from foreign competition, for example with tariffs — taxes on imported goods."
+    },
+    {
+      "id": "u55-v35",
+      "term": "telecommunications costs",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "• telecommunications and computing costs that have fallen dramatically"
+    },
+    {
+      "id": "u55-v36",
+      "term": "Third World",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These are sometimes referred to as the Third World."
+    },
+    {
+      "id": "u55-v37",
+      "term": "trade liberalization",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Obstacles to international trade are gradually being removed",
+      "context": "• trade liberalization or free trade — obstacles to international trade are gradually being removed"
+    },
+    {
+      "id": "u55-v38",
+      "term": "West",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Taken to include countries such as Japan and Australia",
+      "context": "• the rich industrialized countries or advanced economies of the West. (The West is taken to include countries such as Japan and Australia.)"
+    },
+    {
+      "id": "u55-v40",
+      "term": "industrialized countries or advanced economies",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• the rich industrialized countries or advanced economies of the West. (The West is taken to include countries such as Japan and Australia.)"
+    },
+    {
+      "id": "u55-v41",
+      "term": "economies",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• the rich industrialized countries or advanced economies of the West. (The West is taken to include countries such as Japan and Australia.)"
+    },
+    {
+      "id": "u55-v42",
+      "term": "developing countries or less-developed countries (LDCs)",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• the developing countries or less-developed countries (LDCs) at various stages of industrialization — they are newly industrialized countries (NICs)."
+    },
+    {
+      "id": "u55-v45",
+      "term": "middle-income countries",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Some of these are middle-income countries."
+    },
+    {
+      "id": "u55-v46",
+      "term": "Asian tigers",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Fast-growing economies in SE Asia like Taiwan and Singapore",
+      "context": "And some, such as the Asian tigers — fast-growing economies in SE Asia like Taiwan and Singapore — are reaching Western levels of wealth and prosperity."
+    },
+    {
+      "id": "u55-v47",
+      "term": "income per head",
+      "section": "A",
+      "inIndex": false,
+      "definition": "The money earned and the wealth possessed by each person",
+      "context": "The BRIC countries — Brazil, Russia, India, China — have also been quickly increasing their income per head — the money earned and the wealth possessed by each person."
+    },
+    {
+      "id": "u55-v48",
+      "term": "GDP and GNI",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u55-v49",
+      "term": "GDP (Gross Domestic Product)",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The prosperity of a country is measured in terms of GDP (Gross Domestic Product), which is the value of its economic output — all the goods and services produced there in a year."
+    },
+    {
+      "id": "u55-v50",
+      "term": "GNI (Gross National Income)",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Prosperity can also be measured in terms of GNI (Gross National Income)."
+    },
+    {
+      "id": "u55-v51",
+      "term": "GNP (Gross National Product)",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "This is the new name for what used to be called GNP (Gross National Product)."
+    },
+    {
+      "id": "u55-v53",
+      "term": "free movement of capital",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Money for investment can be easily moved around the world",
+      "context": "• free movement of capital — money for investment can be easily moved around the world"
+    },
+    {
+      "id": "u55-v54",
+      "term": "trade liberalization or free trade",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Obstacles to international trade are gradually being removed",
+      "context": "• trade liberalization or free trade — obstacles to international trade are gradually being removed"
+    },
+    {
+      "id": "u55-v56",
+      "term": "tariffs",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Taxes on imported goods",
+      "context": "But the credit crunch (see Unit 48) of 2007-9 strengthened criticism of globalization, with some politicians wanting to protect particular companies from foreign competition, for example with tariffs — taxes on imported goods."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "55.1",
+      "instruction": "Complete the crossword with the correct form of words from A and B opposite.",
+      "lines": [
+        "Across",
+        "2 Very poor countries considered together (5, 5)",
+        "4 Levels of material comfort: living _____ (9)",
+        "7 Where most activity happens outside towns: _____ economies (5)",
+        "9 Advanced economies are _____ (14)",
+        "10 Poorer countries considered together: the _____ (5)",
+        "14 All goods and services produced in a particular period (8, 6)",
+        "16 Rich countries considered together, even if they are not all located there: the _____ (4)",
+        "18 and 15 down _____ countries are between the rich and the poor ones. (6, 6)",
+        "Down",
+        "1 and 5 Old name for GNI (5, 8, 7)",
+        "3 How money is divided between people: income _____ (12)",
+        "6 Wealth (10)",
+        "8 Abbreviation for gross national product (3)",
+        "11 Singapore, Taiwan and others: Asian _____ (6)",
+        "12 The 'L' of LDC (4)",
+        "13 Rich countries considered as a group: the _____ (5)",
+        "17 Abbreviation for gross national income (3)"
+      ],
+      "answerKey": [
+        "Across",
+        "2 Third World",
+        "4 standards",
+        "7 rural",
+        "9 industrialized",
+        "10 South",
+        "14 economic output",
+        "16 West",
+        "18 middle",
+        "Down",
+        "1 Gross National",
+        "3 distribution",
+        "5 product",
+        "6 prosperity",
+        "8 GNP",
+        "11 tigers",
+        "12 less",
+        "13 North",
+        "15 income",
+        "17 GNI"
+      ]
+    },
+    {
+      "exerciseRef": "55.2",
+      "instruction": "Match these sentences with expressions in C opposite.",
+      "lines": [
+        "1 The charge for transporting a whole container of goods across the Pacific can be as little as $50.",
+        "2 The cost of a three-minute phone call from London to New York in 1930 was £200 in today's money. The same call costs much less than £1 today.",
+        "3 There are no taxes on goods traded within the European Union.",
+        "4 We can invest in many Asian countries and bring back our profits without penalty.",
+        "5 We should impose special taxes on foreign-made steel.",
+        "6 The US imports more than it exports, much of it from China, and China buys American debt."
+      ],
+      "answerKey": [
+        "1 shipping costs",
+        "2 telecommunications costs",
+        "3 trade liberalization / free trade",
+        "4 free movement of capital",
+        "5 protectionism",
+        "6 interdependence"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "55.1",
+      "instruction": "Complete the crossword with the correct form of words from A and B opposite.",
+      "questions": [
+        {
+          "numberLabel": "A2",
+          "prompt": "Across 2: Very poor countries considered together (5, 5) — _____",
+          "kind": "word_bank",
+          "slots": [
+            "Third World"
+          ]
+        },
+        {
+          "numberLabel": "A4",
+          "prompt": "Across 4: Levels of material comfort: living _____ (9)",
+          "kind": "word_bank",
+          "slots": [
+            "standards"
+          ]
+        },
+        {
+          "numberLabel": "A7",
+          "prompt": "Across 7: Where most activity happens outside towns: _____ economies (5)",
+          "kind": "word_bank",
+          "slots": [
+            "rural"
+          ]
+        },
+        {
+          "numberLabel": "A9",
+          "prompt": "Across 9: Advanced economies are _____ (14)",
+          "kind": "word_bank",
+          "slots": [
+            "industrialized"
+          ]
+        },
+        {
+          "numberLabel": "A10",
+          "prompt": "Across 10: Poorer countries considered together: the _____ (5)",
+          "kind": "word_bank",
+          "slots": [
+            "South"
+          ]
+        },
+        {
+          "numberLabel": "A14",
+          "prompt": "Across 14: All goods and services produced in a particular period (8, 6) — _____",
+          "kind": "word_bank",
+          "slots": [
+            "economic output"
+          ]
+        },
+        {
+          "numberLabel": "A16",
+          "prompt": "Across 16: Rich countries considered together, even if they are not all located there: the _____ (4)",
+          "kind": "word_bank",
+          "slots": [
+            "West"
+          ]
+        },
+        {
+          "numberLabel": "A18",
+          "prompt": "Across 18 (with 15 down): _____ countries are between the rich and the poor ones. (6)",
+          "kind": "word_bank",
+          "slots": [
+            "middle"
+          ]
+        },
+        {
+          "numberLabel": "D1",
+          "prompt": "Down 1 (with 5 down): Old name for GNI — first two words (5, 8): _____",
+          "kind": "word_bank",
+          "slots": [
+            "Gross National"
+          ]
+        },
+        {
+          "numberLabel": "D3",
+          "prompt": "Down 3: How money is divided between people: income _____ (12)",
+          "kind": "word_bank",
+          "slots": [
+            "distribution"
+          ]
+        },
+        {
+          "numberLabel": "D5",
+          "prompt": "Down 5 (see 1 down): Old name for GNI — third word (7): _____",
+          "kind": "word_bank",
+          "slots": [
+            "product"
+          ]
+        },
+        {
+          "numberLabel": "D6",
+          "prompt": "Down 6: Wealth (10) — _____",
+          "kind": "word_bank",
+          "slots": [
+            "prosperity"
+          ]
+        },
+        {
+          "numberLabel": "D8",
+          "prompt": "Down 8: Abbreviation for gross national product (3) — _____",
+          "kind": "word_bank",
+          "slots": [
+            "GNP"
+          ]
+        },
+        {
+          "numberLabel": "D11",
+          "prompt": "Down 11: Singapore, Taiwan and others: Asian _____ (6)",
+          "kind": "word_bank",
+          "slots": [
+            "tigers"
+          ]
+        },
+        {
+          "numberLabel": "D12",
+          "prompt": "Down 12: The 'L' of LDC (4) — _____",
+          "kind": "word_bank",
+          "slots": [
+            "less"
+          ]
+        },
+        {
+          "numberLabel": "D13",
+          "prompt": "Down 13: Rich countries considered as a group: the _____ (5)",
+          "kind": "word_bank",
+          "slots": [
+            "North"
+          ]
+        },
+        {
+          "numberLabel": "D15",
+          "prompt": "Down 15 (see 18 across): Second word of 'middle-_____ countries' (6)",
+          "kind": "word_bank",
+          "slots": [
+            "income"
+          ]
+        },
+        {
+          "numberLabel": "D17",
+          "prompt": "Down 17: Abbreviation for gross national income (3) — _____",
+          "kind": "word_bank",
+          "slots": [
+            "GNI"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "55.2",
+      "instruction": "Match these sentences with expressions in C opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "The charge for transporting a whole container of goods across the Pacific can be as little as $50. → _____",
+          "kind": "word_bank",
+          "slots": [
+            "shipping costs"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "The cost of a three-minute phone call from London to New York in 1930 was £200 in today's money. The same call costs much less than £1 today. → _____",
+          "kind": "word_bank",
+          "slots": [
+            "telecommunications costs"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "There are no taxes on goods traded within the European Union. → _____",
+          "kind": "word_bank",
+          "slots": [
+            "trade liberalization"
+          ],
+          "acceptedAnswers": [
+            "trade liberalization",
+            "free trade"
+          ],
+          "displayAnswer": "trade liberalization / free trade"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "We can invest in many Asian countries and bring back our profits without penalty. → _____",
+          "kind": "word_bank",
+          "slots": [
+            "free movement of capital"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "We should impose special taxes on foreign-made steel. → _____",
+          "kind": "word_bank",
+          "slots": [
+            "protectionism"
+          ]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "The US imports more than it exports, much of it from China, and China buys American debt. → _____",
+          "kind": "word_bank",
+          "slots": [
+            "interdependence"
+          ]
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Can the level of development of a country be measured by GDP alone? If not, what other factors should be taken into account?"
+  ],
+  "overToYouSampleAnswer": [
+    "Some say that material development gives a false idea about the state of a country. They look at other factors such as levels of happiness, satisfaction, etc."
+  ]
+}

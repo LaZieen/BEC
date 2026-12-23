@@ -1,0 +1,579 @@
+{
+  "unit": 5,
+  "category": "The Human Dimension",
+  "title": "Flexibility and inflexibility",
+  "bookTheoryPage": 18,
+  "bookExercisePage": 19,
+  "pdfPages": [
+    19,
+    20
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Ways of working",
+      "paragraphs": [
+        "The US is often described as having a flexible job market with flexible working. For example:",
+        "• temporary workers — who only work for short periods when they are needed, either on a temporary contract with a company or through a temp agency",
+        "• part-time workers — who work less than the maximum number of hours each week",
+        "• job sharing — where two people share a particular job, each of them working part-time"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Job flexibility",
+      "paragraphs": [
+        "Another aspect of job flexibility in the US is that companies can hire and fire employees easily. When letting people go — telling employees that they are no longer required — companies only have to give them very short notice — warning — and relatively small redundancy payments — money to compensate for losing their job.",
+        "Unemployment benefits — the money paid to people without jobs — are very low. It is said that all these measures make for a flexible job market and encourage job creation. Critics say that this approach leads to job insecurity, with employers able to get rid of employees too easily."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Job protection",
+      "paragraphs": [
+        "France is a country with a very different approach. Companies in trouble are only allowed to make employees redundant after a long period of consultation. If employees are made redundant, they receive generous redundancy payments and then unemployment benefits. The government says people need this sort of job protection, and trade unions — organizations that protect the interests of workers — are fighting hard to keep it.",
+        "Payments to employees such as sick pay and parental leave — when they have time off following the birth of children — are also very generous. Mothers get long paid maternity leave and fathers get paternity leave. But the social charges which employers and employees have to pay the government are very high.",
+        "Critics say that these policies contribute to a rigid labour market — one with too much job protection. They say that this sort of inflexibility discourages job creation and leads in the long run to higher unemployment and slower economic growth. As a consequence, companies may look abroad for cheaper bases and workforces.",
+        "Note: BrE: labour; AmE: labor. BrE: trade unions; AmE: labor unions."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u05-v01",
+      "term": "consultation",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies in trouble are only allowed to make employees redundant after a long period of consultation."
+    },
+    {
+      "id": "u05-v02",
+      "term": "economic growth",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "They say that this sort of inflexibility discourages job creation and leads in the long run to higher unemployment and slower economic growth."
+    },
+    {
+      "id": "u05-v03",
+      "term": "flexible job market",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "The US is often described as having a flexible job market with flexible working."
+    },
+    {
+      "id": "u05-v04",
+      "term": "flexible working",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "The US is often described as having a flexible job market with flexible working."
+    },
+    {
+      "id": "u05-v05",
+      "term": "give notice",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u05-v06",
+      "term": "hire and fire",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Another aspect of job flexibility in the US is that companies can hire and fire employees easily."
+    },
+    {
+      "id": "u05-v07",
+      "term": "inflexibility",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "They say that this sort of inflexibility discourages job creation and leads in the long run to higher unemployment and slower economic growth."
+    },
+    {
+      "id": "u05-v08",
+      "term": "job creation",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "It is said that all these measures make for a flexible job market and encourage job creation."
+    },
+    {
+      "id": "u05-v09",
+      "term": "job flexibility",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Another aspect of job flexibility in the US is that companies can hire and fire employees easily."
+    },
+    {
+      "id": "u05-v10",
+      "term": "job insecurity",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Critics say that this approach leads to job insecurity, with employers able to get rid of employees too easily."
+    },
+    {
+      "id": "u05-v11",
+      "term": "job protection",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "The government says people need this sort of job protection, and trade unions — organizations that protect the interests of workers — are fighting hard to keep it."
+    },
+    {
+      "id": "u05-v12",
+      "term": "job sharing",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Where two people share a particular job, each of them working part-time",
+      "context": "• job sharing — where two people share a particular job, each of them working part-time"
+    },
+    {
+      "id": "u05-v13",
+      "term": "let (someone) go",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u05-v14",
+      "term": "make (someone) redundant",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u05-v15",
+      "term": "maternity leave",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Mothers get long paid maternity leave and fathers get paternity leave."
+    },
+    {
+      "id": "u05-v16",
+      "term": "parental leave",
+      "section": "C",
+      "inIndex": true,
+      "definition": "When they have time off following the birth of children",
+      "context": "Payments to employees such as sick pay and parental leave — when they have time off following the birth of children — are also very generous."
+    },
+    {
+      "id": "u05-v17",
+      "term": "part-time worker",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u05-v18",
+      "term": "paternity leave",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Mothers get long paid maternity leave and fathers get paternity leave."
+    },
+    {
+      "id": "u05-v19",
+      "term": "redundancy payment",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u05-v20",
+      "term": "rigid labour market",
+      "section": "C",
+      "inIndex": true,
+      "definition": "One with too much job protection",
+      "context": "Critics say that these policies contribute to a rigid labour market — one with too much job protection."
+    },
+    {
+      "id": "u05-v21",
+      "term": "sick pay",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Payments to employees such as sick pay and parental leave — when they have time off following the birth of children — are also very generous."
+    },
+    {
+      "id": "u05-v22",
+      "term": "social charges",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "But the social charges which employers and employees have to pay the government are very high."
+    },
+    {
+      "id": "u05-v23",
+      "term": "temp agency",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• temporary workers — who only work for short periods when they are needed, either on a temporary contract with a company or through a temp agency"
+    },
+    {
+      "id": "u05-v24",
+      "term": "temporary contract",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• temporary workers — who only work for short periods when they are needed, either on a temporary contract with a company or through a temp agency"
+    },
+    {
+      "id": "u05-v25",
+      "term": "temporary worker",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u05-v26",
+      "term": "trade union",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u05-v27",
+      "term": "unemployment",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Unemployment benefits — the money paid to people without jobs — are very low."
+    },
+    {
+      "id": "u05-v28",
+      "term": "unemployment benefits",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The money paid to people without jobs",
+      "context": "Unemployment benefits — the money paid to people without jobs — are very low."
+    },
+    {
+      "id": "u05-v29",
+      "term": "temporary workers",
+      "section": "A",
+      "inIndex": false,
+      "definition": "People who only work for short periods when they are needed",
+      "context": "• temporary workers — who only work for short periods when they are needed, either on a temporary contract with a company or through a temp agency"
+    },
+    {
+      "id": "u05-v30",
+      "term": "part-time workers",
+      "section": "A",
+      "inIndex": false,
+      "definition": "People who work less than the maximum number of hours each week",
+      "context": "• part-time workers — who work less than the maximum number of hours each week"
+    },
+    {
+      "id": "u05-v31",
+      "term": "letting people go",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Telling employees that they are no longer required",
+      "context": "When letting people go — telling employees that they are no longer required — companies only have to give them very short notice — warning — and relatively small redundancy payments — money to compensate for losing their job."
+    },
+    {
+      "id": "u05-v33",
+      "term": "notice",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Warning",
+      "context": "When letting people go — telling employees that they are no longer required — companies only have to give them very short notice — warning — and relatively small redundancy payments — money to compensate for losing their job."
+    },
+    {
+      "id": "u05-v34",
+      "term": "redundancy payments",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Money to compensate for losing their job",
+      "context": "When letting people go — telling employees that they are no longer required — companies only have to give them very short notice — warning — and relatively small redundancy payments — money to compensate for losing their job."
+    },
+    {
+      "id": "u05-v36",
+      "term": "trade unions",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Organizations that protect the interests of workers",
+      "context": "The government says people need this sort of job protection, and trade unions — organizations that protect the interests of workers — are fighting hard to keep it."
+    },
+    {
+      "id": "u05-v37",
+      "term": "labour",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Critics say that these policies contribute to a rigid labour market — one with too much job protection."
+    },
+    {
+      "id": "u05-v38",
+      "term": "labor",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: BrE: labour; AmE: labor. BrE: trade unions; AmE: labor unions."
+    },
+    {
+      "id": "u05-v39",
+      "term": "labor unions",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: BrE: labour; AmE: labor. BrE: trade unions; AmE: labor unions."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "5.1",
+      "instruction": "Which type of work or workers in A opposite is each of these people referring to?",
+      "lines": [
+        "1 I work at the local council for two days a week, and my friend works in the same job on the other three days.",
+        "2 I only work 20 hours a week — less than the standard full-time week.",
+        "3 I'm on a job at Clarkson's until the end of next week. Then I'll try and find something else."
+      ],
+      "answerKey": [
+        "1 job sharing",
+        "2 part-time work",
+        "3 temporary work"
+      ]
+    },
+    {
+      "exerciseRef": "5.2",
+      "instruction": "Two American managers working in France, Melinda and Nat, are talking about the issues in B and C opposite. Replace the numbered expressions with items from those sections. Pay attention to the grammatical context.",
+      "lines": [
+        "Melinda: It's ridiculous! We can't (1) get rid of people without a lot of (2) meetings and discussion with (3) employee organizations, government officials, and so on. We have to keep even the laziest, most incompetent people.",
+        "Nat: I know what you mean. I don't have the opportunity to (4) recruit and get rid of people as I want! This sort of (5) rigidity must be bad for the job market. (6) The number of people without jobs in this country is very high.",
+        "Melinda: It's a nightmare! If you do want to get rid of people, you have to (7) tell them three months in advance.",
+        "Nat: Yes, and you should see the (8) amount of tax I have to pay for each of my employees just so they can get (9) money when they fall ill, and so on.",
+        "Melinda: We should move back to the US. There the job market is (10) one that gives employers a lot of freedom. When the economy is going well, the level of (11) new jobs that can be created there is incredible."
+      ],
+      "answerKey": [
+        "1 make people redundant",
+        "2 consultation",
+        "3 trade unions",
+        "4 hire and fire",
+        "5 inflexibility",
+        "6 Unemployment",
+        "7 give them three months' notice",
+        "8 social charges",
+        "9 sick pay",
+        "10 flexible",
+        "11 job creation"
+      ]
+    },
+    {
+      "exerciseRef": "5.3",
+      "instruction": "Look at the expressions in B and C opposite. Say if these statements are true or false.",
+      "lines": [
+        "1 When companies talk about letting employees go, they make them redundant.",
+        "2 One person's job flexibility might be another's job insecurity.",
+        "3 In flexible job markets, hiring and firing is complex.",
+        "4 Employee benefits are paid for through social charges.",
+        "5 Rigidity is another word for inflexibility.",
+        "6 When fathers take parental leave, this is called maternity leave.",
+        "7 The cost of job protection might be higher unemployment."
+      ],
+      "answerKey": [
+        "1 true 5 true",
+        "2 true 6 false",
+        "3 false 7 true",
+        "4 true"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "5.1",
+      "instruction": "Which type of work or workers in A opposite is each of these people referring to?",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "\"I work at the local council for two days a week, and my friend works in the same job on the other three days.\" → _____",
+          "kind": "word_bank",
+          "slots": ["job sharing"],
+          "displayAnswer": "job sharing"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "\"I only work 20 hours a week — less than the standard full-time week.\" → _____",
+          "kind": "word_bank",
+          "slots": ["part-time work"],
+          "displayAnswer": "part-time work"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "\"I'm on a job at Clarkson's until the end of next week. Then I'll try and find something else.\" → _____",
+          "kind": "word_bank",
+          "slots": ["temporary work"],
+          "displayAnswer": "temporary work"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "5.2",
+      "instruction": "Two American managers working in France, Melinda and Nat, are talking about the issues in B and C opposite. Replace the numbered expressions with items from those sections. Pay attention to the grammatical context.",
+      "contextPassage": "Melinda: It's ridiculous! We can't (1) get rid of people without a lot of (2) meetings and discussion with (3) employee organizations, government officials, and so on. We have to keep even the laziest, most incompetent people.\n\nNat: I know what you mean. I don't have the opportunity to (4) recruit and get rid of people as I want! This sort of (5) rigidity must be bad for the job market. (6) The number of people without jobs in this country is very high.\n\nMelinda: It's a nightmare! If you do want to get rid of people, you have to (7) tell them three months in advance.\n\nNat: Yes, and you should see the (8) amount of tax I have to pay for each of my employees just so they can get (9) money when they fall ill, and so on.\n\nMelinda: We should move back to the US. There the job market is (10) one that gives employers a lot of freedom. When the economy is going well, the level of (11) new jobs that can be created there is incredible.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Melinda: We can't **get rid of people** without a lot of...",
+          "kind": "word_bank",
+          "slots": ["make people redundant"],
+          "displayAnswer": "make people redundant"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "...without a lot of **meetings and discussion** with...",
+          "kind": "word_bank",
+          "slots": ["consultation"],
+          "displayAnswer": "consultation"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "...with **employee organizations**, government officials, and so on.",
+          "kind": "word_bank",
+          "slots": ["trade unions"],
+          "displayAnswer": "trade unions"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Nat: I don't have the opportunity to **recruit and get rid of people** as I want!",
+          "kind": "word_bank",
+          "slots": ["hire and fire"],
+          "displayAnswer": "hire and fire"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "This sort of **rigidity** must be bad for the job market.",
+          "kind": "word_bank",
+          "slots": ["inflexibility"],
+          "displayAnswer": "inflexibility"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "**The number of people without jobs** in this country is very high.",
+          "kind": "word_bank",
+          "slots": ["Unemployment"],
+          "displayAnswer": "Unemployment"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "Melinda: If you do want to get rid of people, you have to **tell them three months in advance**.",
+          "kind": "word_bank",
+          "slots": ["give them three months' notice"],
+          "displayAnswer": "give them three months' notice"
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "Nat: You should see the **amount of tax** I have to pay for each of my employees...",
+          "kind": "word_bank",
+          "slots": ["social charges"],
+          "displayAnswer": "social charges"
+        },
+        {
+          "numberLabel": "9",
+          "prompt": "...just so they can get **money when they fall ill**, and so on.",
+          "kind": "word_bank",
+          "slots": ["sick pay"],
+          "displayAnswer": "sick pay"
+        },
+        {
+          "numberLabel": "10",
+          "prompt": "Melinda: There the job market is **one that gives employers a lot of freedom**.",
+          "kind": "word_bank",
+          "slots": ["flexible"],
+          "displayAnswer": "flexible"
+        },
+        {
+          "numberLabel": "11",
+          "prompt": "When the economy is going well, the level of **new jobs that can be created** there is incredible.",
+          "kind": "word_bank",
+          "slots": ["job creation"],
+          "displayAnswer": "job creation"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "5.3",
+      "instruction": "Look at the expressions in B and C opposite. Say if these statements are true or false.",
+      "sharedChoices": [
+        { "label": "True", "value": "true" },
+        { "label": "False", "value": "false" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "When companies talk about letting employees go, they make them redundant.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "One person's job flexibility might be another's job insecurity.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "In flexible job markets, hiring and firing is complex.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Employee benefits are paid for through social charges.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Rigidity is another word for inflexibility.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "When fathers take parental leave, this is called maternity leave.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "The cost of job protection might be higher unemployment.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Is your country more like the US or France in its ways of working?",
+    "Think of one advantage and one disadvantage of flexible working from the point of view of employers."
+  ],
+  "overToYouSampleAnswer": [
+    "Spain is probably more like France. The labour market is quite inflexible, with similar obstacles to hiring and firing people as there.",
+    "One advantage of flexible working for employers is that they can get rid of workers when they no longer need them, and hire them again when they do need them. One disadvantage is that employees feel less loyalty to the organization, and therefore less motivated."
+  ]
+}

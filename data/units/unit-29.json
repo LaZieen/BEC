@@ -1,0 +1,419 @@
+{
+  "unit": 29,
+  "category": "Marketing",
+  "title": "Global brands",
+  "bookTheoryPage": 66,
+  "bookExercisePage": 67,
+  "pdfPages": [
+    67,
+    68
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Steps abroad 1",
+      "paragraphs": [
+        "Katrin Braun is marketing manager for a German company that makes forklifts:",
+        "'We started to get inquiries from Asia so we appointed — found and used — agents there who could help us with indirect export. They represented us and sold our machinery. These exclusive agents each had their own sales area — the agent in each area was the only person allowed to sell our products there.",
+        "'Sales grew, and we moved on to direct export — we no longer used agents but handled exports ourselves. We had an export manager based here in Germany, but she spent ten months a year travelling in our different markets.'"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Steps abroad 2",
+      "paragraphs": [
+        "'Then we started licensing our production techniques to companies abroad — we sold them the rights to manufacture our forklifts under licence for their markets. In China, for example, we had a licensing agreement with a company to produce and market our forklifts there. But in India, we signed a joint venture agreement with an established materials handling company who knew the market well.",
+        "We worked with them as equal partners. We set up a special company and we each invested the same amount of money in the project. In addition, personnel from both companies were involved.",
+        "'The agreement worked very well for five years, but then we decided to make a direct investment in India; we decided to build a forklift production plant near Hyderabad and market our products ourselves.'",
+        "Note: BrE: licence — noun, license — verb; AmE: license — noun and verb.",
+        "Note: Alternatives to licensing agreement in this context are licensing arrangement, licensing deal and licensing pact. The four expressions are used in this order of frequency."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Think global, act local?",
+      "paragraphs": [
+        "'We have global offerings — we offer exactly the same products all over the world — as requirements in forklifts are the same everywhere. We treat the world as a homogenous market — we don't need to adapt our forklifts to individual markets. Companies that do this talk, informally, about glocalization.",
+        "'AFL is now a global brand — our products are enjoyed in 120 countries all over the world.'"
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u29-v01",
+      "term": "adapt",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "We treat the world as a homogenous market — we don't need to adapt our forklifts to individual markets."
+    },
+    {
+      "id": "u29-v02",
+      "term": "agent",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These exclusive agents each had their own sales area — the agent in each area was the only person allowed to sell our products there."
+    },
+    {
+      "id": "u29-v03",
+      "term": "appoint",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u29-v04",
+      "term": "direct export",
+      "section": "A",
+      "inIndex": true,
+      "definition": "We no longer used agents but handled exports ourselves",
+      "context": "'Sales grew, and we moved on to direct export — we no longer used agents but handled exports ourselves."
+    },
+    {
+      "id": "u29-v05",
+      "term": "direct investment",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "'The agreement worked very well for five years, but then we decided to make a direct investment in India; we decided to build a forklift production plant near Hyderabad and market our products ourselves.'"
+    },
+    {
+      "id": "u29-v06",
+      "term": "export manager",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "We had an export manager based here in Germany, but she spent ten months a year travelling in our different markets.'"
+    },
+    {
+      "id": "u29-v07",
+      "term": "global brand",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Our products are enjoyed in 120 countries all over the world",
+      "context": "'AFL is now a global brand — our products are enjoyed in 120 countries all over the world.'"
+    },
+    {
+      "id": "u29-v08",
+      "term": "global offerings",
+      "section": "C",
+      "inIndex": true,
+      "definition": "We offer exactly the same products all over the world",
+      "context": "'We have global offerings — we offer exactly the same products all over the world — as requirements in forklifts are the same everywhere."
+    },
+    {
+      "id": "u29-v09",
+      "term": "glocalization",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies that do this talk, informally, about glocalization."
+    },
+    {
+      "id": "u29-v10",
+      "term": "homogenous",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "We treat the world as a homogenous market — we don't need to adapt our forklifts to individual markets."
+    },
+    {
+      "id": "u29-v11",
+      "term": "indirect export",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "'We started to get inquiries from Asia so we appointed — found and used — agents there who could help us with indirect export."
+    },
+    {
+      "id": "u29-v12",
+      "term": "joint venture",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "But in India, we signed a joint venture agreement with an established materials handling company who knew the market well."
+    },
+    {
+      "id": "u29-v13",
+      "term": "license (v)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: BrE: licence — noun, license — verb; AmE: license — noun and verb."
+    },
+    {
+      "id": "u29-v14",
+      "term": "licensing agreement",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "In China, for example, we had a licensing agreement with a company to produce and market our forklifts there."
+    },
+    {
+      "id": "u29-v15",
+      "term": "licensing arrangement",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: Alternatives to licensing agreement in this context are licensing arrangement, licensing deal and licensing pact."
+    },
+    {
+      "id": "u29-v16",
+      "term": "licensing deal",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: Alternatives to licensing agreement in this context are licensing arrangement, licensing deal and licensing pact."
+    },
+    {
+      "id": "u29-v17",
+      "term": "licensing pact",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: Alternatives to licensing agreement in this context are licensing arrangement, licensing deal and licensing pact."
+    },
+    {
+      "id": "u29-v18",
+      "term": "manufacture",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "'Then we started licensing our production techniques to companies abroad — we sold them the rights to manufacture our forklifts under licence for their markets."
+    },
+    {
+      "id": "u29-v19",
+      "term": "represent",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u29-v20",
+      "term": "rights",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "'Then we started licensing our production techniques to companies abroad — we sold them the rights to manufacture our forklifts under licence for their markets."
+    },
+    {
+      "id": "u29-v21",
+      "term": "sales area",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The agent in each area was the only person allowed to sell our products there",
+      "context": "These exclusive agents each had their own sales area — the agent in each area was the only person allowed to sell our products there."
+    },
+    {
+      "id": "u29-v22",
+      "term": "under licence",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "'Then we started licensing our production techniques to companies abroad — we sold them the rights to manufacture our forklifts under licence for their markets."
+    },
+    {
+      "id": "u29-v24",
+      "term": "appointed",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Found and used",
+      "context": "'We started to get inquiries from Asia so we appointed — found and used — agents there who could help us with indirect export."
+    },
+    {
+      "id": "u29-v25",
+      "term": "agents",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "'We started to get inquiries from Asia so we appointed — found and used — agents there who could help us with indirect export."
+    },
+    {
+      "id": "u29-v26",
+      "term": "represented",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "They represented us and sold our machinery."
+    },
+    {
+      "id": "u29-v29",
+      "term": "licensing",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "'Then we started licensing our production techniques to companies abroad — we sold them the rights to manufacture our forklifts under licence for their markets."
+    },
+    {
+      "id": "u29-v30",
+      "term": "rights to manufacture",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "'Then we started licensing our production techniques to companies abroad — we sold them the rights to manufacture our forklifts under licence for their markets."
+    },
+    {
+      "id": "u29-v32",
+      "term": "licence",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "'Then we started licensing our production techniques to companies abroad — we sold them the rights to manufacture our forklifts under licence for their markets."
+    },
+    {
+      "id": "u29-v33",
+      "term": "agreement",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "In China, for example, we had a licensing agreement with a company to produce and market our forklifts there."
+    },
+    {
+      "id": "u29-v34",
+      "term": "license",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: BrE: licence — noun, license — verb; AmE: license — noun and verb."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "29.1",
+      "instruction": "Complete the emails from a Hong Kong manufacturer of air conditioners called Sophaircon with correct forms of expressions from A and B opposite. (Use some expressions more than once.) Then put the emails into their probable chronological order.",
+      "lines": [
+        "a",
+        "From: john.wu@sophaircon.hk",
+        "To: dirk.steinbosch@airdistrib.za",
+        "Subject: _____ agreement",
+        "Dear Mr Steinbosch, I'm very sorry that our _____ agreement has not been a success. Sales have been falling, with quality of what we manufacture together in South Africa a big issue, as you know ...",
+        "b",
+        "From: john.wu@sophaircon.hk",
+        "To: inquiries@johannesburgchamberofcommerce.za",
+        "Subject: _____ of air conditioners",
+        "Dear Sirs, Sophaircon are manufacturers of environmentally friendly air conditioners with customers in over 80 countries around the world. We are now looking to sell our products for the first time in Africa. We would like to market our air conditioners in South Africa and neighbouring countries through exclusive _____, each with their own sales territory ...",
+        "c",
+        "From: liu.wen@sophaircon.hk",
+        "To: dirk.steinbosch@airdistrib.za",
+        "Subject: _____ for air conditioners",
+        "Dear Mr Steinbosch, It was very nice meeting you in Johannesburg on Tuesday. Thanks again for a very productive discussion! We would like now to draw up a _____ between Sophaircon and Airdistrib so that your company can make our machinery _____ at your plant in Port Elizabeth. If this arrangement is successful, we would consider moving on in a few years to a full _____ agreement between our two companies."
+      ],
+      "answerKey": [
+        "a joint venture, joint venture",
+        "b indirect export, agents",
+        "c licensing agreement, licensing agreement, under licence, joint venture",
+        "Chronological order: b, c, a"
+      ]
+    },
+    {
+      "exerciseRef": "29.2",
+      "instruction": "Look at C opposite. Does each of the companies (1–3) below a) have a standard global offering, or b) adapt its products to specific markets?",
+      "lines": [
+        "1 a car company that offers different interiors for northern Europe, where customers prefer a more 'cosy' feel",
+        "2 a soft drinks company that makes its products sweeter for some markets",
+        "3 a do-it-yourself store chain that sells the same product range in stores on five continents"
+      ],
+      "answerKey": [
+        "1 b 2 b 3 a"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "29.1",
+      "instruction": "Complete the emails from a Hong Kong manufacturer of air conditioners called Sophaircon with correct forms of expressions from A and B opposite. (Use some expressions more than once.) Then put the emails into their probable chronological order.",
+      "questions": [
+        {
+          "numberLabel": "a",
+          "prompt": "From: john.wu@sophaircon.hk\nTo: dirk.steinbosch@airdistrib.za\nSubject: _____ agreement\n\nDear Mr Steinbosch, I'm very sorry that our _____ agreement has not been a success. Sales have been falling, with quality of what we manufacture together in South Africa a big issue, as you know ...",
+          "kind": "word_bank",
+          "slots": [
+            "joint venture",
+            "joint venture"
+          ],
+          "displayAnswer": "joint venture, joint venture"
+        },
+        {
+          "numberLabel": "b",
+          "prompt": "From: john.wu@sophaircon.hk\nTo: inquiries@johannesburgchamberofcommerce.za\nSubject: _____ of air conditioners\n\nDear Sirs, Sophaircon are manufacturers of environmentally friendly air conditioners with customers in over 80 countries around the world. We are now looking to sell our products for the first time in Africa. We would like to market our air conditioners in South Africa and neighbouring countries through exclusive _____, each with their own sales territory ...",
+          "kind": "word_bank",
+          "slots": [
+            "indirect export",
+            "agents"
+          ],
+          "displayAnswer": "indirect export, agents"
+        },
+        {
+          "numberLabel": "c",
+          "prompt": "From: liu.wen@sophaircon.hk\nTo: dirk.steinbosch@airdistrib.za\nSubject: _____ for air conditioners\n\nDear Mr Steinbosch, It was very nice meeting you in Johannesburg on Tuesday. Thanks again for a very productive discussion! We would like now to draw up a _____ between Sophaircon and Airdistrib so that your company can make our machinery _____ at your plant in Port Elizabeth. If this arrangement is successful, we would consider moving on in a few years to a full _____ agreement between our two companies.",
+          "kind": "word_bank",
+          "slots": [
+            "licensing agreement",
+            "licensing agreement",
+            "under licence",
+            "joint venture"
+          ],
+          "displayAnswer": "licensing agreement, licensing agreement, under licence, joint venture"
+        },
+        {
+          "numberLabel": "Order",
+          "prompt": "Put the three Sophaircon emails (a, b, c) into their probable chronological order.",
+          "kind": "ordering",
+          "correctOrder": [
+            "Email b — Inquiry to Johannesburg Chamber of Commerce seeking exclusive agents for indirect export",
+            "Email c — Proposal to Airdistrib for a licensing agreement (under licence), with a possible future joint venture",
+            "Email a — Message to Airdistrib regretting that the joint venture agreement has not been a success"
+          ],
+          "displayAnswer": "b → c → a"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "29.2",
+      "instruction": "Look at C opposite. Does each of the companies (1–3) below a) have a standard global offering, or b) adapt its products to specific markets?",
+      "sharedChoices": [
+        {
+          "label": "a — have a standard global offering",
+          "value": "a"
+        },
+        {
+          "label": "b — adapt its products to specific markets",
+          "value": "b"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "a car company that offers different interiors for northern Europe, where customers prefer a more 'cosy' feel",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — adapt its products to specific markets"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "a soft drinks company that makes its products sweeter for some markets",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — adapt its products to specific markets"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "a do-it-yourself store chain that sells the same product range in stores on five continents",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — have a standard global offering"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Describe one of the main exporters in your country, where they export to, what they export, etc."
+  ],
+  "overToYouSampleAnswer": [
+    "Rolls Royce is one of the UK's biggest exporters. It makes aircraft engines for civilian and military aircraft, plus turbines for applications such as power generation. It has its main base in Derby, and also has other plants, including one in Bristol. It has about 37,000 employees, 40 per cent outside the UK."
+  ]
+}

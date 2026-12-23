@@ -1,0 +1,315 @@
+{
+  "unit": 66,
+  "category": "Writing",
+  "title": "Business writing 4",
+  "bookTheoryPage": 140,
+  "bookExercisePage": 141,
+  "pdfPages": [
+    141,
+    142
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Linking ideas",
+      "paragraphs": [
+        "Here are some expressions you can use to add one idea to another:",
+        "• Energy from biomass comes mainly in the form of ethanol, which is made from corn (maize). Critics say that maize should only be used as a food source. Moreover, they say that large areas of rainforest have been cleared to make way for maize production around the world.",
+        "• Geothermal energy, using heat from underground springs, only makes a very small contribution to energy use. In addition, geothermal plants are expensive to build and maintain.",
+        "• Tidal power requires installing equipment offshore that is very expensive. What's more, the equipment breaks down frequently due to the violent seas.",
+        "Here are some expressions you can use to compare and contrast one idea with another, or introduce another idea which might seem surprising:",
+        "• The US is well-placed to produce more solar energy. However, solar panels are concentrated in the south and southwest.",
+        "• Wind energy is very clean and efficient. Nevertheless, there is strong opposition from people who object to seeing more wind turbines.",
+        "• Hydroelectric schemes, especially in the western US, such as the Hoover Dam, provide 46 per cent of renewable energy. On the other hand, future development of this form of energy is unlikely, as most of the potential schemes have already been realized."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Forecasts",
+      "paragraphs": [
+        "Look at these ways of expressing future trends.",
+        "By 2050, on current trends:",
+        "1 renewable energy is going to provide about 30 per cent of the country's needs, as opposed to 7 per cent today.",
+        "2 the amount of energy consumed in the US overall will have decreased by 20 per cent — the economy will be bigger, of course, but energy will be used more efficiently.",
+        "3 solar energy should probably represent 20 per cent of renewable energy.",
+        "4 oil, gas and coal might each represent about 20 per cent of total energy use, unless something unexpected happens.",
+        "5 the environmental argument that nuclear energy does not contribute to global warming may win out."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u66-v01",
+      "term": "full contribution",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u66-v02",
+      "term": "however",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• The US is well-placed to produce more solar energy. However, solar panels are concentrated in the south and southwest."
+    },
+    {
+      "id": "u66-v03",
+      "term": "moreover",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Moreover, they say that large areas of rainforest have been cleared to make way for maize production around the world."
+    },
+    {
+      "id": "u66-v04",
+      "term": "nevertheless",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• Wind energy is very clean and efficient. Nevertheless, there is strong opposition from people who object to seeing more wind turbines."
+    },
+    {
+      "id": "u66-v05",
+      "term": "nuclear energy",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "5 the environmental argument that nuclear energy does not contribute to global warming may win out."
+    },
+    {
+      "id": "u66-v06",
+      "term": "In addition",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "In addition, geothermal plants are expensive to build and maintain."
+    },
+    {
+      "id": "u66-v07",
+      "term": "What's more",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "What's more, the equipment breaks down frequently due to the violent seas."
+    },
+    {
+      "id": "u66-v09",
+      "term": "On the other hand",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "On the other hand, future development of this form of energy is unlikely, as most of the potential schemes have already been realized."
+    },
+    {
+      "id": "u66-v10",
+      "term": "on current trends",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "By 2050, on current trends:"
+    },
+    {
+      "id": "u66-v11",
+      "term": "is going to",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "1 renewable energy is going to provide about 30 per cent of the country's needs, as opposed to 7 per cent today."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "66.1",
+      "instruction": "Match the two parts of these sentences containing expressions from A opposite.",
+      "lines": [
+        "1 I can assure you that there are no plans to sell the newspaper division.",
+        "2 A switch of truck suppliers involves the important costs of changing spare part inventories.",
+        "3 IBM studies have indicated that seven per cent of employees believe that technological advancements have improved their ability to balance work and personal life.",
+        "4 Boldness is an essential moral characteristic in a leader, for it generates combat power beyond the physical means at hand.",
+        "5 Older managers were suspicious of the big expansion and later even opposed to internationalization efforts.",
+        "6 These new hotels create employment for local people.",
+        "Options:",
+        "a However, 62 per cent of employees also have growing concerns about technology's impact on the length of the workday.",
+        "b What's more, there are no immediate plans to sell individual newspapers.",
+        "c Moreover, a good leader understands that good leadership is about who you are, not so much about what you do or can do.",
+        "d Nevertheless, the new chairman and new managers were able to persuade the board members and the Koç directors.",
+        "e On the other hand, the animals that you see here will be driven away from their homes.",
+        "f In addition, a client may sometimes incur important risks, especially those of not being fully satisfied with a new supplier."
+      ],
+      "answerKey": [
+        "1 b 2 f 3 a 4 c 5 d 6 e"
+      ]
+    },
+    {
+      "exerciseRef": "66.2",
+      "instruction": "Look at B opposite. Use the same structures (1–5) to make predictions for the future containing these ideas.",
+      "lines": [
+        "By 2050:",
+        "1 electric cars / account for more than half the cars on the road",
+        "2 climate change / not have had the effects predicted today",
+        "3 population growth / level off",
+        "4 nuclear energy / represent 30 per cent of energy production / unless / another big nuclear accident before then",
+        "5 attitudes to personal consumption / change enormously"
+      ],
+      "answerKey": [
+        "By 2050:",
+        "1 Electric cars are going to account for more than half the cars on the road.",
+        "2 Climate change will not have had the effects predicted today.",
+        "3 Population growth should have levelled off.",
+        "4 Nuclear energy might represent 30 per cent of energy production, unless there is another big nuclear accident before then.",
+        "5 Attitudes to personal consumption may have changed enormously."
+      ]
+    },
+    {
+      "exerciseRef": "66.3",
+      "instruction": "Now make alternative forecasts to the ones above in 66.2. (You can use different verbs for each one this time.) The first one has been done as an example.",
+      "lines": [
+        "By 2050:",
+        "2 Climate change / effects predicted today",
+        "3 Population growth / level off",
+        "4 Nuclear energy / 30 per cent of energy production",
+        "5 Attitudes to personal consumption / change enormously"
+      ],
+      "answerKey": [
+        "(sample answers)",
+        "2 Climate change might have had bigger effects than those predicted today.",
+        "3 Population growth may not have levelled off.",
+        "4 Nuclear energy will not represent as much as 30 per cent of energy production — more like 10 per cent.",
+        "5 Attitudes to personal consumption will stay the same."
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "66.1",
+      "instruction": "Match the two parts of these sentences containing expressions from A opposite.",
+      "sharedChoices": [
+        { "label": "a — However, 62 per cent of employees also have growing concerns about technology's impact on the length of the workday.", "value": "a" },
+        { "label": "b — What's more, there are no immediate plans to sell individual newspapers.", "value": "b" },
+        { "label": "c — Moreover, a good leader understands that good leadership is about who you are, not so much about what you do or can do.", "value": "c" },
+        { "label": "d — Nevertheless, the new chairman and new managers were able to persuade the board members and the Koç directors.", "value": "d" },
+        { "label": "e — On the other hand, the animals that you see here will be driven away from their homes.", "value": "e" },
+        { "label": "f — In addition, a client may sometimes incur important risks, especially those of not being fully satisfied with a new supplier.", "value": "f" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "I can assure you that there are no plans to sell the newspaper division.",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — What's more, there are no immediate plans to sell individual newspapers."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "A switch of truck suppliers involves the important costs of changing spare part inventories.",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — In addition, a client may sometimes incur important risks, especially those of not being fully satisfied with a new supplier."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "IBM studies have indicated that seven per cent of employees believe that technological advancements have improved their ability to balance work and personal life.",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — However, 62 per cent of employees also have growing concerns about technology's impact on the length of the workday."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Boldness is an essential moral characteristic in a leader, for it generates combat power beyond the physical means at hand.",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — Moreover, a good leader understands that good leadership is about who you are, not so much about what you do or can do."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Older managers were suspicious of the big expansion and later even opposed to internationalization efforts.",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — Nevertheless, the new chairman and new managers were able to persuade the board members and the Koç directors."
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "These new hotels create employment for local people.",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — On the other hand, the animals that you see here will be driven away from their homes."
+        }
+      ]
+    },
+    {
+      "exerciseRef": "66.2",
+      "instruction": "Look at B opposite. Use the same structures (1–5) to make predictions for the future containing these ideas.",
+      "contextPassage": "Structures from B opposite (By 2050, on current trends):\n1 ... is / are going to ...\n2 ... will (not) have ...\n3 ... should (probably / have) ...\n4 ... might ..., unless ...\n5 ... may (have) ...",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "By 2050: electric cars / account for more than half the cars on the road",
+          "kind": "self_check",
+          "displayAnswer": "Electric cars are going to account for more than half the cars on the road."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "By 2050: climate change / not have had the effects predicted today",
+          "kind": "self_check",
+          "displayAnswer": "Climate change will not have had the effects predicted today."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "By 2050: population growth / level off",
+          "kind": "self_check",
+          "displayAnswer": "Population growth should have levelled off."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "By 2050: nuclear energy / represent 30 per cent of energy production / unless / another big nuclear accident before then",
+          "kind": "self_check",
+          "displayAnswer": "Nuclear energy might represent 30 per cent of energy production, unless there is another big nuclear accident before then."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "By 2050: attitudes to personal consumption / change enormously",
+          "kind": "self_check",
+          "displayAnswer": "Attitudes to personal consumption may have changed enormously."
+        }
+      ]
+    },
+    {
+      "exerciseRef": "66.3",
+      "instruction": "Now make alternative forecasts to the ones above in 66.2. (You can use different verbs for each one this time.) The first one has been done as an example.",
+      "contextPassage": "Example (item 1 — original prediction: electric cars are going to account for more than half the cars on the road):\nAlternative forecast: By 2050, electric cars probably won't account for more than half the cars on the road.",
+      "questions": [
+        {
+          "numberLabel": "2",
+          "prompt": "Write an alternative forecast for: By 2050 — climate change / the effects predicted today",
+          "kind": "self_check",
+          "displayAnswer": "Climate change might have had bigger effects than those predicted today."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Write an alternative forecast for: By 2050 — population growth / level off",
+          "kind": "self_check",
+          "displayAnswer": "Population growth may not have levelled off."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Write an alternative forecast for: By 2050 — nuclear energy / 30 per cent of energy production",
+          "kind": "self_check",
+          "displayAnswer": "Nuclear energy will not represent as much as 30 per cent of energy production — more like 10 per cent."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Write an alternative forecast for: By 2050 — attitudes to personal consumption / change enormously",
+          "kind": "self_check",
+          "displayAnswer": "Attitudes to personal consumption will stay the same."
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Make some forecasts about trends in your own profession or industry, or one you would like to work in."
+  ],
+  "overToYouSampleAnswer": []
+}

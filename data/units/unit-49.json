@@ -1,0 +1,674 @@
+{
+  "unit": 49,
+  "category": "Corporate Responsibility",
+  "title": "Corporate social responsibility",
+  "bookTheoryPage": 106,
+  "bookExercisePage": 107,
+  "pdfPages": [
+    107,
+    108
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Ethics",
+      "paragraphs": [
+        "Ethics (countable) are moral beliefs about what is right or wrong. Ethics (uncountable) is the study of this.",
+        "The related adjective is ethical. Here are some frequent combinations:",
+        "• ethical behaviour — doing things that are morally right",
+        "• ethical lapse — temporary failure to act in the correct way",
+        "• ethical dilemma — a choice between two actions that might both be morally wrong",
+        "• ethical standard — a rule for moral behaviour in a particular area",
+        "• ethical stance — a stated opinion about the right thing to do in a particular situation",
+        "• ethical issue — an area where moral behaviour is important"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Accountability and transparency",
+      "paragraphs": [
+        "Individuals and organizations should be accountable — completely open about what they do and able to explain their actions. Dealings — business transactions — should be transparent — not hidden or secret — and explainable in a way that can be understood by outsiders. Companies may say that their managers and employees should act with integrity and, more formally, probity — complete honesty — and that they do not tolerate any form of professional misconduct. People expect the behaviour of organizations to be above board — completely open and honest."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Corporate social responsibility",
+      "paragraphs": [
+        "Companies have long had codes of ethics and codes of conduct saying how their managers and employees should behave. Now they are looking at these issues in more systematic ways. They are designating executives to oversee the whole area of corporate social responsibility (CSR), which relates to the following areas, among others:",
+        "a employment and community: they want to pay attention to things that affect the well-being of everyone, not just their employees, in the areas where the company has its plants, offices and other activities.",
+        "b environmental protection: they want to conduct business in ways that protect the environment, for example to ensure that the company does not cause pollution of the air, rivers, etc. and does not endanger plant and animal life or contribute to climate change (see Units 50 and 51).",
+        "c winning new business: they want, for example, to get business without engaging in corruption, for example offering bribes — money given to someone so that they behave unethically.",
+        "Companies want to be seen as good corporate citizens, with activities that are beneficial not only for their stakeholders (see Unit 14) but for the community and society as a whole."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u49-v01",
+      "term": "above board",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Completely open and honest",
+      "context": "People expect the behaviour of organizations to be above board — completely open and honest."
+    },
+    {
+      "id": "u49-v02",
+      "term": "accountability",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u49-v03",
+      "term": "accountable",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Completely open about what they do and able to explain their actions",
+      "context": "Individuals and organizations should be accountable — completely open about what they do and able to explain their actions."
+    },
+    {
+      "id": "u49-v04",
+      "term": "act with integrity",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies may say that their managers and employees should act with integrity and, more formally, probity — complete honesty — and that they do not tolerate any form of professional misconduct."
+    },
+    {
+      "id": "u49-v05",
+      "term": "act with probity",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies may say that their managers and employees should act with integrity and, more formally, probity — complete honesty — and that they do not tolerate any form of professional misconduct."
+    },
+    {
+      "id": "u49-v06",
+      "term": "bribe",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "c winning new business: they want, for example, to get business without engaging in corruption, for example offering bribes — money given to someone so that they behave unethically."
+    },
+    {
+      "id": "u49-v07",
+      "term": "climate change",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "b environmental protection: they want to conduct business in ways that protect the environment, for example to ensure that the company does not cause pollution of the air, rivers, etc. and does not endanger plant and animal life or contribute to climate change (see Units 50 and 51)."
+    },
+    {
+      "id": "u49-v08",
+      "term": "code of conduct",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies have long had codes of ethics and codes of conduct saying how their managers and employees should behave."
+    },
+    {
+      "id": "u49-v09",
+      "term": "code of ethics",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies have long had codes of ethics and codes of conduct saying how their managers and employees should behave."
+    },
+    {
+      "id": "u49-v10",
+      "term": "corporate citizen",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies want to be seen as good corporate citizens, with activities that are beneficial not only for their stakeholders (see Unit 14) but for the community and society as a whole."
+    },
+    {
+      "id": "u49-v11",
+      "term": "corporate social responsibility (CSR)",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "They are designating executives to oversee the whole area of corporate social responsibility (CSR), which relates to the following areas, among others:"
+    },
+    {
+      "id": "u49-v12",
+      "term": "corruption",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "c winning new business: they want, for example, to get business without engaging in corruption, for example offering bribes — money given to someone so that they behave unethically."
+    },
+    {
+      "id": "u49-v13",
+      "term": "CSR (corporate social responsibility)",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "They are designating executives to oversee the whole area of corporate social responsibility (CSR), which relates to the following areas, among others:"
+    },
+    {
+      "id": "u49-v14",
+      "term": "dealings",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Business transactions",
+      "context": "Dealings — business transactions — should be transparent — not hidden or secret — and explainable in a way that can be understood by outsiders."
+    },
+    {
+      "id": "u49-v15",
+      "term": "employment and community",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Paying attention to things that affect the well-being of everyone, not just employees, in the areas where the company operates",
+      "context": "a employment and community: they want to pay attention to things that affect the well-being of everyone, not just their employees, in the areas where the company has its plants, offices and other activities."
+    },
+    {
+      "id": "u49-v16",
+      "term": "environmental protection",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Conducting business in ways that protect the environment, for example avoiding pollution and not contributing to climate change",
+      "context": "b environmental protection: they want to conduct business in ways that protect the environment, for example to ensure that the company does not cause pollution of the air, rivers, etc. and does not endanger plant and animal life or contribute to climate change (see Units 50 and 51)."
+    },
+    {
+      "id": "u49-v17",
+      "term": "ethical behaviour",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Doing things that are morally right",
+      "context": "• ethical behaviour — doing things that are morally right"
+    },
+    {
+      "id": "u49-v18",
+      "term": "ethical dilemma",
+      "section": "A",
+      "inIndex": true,
+      "definition": "A choice between two actions that might both be morally wrong",
+      "context": "• ethical dilemma — a choice between two actions that might both be morally wrong"
+    },
+    {
+      "id": "u49-v19",
+      "term": "ethical issue",
+      "section": "A",
+      "inIndex": true,
+      "definition": "An area where moral behaviour is important",
+      "context": "• ethical issue — an area where moral behaviour is important"
+    },
+    {
+      "id": "u49-v20",
+      "term": "ethical lapse",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Temporary failure to act in the correct way",
+      "context": "• ethical lapse — temporary failure to act in the correct way"
+    },
+    {
+      "id": "u49-v21",
+      "term": "ethical stance",
+      "section": "A",
+      "inIndex": true,
+      "definition": "A stated opinion about the right thing to do in a particular situation",
+      "context": "• ethical stance — a stated opinion about the right thing to do in a particular situation"
+    },
+    {
+      "id": "u49-v22",
+      "term": "ethical standard",
+      "section": "A",
+      "inIndex": true,
+      "definition": "A rule for moral behaviour in a particular area",
+      "context": "• ethical standard — a rule for moral behaviour in a particular area"
+    },
+    {
+      "id": "u49-v23",
+      "term": "ethically managed company",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u49-v24",
+      "term": "impact on society",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u49-v25",
+      "term": "integrity",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies may say that their managers and employees should act with integrity and, more formally, probity — complete honesty — and that they do not tolerate any form of professional misconduct."
+    },
+    {
+      "id": "u49-v26",
+      "term": "pollution",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "b environmental protection: they want to conduct business in ways that protect the environment, for example to ensure that the company does not cause pollution of the air, rivers, etc. and does not endanger plant and animal life or contribute to climate change (see Units 50 and 51)."
+    },
+    {
+      "id": "u49-v27",
+      "term": "probity",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Complete honesty",
+      "context": "Companies may say that their managers and employees should act with integrity and, more formally, probity — complete honesty — and that they do not tolerate any form of professional misconduct."
+    },
+    {
+      "id": "u49-v28",
+      "term": "professional misconduct",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies may say that their managers and employees should act with integrity and, more formally, probity — complete honesty — and that they do not tolerate any form of professional misconduct."
+    },
+    {
+      "id": "u49-v29",
+      "term": "stakeholder",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies want to be seen as good corporate citizens, with activities that are beneficial not only for their stakeholders (see Unit 14) but for the community and society as a whole."
+    },
+    {
+      "id": "u49-v30",
+      "term": "transparency",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u49-v31",
+      "term": "transparent",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Not hidden or secret",
+      "context": "Dealings — business transactions — should be transparent — not hidden or secret — and explainable in a way that can be understood by outsiders."
+    },
+    {
+      "id": "u49-v32",
+      "term": "unethically",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "c winning new business: they want, for example, to get business without engaging in corruption, for example offering bribes — money given to someone so that they behave unethically."
+    },
+    {
+      "id": "u49-v33",
+      "term": "win new business",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "c winning new business: they want, for example, to get business without engaging in corruption, for example offering bribes — money given to someone so that they behave unethically."
+    },
+    {
+      "id": "u49-v34",
+      "term": "Ethics",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Ethics (countable) are moral beliefs about what is right or wrong."
+    },
+    {
+      "id": "u49-v35",
+      "term": "ethical",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "The related adjective is ethical."
+    },
+    {
+      "id": "u49-v36",
+      "term": "behaviour",
+      "section": "A",
+      "inIndex": false,
+      "definition": "doing things that are morally right",
+      "context": "• ethical behaviour — doing things that are morally right"
+    },
+    {
+      "id": "u49-v37",
+      "term": "lapse",
+      "section": "A",
+      "inIndex": false,
+      "definition": "temporary failure to act in the correct way",
+      "context": "• ethical lapse — temporary failure to act in the correct way"
+    },
+    {
+      "id": "u49-v38",
+      "term": "dilemma",
+      "section": "A",
+      "inIndex": false,
+      "definition": "a choice between two actions that might both be morally wrong",
+      "context": "• ethical dilemma — a choice between two actions that might both be morally wrong"
+    },
+    {
+      "id": "u49-v39",
+      "term": "standard",
+      "section": "A",
+      "inIndex": false,
+      "definition": "a rule for moral behaviour in a particular area",
+      "context": "• ethical standard — a rule for moral behaviour in a particular area"
+    },
+    {
+      "id": "u49-v40",
+      "term": "stance",
+      "section": "A",
+      "inIndex": false,
+      "definition": "a stated opinion about the right thing to do in a particular situation",
+      "context": "• ethical stance — a stated opinion about the right thing to do in a particular situation"
+    },
+    {
+      "id": "u49-v41",
+      "term": "issue",
+      "section": "A",
+      "inIndex": false,
+      "definition": "an area where moral behaviour is important",
+      "context": "• ethical issue — an area where moral behaviour is important"
+    },
+    {
+      "id": "u49-v42",
+      "term": "codes of ethics",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Companies have long had codes of ethics and codes of conduct saying how their managers and employees should behave."
+    },
+    {
+      "id": "u49-v47",
+      "term": "environment",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "b environmental protection: they want to conduct business in ways that protect the environment, for example to ensure that the company does not cause pollution of the air, rivers, etc. and does not endanger plant and animal life or contribute to climate change (see Units 50 and 51)."
+    },
+    {
+      "id": "u49-v48",
+      "term": "endanger",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "b environmental protection: they want to conduct business in ways that protect the environment, for example to ensure that the company does not cause pollution of the air, rivers, etc. and does not endanger plant and animal life or contribute to climate change (see Units 50 and 51)."
+    },
+    {
+      "id": "u49-v49",
+      "term": "winning new business",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Getting business without engaging in corruption, for example offering bribes",
+      "context": "c winning new business: they want, for example, to get business without engaging in corruption, for example offering bribes — money given to someone so that they behave unethically."
+    },
+    {
+      "id": "u49-v50",
+      "term": "bribes",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Money given to someone so that they behave unethically",
+      "context": "c winning new business: they want, for example, to get business without engaging in corruption, for example offering bribes — money given to someone so that they behave unethically."
+    },
+    {
+      "id": "u49-v51",
+      "term": "corporate citizens",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Companies want to be seen as good corporate citizens, with activities that are beneficial not only for their stakeholders (see Unit 14) but for the community and society as a whole."
+    },
+    {
+      "id": "u49-v52",
+      "term": "stakeholders",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Companies want to be seen as good corporate citizens, with activities that are beneficial not only for their stakeholders (see Unit 14) but for the community and society as a whole."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "49.1",
+      "instruction": "Match the two parts of these sentences containing expressions from A opposite.",
+      "lines": [
+        "1 'We are committed to the highest ethical",
+        "2 Is ethical",
+        "3 There were questionable ethical",
+        "4 They tightened the city's ethics policy after a string of ethical",
+        "5 'As a bank with a strong ethical",
+        "6 He's dealing with the ethical",
+        "Options:",
+        "a stance, we are always looking to reduce the amount of paper we use.'",
+        "b lapses came to light, including city managers hiring their relatives.",
+        "c behaviour in business affairs different from everyday behaviour in the family or community?",
+        "d dilemma of whether to disclose to a buyer that the house might soon be demolished to make way for a new road.",
+        "e standards and to promoting our medications only for approved uses,' the company spokesperson said.",
+        "f issues, including whether he helped a company that hired his brother as a lobbyist."
+      ],
+      "answerKey": [
+        "1 e 2 c 3 f 4 b 5 a 6 d"
+      ]
+    },
+    {
+      "exerciseRef": "49.2",
+      "instruction": "Complete the sentences with expressions from B opposite.",
+      "lines": [
+        "1 His lawyers have argued that the transactions were completely above _____, and approved by the other directors.",
+        "2 The code of professional conduct requires directors to act with _____ and _____, and to accept that failure to comply carries the threat of fines.",
+        "3 It faces the most serious charges of _____ yet brought against a big accountancy firm, with claims that it deliberately concealed evidence of fraud.",
+        "4 We are totally _____ about the methods that we use, so it would be hard for us to hide the fact if we were not giving the correct numbers in our findings.",
+        "5 The city's officials ought to be held far more _____ than they are today for what they spend and how."
+      ],
+      "answerKey": [
+        "1 board",
+        "2 integrity, probity",
+        "3 professional misconduct",
+        "4 transparent",
+        "5 accountable"
+      ]
+    },
+    {
+      "exerciseRef": "49.3",
+      "instruction": "Match the ideas (1-5) in the article with the points (a-c) in C opposite.",
+      "lines": [
+        "CSR: MORE THAN PUBLIC RELATIONS",
+        "(1) Global greenhouse gas emissions continue to rise. (2) Disease wreaks havoc across entire continents. A host of seemingly intractable issues confront governments around the world, who are sometimes unable to effect positive changes.",
+        "With the emergence of companies as some of the most powerful institutions for innovation and social change, more (3) shareholders, regulators, customers and corporate partners are increasingly interested in understanding the impact of these organizations' regular activities upon the community and its natural resources.",
+        "With the world's largest 800 non-financial companies accounting for as much economic output as the world's poorest 144 countries, the importance of these organizations in addressing (4) trade imbalances and income inequality is key.",
+        "In public opinion surveys, consumers admit they prefer to buy products and services from companies they feel are socially responsible (72 per cent), and that they sell the shares of companies that are not (27 per cent). Challenging the notion that companies' only responsibility is to make a profit, executives are increasingly seeking ways to combine (5) economic gain with social well-being in ways that will produce more customer loyalty, better relationships with regulators, and many other advantages. CSR practices may, in fact, prove pivotal to the success of a company."
+      ],
+      "answerKey": [
+        "1 b 2 a 3 a 4 a 5 c"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "49.1",
+      "instruction": "Match the two parts of these sentences containing expressions from A opposite.",
+      "sharedChoices": [
+        {
+          "label": "a — stance, we are always looking to reduce the amount of paper we use.'",
+          "value": "a"
+        },
+        {
+          "label": "b — lapses came to light, including city managers hiring their relatives.",
+          "value": "b"
+        },
+        {
+          "label": "c — behaviour in business affairs different from everyday behaviour in the family or community?",
+          "value": "c"
+        },
+        {
+          "label": "d — dilemma of whether to disclose to a buyer that the house might soon be demolished to make way for a new road.",
+          "value": "d"
+        },
+        {
+          "label": "e — standards and to promoting our medications only for approved uses,' the company spokesperson said.",
+          "value": "e"
+        },
+        {
+          "label": "f — issues, including whether he helped a company that hired his brother as a lobbyist.",
+          "value": "f"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "'We are committed to the highest ethical ...",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — standards and to promoting our medications only for approved uses,' the company spokesperson said."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Is ethical ...",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — behaviour in business affairs different from everyday behaviour in the family or community?"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "There were questionable ethical ...",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — issues, including whether he helped a company that hired his brother as a lobbyist."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "They tightened the city's ethics policy after a string of ethical ...",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — lapses came to light, including city managers hiring their relatives."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "'As a bank with a strong ethical ...",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — stance, we are always looking to reduce the amount of paper we use.'"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "He's dealing with the ethical ...",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — dilemma of whether to disclose to a buyer that the house might soon be demolished to make way for a new road."
+        }
+      ]
+    },
+    {
+      "exerciseRef": "49.2",
+      "instruction": "Complete the sentences with expressions from B opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "His lawyers have argued that the transactions were completely above _____, and approved by the other directors.",
+          "kind": "word_bank",
+          "slots": [
+            "board"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "The code of professional conduct requires directors to act with _____ and _____, and to accept that failure to comply carries the threat of fines.",
+          "kind": "word_bank",
+          "slots": [
+            "integrity",
+            "probity"
+          ],
+          "swapOrderOk": true
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "It faces the most serious charges of _____ yet brought against a big accountancy firm, with claims that it deliberately concealed evidence of fraud.",
+          "kind": "word_bank",
+          "slots": [
+            "professional misconduct"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "We are totally _____ about the methods that we use, so it would be hard for us to hide the fact if we were not giving the correct numbers in our findings.",
+          "kind": "word_bank",
+          "slots": [
+            "transparent"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "The city's officials ought to be held far more _____ than they are today for what they spend and how.",
+          "kind": "word_bank",
+          "slots": [
+            "accountable"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "49.3",
+      "instruction": "Match the ideas (1-5) in the article with the points (a-c) in C opposite.",
+      "contextPassage": "CSR: MORE THAN PUBLIC RELATIONS\n\n(1) Global greenhouse gas emissions continue to rise. (2) Disease wreaks havoc across entire continents. A host of seemingly intractable issues confront governments around the world, who are sometimes unable to effect positive changes.\n\nWith the emergence of companies as some of the most powerful institutions for innovation and social change, more (3) shareholders, regulators, customers and corporate partners are increasingly interested in understanding the impact of these organizations' regular activities upon the community and its natural resources.\n\nWith the world's largest 800 non-financial companies accounting for as much economic output as the world's poorest 144 countries, the importance of these organizations in addressing (4) trade imbalances and income inequality is key.\n\nIn public opinion surveys, consumers admit they prefer to buy products and services from companies they feel are socially responsible (72 per cent), and that they sell the shares of companies that are not (27 per cent). Challenging the notion that companies' only responsibility is to make a profit, executives are increasingly seeking ways to combine (5) economic gain with social well-being in ways that will produce more customer loyalty, better relationships with regulators, and many other advantages. CSR practices may, in fact, prove pivotal to the success of a company.",
+      "sharedChoices": [
+        {
+          "label": "a — employment and community",
+          "value": "a"
+        },
+        {
+          "label": "b — environmental protection",
+          "value": "b"
+        },
+        {
+          "label": "c — winning new business",
+          "value": "c"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Global greenhouse gas emissions continue to rise.",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — environmental protection"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Disease wreaks havoc across entire continents.",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — employment and community"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "shareholders, regulators, customers and corporate partners",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — employment and community"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "trade imbalances and income inequality",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — employment and community"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "economic gain with social well-being",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — winning new business"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Think of a particular ethical issue that concerns you. Write a letter to a company asking what its policy is on this issue."
+  ],
+  "overToYouSampleAnswer": [
+    "I'm writing about your company's continued pollution of our local river. This has been going on for some years now, with obvious effects on wildlife: there are dead fish floating on the surface, for example. Your company says that it wants to be seen as a good corporate citizen, but your apparent disregard for the environment makes it hard to believe that you are sincere in this. What actions will you be taking to improve the situation?"
+  ]
+}

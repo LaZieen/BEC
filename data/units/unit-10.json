@@ -1,0 +1,594 @@
+{
+  "unit": 10,
+  "category": "The Human Dimension",
+  "title": "The right skills",
+  "bookTheoryPage": 28,
+  "bookExercisePage": 29,
+  "pdfPages": [
+    29,
+    30
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Hard and soft skills",
+      "paragraphs": [
+        "For a long time, hard skills — for example, skills in technical subjects — were considered the most important thing in business. But more and more, people are realizing the importance of soft skills — the skills you need to work with other people, and in the case of managers, to manage people in tactful and non-authoritarian, non-dictatorial ways. These are some of the emotional competencies that are becoming important."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Emotional intelligence 1",
+      "paragraphs": [
+        "The ideas behind emotional intelligence (EI) were first put forward in the 1980s, and later developed by Daniel Goleman. He says that EI is made up of:",
+        "a self-awareness — examining how your emotions affect your performance: being self-confident about your capabilities, values and goals; using your values to guide decision-making",
+        "b self-regulation — the ability to control yourself and to think before you act: controlling your temper and handling impulses — sudden desires to do things you may later regret",
+        "c motivation — ability to take the initiative — do things without being told to: enjoying challenge and stimulation; the drive to work and succeed (see Unit 2); optimism",
+        "d empathy — avoiding the tendency to stereotype others — have unfair ideas about them not based on facts: being aware of cultural differences (see Units 60-62)",
+        "e social skills — the ability to communicate and to relate to others: the use of influencing skills such as persuasion; cooperation — working well with others; dispute resolution — the ability to solve arguments; good communication with others, including employees; listening skills; negotiation",
+        "A measure of someone's intelligence is their intelligence quotient (IQ). Similarly, a measure of someone's emotional awareness and self-awareness is their emotional quotient (EQ)."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Emotional intelligence 2",
+      "paragraphs": [
+        "Other researchers have identified three main areas of emotional intelligence, containing seven traits — characteristics — in these categories:",
+        "• drivers — traits that make people do things: motivation and decisiveness — the ability to take decisions when necessary",
+        "• constrainers — traits that control in a good way what people do: conscientiousness — putting a lot of effort into your work and doing everything to the best of your ability; and integrity — honesty",
+        "• enablers — traits that help people to perform and succeed: sensitivity — knowing how others feel; influence and self-awareness"
+      ]
+    }
+  ],
+  "footnotes": [
+    "1 John D. Mayer and Peter Salovey: Emotional Intelligence: Key Readings, National Professional Resources, 2004.",
+    "2 Daniel Goleman: Emotional Intelligence: Why it can matter more than IQ, Bloomsbury, 1996.",
+    "3 Malcolm Higgs and Victor Dulewicz: Making Sense of Emotional Intelligence, NFR Nelson, 1999."
+  ],
+  "vocabulary": [
+    {
+      "id": "u10-v01",
+      "term": "conscientiousness",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Putting a lot of effort into your work and doing everything to the best of your ability",
+      "context": "• constrainers — traits that control in a good way what people do: conscientiousness — putting a lot of effort into your work and doing everything to the best of your ability; and integrity — honesty"
+    },
+    {
+      "id": "u10-v02",
+      "term": "cultural differences",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "d empathy — avoiding the tendency to stereotype others — have unfair ideas about them not based on facts: being aware of cultural differences (see Units 60-62)"
+    },
+    {
+      "id": "u10-v03",
+      "term": "decisiveness",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The ability to take decisions when necessary",
+      "context": "• drivers — traits that make people do things: motivation and decisiveness — the ability to take decisions when necessary"
+    },
+    {
+      "id": "u10-v04",
+      "term": "dispute resolution",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The ability to solve arguments",
+      "context": "e social skills — the ability to communicate and to relate to others: the use of influencing skills such as persuasion; cooperation — working well with others; dispute resolution — the ability to solve arguments; good communication with others, including employees; listening skills; negotiation"
+    },
+    {
+      "id": "u10-v05",
+      "term": "driver",
+      "section": "C",
+      "inIndex": true,
+      "definition": "A trait that makes people do things: motivation and decisiveness",
+      "context": "• drivers — traits that make people do things: motivation and decisiveness — the ability to take decisions when necessary"
+    },
+    {
+      "id": "u10-v06",
+      "term": "EI (emotional intelligence)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Emotional awareness made up of self-awareness, self-regulation, motivation, empathy, and social skills",
+      "context": "The ideas behind emotional intelligence (EI) were first put forward in the 1980s, and later developed by Daniel Goleman. He says that EI is made up of:"
+    },
+    {
+      "id": "u10-v07",
+      "term": "emotional",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These are some of the emotional competencies that are becoming important."
+    },
+    {
+      "id": "u10-v08",
+      "term": "emotional competencies",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These are some of the emotional competencies that are becoming important."
+    },
+    {
+      "id": "u10-v09",
+      "term": "emotional quotient (EQ)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "A measure of someone's emotional awareness and self-awareness",
+      "context": "Similarly, a measure of someone's emotional awareness and self-awareness is their emotional quotient (EQ)."
+    },
+    {
+      "id": "u10-v10",
+      "term": "empathy",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Avoiding the tendency to stereotype others and being aware of cultural differences",
+      "context": "d empathy — avoiding the tendency to stereotype others — have unfair ideas about them not based on facts: being aware of cultural differences (see Units 60-62)"
+    },
+    {
+      "id": "u10-v11",
+      "term": "EQ (emotional quotient)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "A measure of someone's emotional awareness and self-awareness",
+      "context": "Similarly, a measure of someone's emotional awareness and self-awareness is their emotional quotient (EQ)."
+    },
+    {
+      "id": "u10-v12",
+      "term": "hard skills",
+      "section": "A",
+      "inIndex": true,
+      "definition": "For example, skills in technical subjects",
+      "context": "For a long time, hard skills — for example, skills in technical subjects — were considered the most important thing in business."
+    },
+    {
+      "id": "u10-v13",
+      "term": "impulse",
+      "section": "B",
+      "inIndex": true,
+      "definition": "A sudden desire to do something you may later regret",
+      "context": "b self-regulation — the ability to control yourself and to think before you act: controlling your temper and handling impulses — sudden desires to do things you may later regret"
+    },
+    {
+      "id": "u10-v14",
+      "term": "influence",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "• enablers — traits that help people to perform and succeed: sensitivity — knowing how others feel; influence and self-awareness"
+    },
+    {
+      "id": "u10-v15",
+      "term": "initiative",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Do things without being told to",
+      "context": "c motivation — ability to take the initiative — do things without being told to: enjoying challenge and stimulation; the drive to work and succeed (see Unit 2); optimism"
+    },
+    {
+      "id": "u10-v16",
+      "term": "integrity",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Honesty",
+      "context": "• constrainers — traits that control in a good way what people do: conscientiousness — putting a lot of effort into your work and doing everything to the best of your ability; and integrity — honesty"
+    },
+    {
+      "id": "u10-v17",
+      "term": "intelligence quotient (IQ)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "A measure of someone's intelligence",
+      "context": "A measure of someone's intelligence is their intelligence quotient (IQ)."
+    },
+    {
+      "id": "u10-v18",
+      "term": "IQ (intelligence quotient)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "A measure of someone's intelligence",
+      "context": "A measure of someone's intelligence is their intelligence quotient (IQ)."
+    },
+    {
+      "id": "u10-v19",
+      "term": "motivation",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Ability to take the initiative — do things without being told to",
+      "context": "c motivation — ability to take the initiative — do things without being told to: enjoying challenge and stimulation; the drive to work and succeed (see Unit 2); optimism"
+    },
+    {
+      "id": "u10-v20",
+      "term": "non-authoritarian",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "But more and more, people are realizing the importance of soft skills — the skills you need to work with other people, and in the case of managers, to manage people in tactful and non-authoritarian, non-dictatorial ways."
+    },
+    {
+      "id": "u10-v21",
+      "term": "non-dictatorial",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "But more and more, people are realizing the importance of soft skills — the skills you need to work with other people, and in the case of managers, to manage people in tactful and non-authoritarian, non-dictatorial ways."
+    },
+    {
+      "id": "u10-v22",
+      "term": "self-awareness",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Examining how your emotions affect your performance",
+      "context": "a self-awareness — examining how your emotions affect your performance: being self-confident about your capabilities, values and goals; using your values to guide decision-making"
+    },
+    {
+      "id": "u10-v23",
+      "term": "self-confident",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "a self-awareness — examining how your emotions affect your performance: being self-confident about your capabilities, values and goals; using your values to guide decision-making"
+    },
+    {
+      "id": "u10-v24",
+      "term": "self-regulation",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The ability to control yourself and to think before you act",
+      "context": "b self-regulation — the ability to control yourself and to think before you act: controlling your temper and handling impulses — sudden desires to do things you may later regret"
+    },
+    {
+      "id": "u10-v25",
+      "term": "sensitivity",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Knowing how others feel",
+      "context": "• enablers — traits that help people to perform and succeed: sensitivity — knowing how others feel; influence and self-awareness"
+    },
+    {
+      "id": "u10-v26",
+      "term": "social skills",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The ability to communicate and to relate to others",
+      "context": "e social skills — the ability to communicate and to relate to others: the use of influencing skills such as persuasion; cooperation — working well with others; dispute resolution — the ability to solve arguments; good communication with others, including employees; listening skills; negotiation"
+    },
+    {
+      "id": "u10-v27",
+      "term": "soft skills",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The skills you need to work with other people, and to manage people in tactful and non-authoritarian, non-dictatorial ways",
+      "context": "But more and more, people are realizing the importance of soft skills — the skills you need to work with other people, and in the case of managers, to manage people in tactful and non-authoritarian, non-dictatorial ways."
+    },
+    {
+      "id": "u10-v28",
+      "term": "stereotype",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Have unfair ideas about people not based on facts",
+      "context": "d empathy — avoiding the tendency to stereotype others — have unfair ideas about them not based on facts: being aware of cultural differences (see Units 60-62)"
+    },
+    {
+      "id": "u10-v29",
+      "term": "stimulation",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "c motivation — ability to take the initiative — do things without being told to: enjoying challenge and stimulation; the drive to work and succeed (see Unit 2); optimism"
+    },
+    {
+      "id": "u10-v30",
+      "term": "tactful",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "But more and more, people are realizing the importance of soft skills — the skills you need to work with other people, and in the case of managers, to manage people in tactful and non-authoritarian, non-dictatorial ways."
+    },
+    {
+      "id": "u10-v31",
+      "term": "trait",
+      "section": "C",
+      "inIndex": true,
+      "definition": "A characteristic",
+      "context": "Other researchers have identified three main areas of emotional intelligence, containing seven traits — characteristics — in these categories:"
+    },
+    {
+      "id": "u10-v32",
+      "term": "competencies",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "These are some of the emotional competencies that are becoming important."
+    },
+    {
+      "id": "u10-v35",
+      "term": "cooperation",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Working well with others",
+      "context": "e social skills — the ability to communicate and to relate to others: the use of influencing skills such as persuasion; cooperation — working well with others; dispute resolution — the ability to solve arguments; good communication with others, including employees; listening skills; negotiation"
+    },
+    {
+      "id": "u10-v40",
+      "term": "constrainers",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Traits that control in a good way what people do: conscientiousness and integrity",
+      "context": "• constrainers — traits that control in a good way what people do: conscientiousness — putting a lot of effort into your work and doing everything to the best of your ability; and integrity — honesty"
+    },
+    {
+      "id": "u10-v41",
+      "term": "enablers",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Traits that help people to perform and succeed: sensitivity, influence and self-awareness",
+      "context": "• enablers — traits that help people to perform and succeed: sensitivity — knowing how others feel; influence and self-awareness"
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "10.1",
+      "instruction": "Look at A opposite. Were hard skills or soft skills mainly required at each of the following stages of a project to design insurance products?",
+      "lines": [
+        "The project manager:",
+        "1 employed someone with a doctorate in mathematics to work on risk probabilities",
+        "2 gave three days off to a team member who said they had family problems at home",
+        "3 analyzed her own feelings of frustration that the project was going too slowly",
+        "4 dealt politely but firmly with a request by her boss to finish the project a month early",
+        "5 did market testing of the product with a number of potential consumers of the product and analyzed the results on computer",
+        "6 did careful research on the internet to find the best advertising agency to launch the product"
+      ],
+      "answerKey": [
+        "1 hard",
+        "2 soft",
+        "3 soft",
+        "4 soft",
+        "5 hard",
+        "6 hard"
+      ]
+    },
+    {
+      "exerciseRef": "10.2",
+      "instruction": "Look at B opposite. To which category (a-e) do each of these aspects of emotional intelligence (1-10) belong?",
+      "lines": [
+        "1 ability to deal with others' emotions, especially group emotions",
+        "2 behaving openly and honestly with others",
+        "3 being guided by personal preferences in choosing goals and seeking out achievement",
+        "4 capacity to start and manage change among people",
+        "5 commitment",
+        "6 controlling your stress by being more positive",
+        "7 learning from your experiences",
+        "8 retaining the ability to think clearly even when under pressure",
+        "9 the ability to see other people's points of view and opinions",
+        "10 understanding yourself, your strengths and weaknesses, and how you appear to others"
+      ],
+      "answerKey": [
+        "1 e 2 d 3 c 4 e 5 c",
+        "6 b 7 a 8 b 9 d 10 a"
+      ]
+    },
+    {
+      "exerciseRef": "10.3",
+      "instruction": "People in a company are talking about their colleagues and managers. Complete what they say with expressions from C opposite.",
+      "lines": [
+        "1 A: Annabelle really knows what her own strengths and weaknesses are. B: Yes, she's got great _____.",
+        "2 A: Ben doesn't work particularly hard and he doesn't pay attention to detail. B: His problem is that he lacks _____.",
+        "3 A: Sofia never does anything to upset anybody. B: I know. She has great _____.",
+        "4 A: When Dan speaks, people listen. B: Yes, he has a lot of _____.",
+        "5 A: Ella has never done anything dishonest. B: You're right. She has a high level of _____.",
+        "6 A: Sam never puts off making decisions. B: That's true. He always acts with great _____.",
+        "7 A: Georgina really puts everything into her work — her job is the only thing that drives her. B: I wish I had her _____."
+      ],
+      "answerKey": [
+        "1 self-awareness",
+        "2 conscientiousness",
+        "3 sensitivity",
+        "4 influence",
+        "5 integrity",
+        "6 decisiveness",
+        "7 motivation"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "10.1",
+      "instruction": "Look at A opposite. Were hard skills or soft skills mainly required at each of the following stages of a project to design insurance products?",
+      "contextPassage": "The project manager:",
+      "sharedChoices": [
+        { "label": "Hard skills", "value": "hard" },
+        { "label": "Soft skills", "value": "soft" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "employed someone with a doctorate in mathematics to work on risk probabilities",
+          "kind": "choice",
+          "correctChoice": "hard",
+          "displayAnswer": "Hard skills"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "gave three days off to a team member who said they had family problems at home",
+          "kind": "choice",
+          "correctChoice": "soft",
+          "displayAnswer": "Soft skills"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "analyzed her own feelings of frustration that the project was going too slowly",
+          "kind": "choice",
+          "correctChoice": "soft",
+          "displayAnswer": "Soft skills"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "dealt politely but firmly with a request by her boss to finish the project a month early",
+          "kind": "choice",
+          "correctChoice": "soft",
+          "displayAnswer": "Soft skills"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "did market testing of the product with a number of potential consumers of the product and analyzed the results on computer",
+          "kind": "choice",
+          "correctChoice": "hard",
+          "displayAnswer": "Hard skills"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "did careful research on the internet to find the best advertising agency to launch the product",
+          "kind": "choice",
+          "correctChoice": "hard",
+          "displayAnswer": "Hard skills"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "10.2",
+      "instruction": "Look at B opposite. To which category (a-e) do each of these aspects of emotional intelligence (1-10) belong?",
+      "sharedChoices": [
+        { "label": "a — Self-awareness", "value": "a" },
+        { "label": "b — Self-regulation", "value": "b" },
+        { "label": "c — Motivation", "value": "c" },
+        { "label": "d — Empathy", "value": "d" },
+        { "label": "e — Social skills", "value": "e" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "ability to deal with others' emotions, especially group emotions",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — Social skills"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "behaving openly and honestly with others",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — Empathy"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "being guided by personal preferences in choosing goals and seeking out achievement",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — Motivation"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "capacity to start and manage change among people",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — Social skills"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "commitment",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — Motivation"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "controlling your stress by being more positive",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — Self-regulation"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "learning from your experiences",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — Self-awareness"
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "retaining the ability to think clearly even when under pressure",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — Self-regulation"
+        },
+        {
+          "numberLabel": "9",
+          "prompt": "the ability to see other people's points of view and opinions",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — Empathy"
+        },
+        {
+          "numberLabel": "10",
+          "prompt": "understanding yourself, your strengths and weaknesses, and how you appear to others",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — Self-awareness"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "10.3",
+      "instruction": "People in a company are talking about their colleagues and managers. Complete what they say with expressions from C opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "A: Annabelle really knows what her own strengths and weaknesses are.\nB: Yes, she's got great _____.",
+          "kind": "word_bank",
+          "slots": ["self-awareness"],
+          "displayAnswer": "self-awareness"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "A: Ben doesn't work particularly hard and he doesn't pay attention to detail.\nB: His problem is that he lacks _____.",
+          "kind": "word_bank",
+          "slots": ["conscientiousness"],
+          "displayAnswer": "conscientiousness"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "A: Sofia never does anything to upset anybody.\nB: I know. She has great _____.",
+          "kind": "word_bank",
+          "slots": ["sensitivity"],
+          "displayAnswer": "sensitivity"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "A: When Dan speaks, people listen.\nB: Yes, he has a lot of _____.",
+          "kind": "word_bank",
+          "slots": ["influence"],
+          "displayAnswer": "influence"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "A: Ella has never done anything dishonest.\nB: You're right. She has a high level of _____.",
+          "kind": "word_bank",
+          "slots": ["integrity"],
+          "displayAnswer": "integrity"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "A: Sam never puts off making decisions.\nB: That's true. He always acts with great _____.",
+          "kind": "word_bank",
+          "slots": ["decisiveness"],
+          "displayAnswer": "decisiveness"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "A: Georgina really puts everything into her work — her job is the only thing that drives her.\nB: I wish I had her _____.",
+          "kind": "word_bank",
+          "slots": ["motivation"],
+          "displayAnswer": "motivation"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Write a description of the soft skills required for your job or one you would like."
+  ],
+  "overToYouSampleAnswer": [
+    "I'm a corporate trainer. I'd like to think that I have soft skills — the ability to work with all sorts of people tactfully and in a non-authoritarian way. Training these days requires these sorts of skills rather than more authoritarian methods."
+  ]
+}

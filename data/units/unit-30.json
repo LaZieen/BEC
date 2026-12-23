@@ -1,0 +1,837 @@
+{
+  "unit": 30,
+  "category": "Logistics",
+  "title": "Supply chain management",
+  "bookTheoryPage": 68,
+  "bookExercisePage": 69,
+  "pdfPages": [
+    69,
+    70
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Manufacturing",
+      "paragraphs": [
+        "Here are some frequent combinations with 'manufacturing':",
+        "sector | the sector that makes things, rather than other sectors of the economy",
+        "plant | a factory",
+        "jobs | work making things, rather than in other sectors",
+        "productivity | the amount produced by each worker, or group of workers",
+        "capacity | their output — the amount that can be made at a particular plant, or at plants as a whole",
+        "operations | activities related to making things",
+        "process | all the stages involved in making something",
+        "Manufacturing plant sounds more modern than factory or works. Fab plant is used to talk about one where hi-tech manufacturing of silicon chips — the main components of computers — takes place. An assembly plant is one where products such as cars are put together on assembly lines.",
+        "A new plant is built and production is ramped up — progressively increased. Perhaps the plant will operate at full capacity — produce as much as it is able to — or below capacity. A plant that is not operating at all is idle.",
+        "Manufacturing operations depend on networks of suppliers of raw materials, components, etc. that have to be ordered and delivered at the right time. These suppliers make up the supply chain, and organizing and managing it efficiently is supply chain management (see Unit 31)."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Vertical integration",
+      "paragraphs": [
+        "When Ford started making cars, it raised its own sheep to provide wool for the seat covers! This is an example of vertical integration — when a company produces everything internally that it needs, owning all the stages of the supply chain itself.",
+        "Many organizations outsource some of their requirements and buy them in from outside (see Unit 32). The buying-in process is known formally as procurement.",
+        "In advanced manufacturing, suppliers are integrated into a manufacturer's information systems. They often deliver required parts just-in-time, eliminating the need for warehousing — handling and storage in expensive warehouses. Managers from the manufacturer often supervise the supplier's own production lines. This leads to clusters — groups — of suppliers located very near the manufacturer, their main or only customer. Plants such as these that provide components to only one nearby manufacturer are captive plants."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Retailing",
+      "paragraphs": [
+        "Services such as retail that involve the movement of physical goods also depend, of course, on managing the supply chain efficiently. The efficient transport or distribution of goods, and their storage, especially in automated warehouses managed by sophisticated computer programs, is known as logistics (see Unit 31)."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u30-v01",
+      "term": "assembly line",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v02",
+      "term": "assembly plant",
+      "section": "A",
+      "inIndex": true,
+      "definition": "One where products such as cars are put together on assembly lines",
+      "context": "An assembly plant is one where products such as cars are put together on assembly lines."
+    },
+    {
+      "id": "u30-v03",
+      "term": "automated warehouse",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v04",
+      "term": "buy in",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v05",
+      "term": "captive",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Plants such as these that provide components to only one nearby manufacturer are captive plants."
+    },
+    {
+      "id": "u30-v06",
+      "term": "cluster",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v07",
+      "term": "components",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Fab plant is used to talk about one where hi-tech manufacturing of silicon chips — the main components of computers — takes place."
+    },
+    {
+      "id": "u30-v08",
+      "term": "distribute",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v09",
+      "term": "distribution",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "The efficient transport or distribution of goods, and their storage, especially in automated warehouses managed by sophisticated computer programs, is known as logistics (see Unit 31)."
+    },
+    {
+      "id": "u30-v10",
+      "term": "handling",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "They often deliver required parts just-in-time, eliminating the need for warehousing — handling and storage in expensive warehouses."
+    },
+    {
+      "id": "u30-v11",
+      "term": "idle",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "A plant that is not operating at all is idle."
+    },
+    {
+      "id": "u30-v12",
+      "term": "integrate into",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v13",
+      "term": "just-in-time",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "They often deliver required parts just-in-time, eliminating the need for warehousing — handling and storage in expensive warehouses."
+    },
+    {
+      "id": "u30-v14",
+      "term": "logistics",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "The efficient transport or distribution of goods, and their storage, especially in automated warehouses managed by sophisticated computer programs, is known as logistics (see Unit 31)."
+    },
+    {
+      "id": "u30-v15",
+      "term": "manufacturing capacity",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v16",
+      "term": "manufacturing jobs",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v17",
+      "term": "manufacturing operations",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Manufacturing operations depend on networks of suppliers of raw materials, components, etc. that have to be ordered and delivered at the right time."
+    },
+    {
+      "id": "u30-v18",
+      "term": "manufacturing plant",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Manufacturing plant sounds more modern than factory or works."
+    },
+    {
+      "id": "u30-v19",
+      "term": "manufacturing process",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v20",
+      "term": "manufacturing productivity",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v21",
+      "term": "manufacturing sector",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v22",
+      "term": "operate at full capacity",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Produce as much as it is able to",
+      "context": "Perhaps the plant will operate at full capacity — produce as much as it is able to — or below capacity."
+    },
+    {
+      "id": "u30-v23",
+      "term": "operate below capacity",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v24",
+      "term": "outsource",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Many organizations outsource some of their requirements and buy them in from outside (see Unit 32)."
+    },
+    {
+      "id": "u30-v25",
+      "term": "procurement",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The buying-in process is known formally as procurement."
+    },
+    {
+      "id": "u30-v26",
+      "term": "production line",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v27",
+      "term": "ramp up",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v28",
+      "term": "raw materials",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Manufacturing operations depend on networks of suppliers of raw materials, components, etc. that have to be ordered and delivered at the right time."
+    },
+    {
+      "id": "u30-v29",
+      "term": "results",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v30",
+      "term": "retailing",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v31",
+      "term": "silicon chip",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v32",
+      "term": "storage",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "They often deliver required parts just-in-time, eliminating the need for warehousing — handling and storage in expensive warehouses."
+    },
+    {
+      "id": "u30-v33",
+      "term": "supplier",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Managers from the manufacturer often supervise the supplier's own production lines."
+    },
+    {
+      "id": "u30-v34",
+      "term": "supply chain",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These suppliers make up the supply chain, and organizing and managing it efficiently is supply chain management (see Unit 31)."
+    },
+    {
+      "id": "u30-v35",
+      "term": "supply chain management",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These suppliers make up the supply chain, and organizing and managing it efficiently is supply chain management (see Unit 31)."
+    },
+    {
+      "id": "u30-v36",
+      "term": "transport",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "The efficient transport or distribution of goods, and their storage, especially in automated warehouses managed by sophisticated computer programs, is known as logistics (see Unit 31)."
+    },
+    {
+      "id": "u30-v37",
+      "term": "vertical integration",
+      "section": "B",
+      "inIndex": true,
+      "definition": "When a company produces everything internally that it needs, owning all the stages of the supply chain itself",
+      "context": "This is an example of vertical integration — when a company produces everything internally that it needs, owning all the stages of the supply chain itself."
+    },
+    {
+      "id": "u30-v38",
+      "term": "warehouse",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u30-v39",
+      "term": "warehousing",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Handling and storage in expensive warehouses",
+      "context": "They often deliver required parts just-in-time, eliminating the need for warehousing — handling and storage in expensive warehouses."
+    },
+    {
+      "id": "u30-v40",
+      "term": "works",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Manufacturing plant sounds more modern than factory or works."
+    },
+    {
+      "id": "u30-v41",
+      "term": "Manufacturing",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Here are some frequent combinations with 'manufacturing':"
+    },
+    {
+      "id": "u30-v42",
+      "term": "sector",
+      "section": "A",
+      "inIndex": false,
+      "definition": "the sector that makes things, rather than other sectors of the economy",
+      "context": "sector | the sector that makes things, rather than other sectors of the economy"
+    },
+    {
+      "id": "u30-v43",
+      "term": "plant",
+      "section": "A",
+      "inIndex": false,
+      "definition": "a factory",
+      "context": "plant | a factory"
+    },
+    {
+      "id": "u30-v44",
+      "term": "jobs",
+      "section": "A",
+      "inIndex": false,
+      "definition": "work making things, rather than in other sectors",
+      "context": "jobs | work making things, rather than in other sectors"
+    },
+    {
+      "id": "u30-v45",
+      "term": "productivity",
+      "section": "A",
+      "inIndex": false,
+      "definition": "the amount produced by each worker, or group of workers",
+      "context": "productivity | the amount produced by each worker, or group of workers"
+    },
+    {
+      "id": "u30-v46",
+      "term": "output",
+      "section": "A",
+      "inIndex": false,
+      "definition": "the amount that can be made at a particular plant, or at plants as a whole",
+      "context": "capacity | their output — the amount that can be made at a particular plant, or at plants as a whole"
+    },
+    {
+      "id": "u30-v47",
+      "term": "capacity",
+      "section": "A",
+      "inIndex": false,
+      "definition": "their output — the amount that can be made at a particular plant, or at plants as a whole",
+      "context": "capacity | their output — the amount that can be made at a particular plant, or at plants as a whole"
+    },
+    {
+      "id": "u30-v48",
+      "term": "operations",
+      "section": "A",
+      "inIndex": false,
+      "definition": "activities related to making things",
+      "context": "operations | activities related to making things"
+    },
+    {
+      "id": "u30-v49",
+      "term": "process",
+      "section": "A",
+      "inIndex": false,
+      "definition": "all the stages involved in making something",
+      "context": "process | all the stages involved in making something"
+    },
+    {
+      "id": "u30-v51",
+      "term": "silicon chips",
+      "section": "A",
+      "inIndex": false,
+      "definition": "The main components of computers",
+      "context": "Fab plant is used to talk about one where hi-tech manufacturing of silicon chips — the main components of computers — takes place."
+    },
+    {
+      "id": "u30-v52",
+      "term": "assembly lines",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "An assembly plant is one where products such as cars are put together on assembly lines."
+    },
+    {
+      "id": "u30-v53",
+      "term": "ramped up",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Progressively increased",
+      "context": "A new plant is built and production is ramped up — progressively increased."
+    },
+    {
+      "id": "u30-v54",
+      "term": "operate",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Perhaps the plant will operate at full capacity — produce as much as it is able to — or below capacity."
+    },
+    {
+      "id": "u30-v55",
+      "term": "at full capacity",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Produce as much as it is able to",
+      "context": "Perhaps the plant will operate at full capacity — produce as much as it is able to — or below capacity."
+    },
+    {
+      "id": "u30-v56",
+      "term": "below capacity",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Perhaps the plant will operate at full capacity — produce as much as it is able to — or below capacity."
+    },
+    {
+      "id": "u30-v58",
+      "term": "supply chain management",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "These suppliers make up the supply chain, and organizing and managing it efficiently is supply chain management (see Unit 31)."
+    },
+    {
+      "id": "u30-v60",
+      "term": "integrated into",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "In advanced manufacturing, suppliers are integrated into a manufacturer's information systems."
+    },
+    {
+      "id": "u30-v62",
+      "term": "warehouses",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "They often deliver required parts just-in-time, eliminating the need for warehousing — handling and storage in expensive warehouses."
+    },
+    {
+      "id": "u30-v63",
+      "term": "production lines",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Managers from the manufacturer often supervise the supplier's own production lines."
+    },
+    {
+      "id": "u30-v64",
+      "term": "clusters",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Groups",
+      "context": "This leads to clusters — groups — of suppliers located very near the manufacturer, their main or only customer."
+    },
+    {
+      "id": "u30-v65",
+      "term": "captive plants",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Plants such as these that provide components to only one nearby manufacturer are captive plants."
+    },
+    {
+      "id": "u30-v66",
+      "term": "retail",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Services such as retail that involve the movement of physical goods also depend, of course, on managing the supply chain efficiently."
+    },
+    {
+      "id": "u30-v67",
+      "term": "transport or distribution",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "The efficient transport or distribution of goods, and their storage, especially in automated warehouses managed by sophisticated computer programs, is known as logistics (see Unit 31)."
+    },
+    {
+      "id": "u30-v68",
+      "term": "automated warehouses",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "The efficient transport or distribution of goods, and their storage, especially in automated warehouses managed by sophisticated computer programs, is known as logistics (see Unit 31)."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "30.1",
+      "instruction": "Match the two parts of these sentences containing expressions from A opposite.",
+      "lines": [
+        "Stems:",
+        "1 The perfume bottle manufacturing",
+        "2 Our improved financial results are due to better manufacturing productivity,",
+        "3 The state has lost about 1,700 manufacturing",
+        "4 Many Hong Kong manufacturers have adopted advanced technology and machinery in the manufacturing",
+        "5 In the manufacturing",
+        "6 The company has twice as much manufacturing",
+        "7 With 2017 revenue of $2.8 billion, the company has manufacturing",
+        "Options:",
+        "a led by our Chief Operating Officer.",
+        "b jobs during the year, continuing a decade-long decline.",
+        "c plant is the only one that the French glass manufacturing giant operates in North America.",
+        "d sector, electronics has become a major export activity.",
+        "e capacity as is needed; the plant has 900,000 square feet of unused space.",
+        "f operations on five continents, and its products are sold in more than 50 countries.",
+        "g process to improve efficiency and product quality."
+      ],
+      "answerKey": [
+        "1 c 2 a 3 b 4 g",
+        "5 d 6 e 7 f"
+      ]
+    },
+    {
+      "exerciseRef": "30.2",
+      "instruction": "Complete the article with these expressions from A and B opposite. Use one expression twice.",
+      "lines": [
+        "Expressions: captive plants · integrated · just-in-time · process · suppliers · warehouse",
+        "When Western businesspeople first went to Japan, they discovered the interlocking relationships between companies and their (1) _____, often funded or owned by a common umbrella organization, the Keiretsu.",
+        "These company partnerships were quite natural, and as the geniuses at Toyota carried out decades of warfare on waste in every part and (2) _____ of their business, what could be more wasteful than supplies on (3) _____ shelves for eventual use?",
+        "Out of Japan came (4) _____ supplies, nerve-racking for traditional Western factory managers. It is still exciting to see less than an hour's supply of car seats stored in a Japanese auto plant, already stacked to match the colour of the cars that are on the production line.",
+        "Behind the handshake between need and supply was something more than (5) _____ computer systems. When Japanese auto companies started manufacturing in Britain, they trained some local UK suppliers to their rigorous needs. But the vital components were made in new (6) _____ built by their usual Japanese (7) _____ close to the British plant."
+      ],
+      "answerKey": [
+        "1 suppliers",
+        "2 process",
+        "3 warehouse",
+        "4 just-in-time",
+        "5 integrated",
+        "6 captive plants",
+        "7 suppliers"
+      ]
+    },
+    {
+      "exerciseRef": "30.3",
+      "instruction": "Complete the table containing expressions from B and C opposite.",
+      "lines": [
+        "Verb | Noun(s)",
+        "retail | _____, retailing",
+        "warehouse | _____, warehousing",
+        "transport | _____, transportation",
+        "distribute | _____",
+        "_____ | outsourcing"
+      ],
+      "answerKey": [
+        "Verb | Noun(s)",
+        "retail | retail, retailing",
+        "warehouse | warehouse, warehousing",
+        "transport | transport, transportation",
+        "distribute | distribution",
+        "outsource | outsourcing"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "30.1",
+      "instruction": "Match the two parts of these sentences containing expressions from A opposite.",
+      "sharedChoices": [
+        {
+          "label": "a — led by our Chief Operating Officer.",
+          "value": "a"
+        },
+        {
+          "label": "b — jobs during the year, continuing a decade-long decline.",
+          "value": "b"
+        },
+        {
+          "label": "c — plant is the only one that the French glass manufacturing giant operates in North America.",
+          "value": "c"
+        },
+        {
+          "label": "d — sector, electronics has become a major export activity.",
+          "value": "d"
+        },
+        {
+          "label": "e — capacity as is needed; the plant has 900,000 square feet of unused space.",
+          "value": "e"
+        },
+        {
+          "label": "f — operations on five continents, and its products are sold in more than 50 countries.",
+          "value": "f"
+        },
+        {
+          "label": "g — process to improve efficiency and product quality.",
+          "value": "g"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "The perfume bottle manufacturing",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — plant is the only one that the French glass manufacturing giant operates in North America."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Our improved financial results are due to better manufacturing productivity,",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — led by our Chief Operating Officer."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The state has lost about 1,700 manufacturing",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — jobs during the year, continuing a decade-long decline."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Many Hong Kong manufacturers have adopted advanced technology and machinery in the manufacturing",
+          "kind": "choice",
+          "correctChoice": "g",
+          "displayAnswer": "g — process to improve efficiency and product quality."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "In the manufacturing",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — sector, electronics has become a major export activity."
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "The company has twice as much manufacturing",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — capacity as is needed; the plant has 900,000 square feet of unused space."
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "With 2017 revenue of $2.8 billion, the company has manufacturing",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — operations on five continents, and its products are sold in more than 50 countries."
+        }
+      ]
+    },
+    {
+      "exerciseRef": "30.2",
+      "instruction": "Complete the article with these expressions from A and B opposite. Use one expression twice.",
+      "contextPassage": "Expressions: captive plants · integrated · just-in-time · process · suppliers · warehouse\n\nWhen Western businesspeople first went to Japan, they discovered the interlocking relationships between companies and their (1) _____, often funded or owned by a common umbrella organization, the Keiretsu.\n\nThese company partnerships were quite natural, and as the geniuses at Toyota carried out decades of warfare on waste in every part and (2) _____ of their business, what could be more wasteful than supplies on (3) _____ shelves for eventual use?\n\nOut of Japan came (4) _____ supplies, nerve-racking for traditional Western factory managers. It is still exciting to see less than an hour's supply of car seats stored in a Japanese auto plant, already stacked to match the colour of the cars that are on the production line.\n\nBehind the handshake between need and supply was something more than (5) _____ computer systems. When Japanese auto companies started manufacturing in Britain, they trained some local UK suppliers to their rigorous needs. But the vital components were made in new (6) _____ built by their usual Japanese (7) _____ close to the British plant.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "When Western businesspeople first went to Japan, they discovered the interlocking relationships between companies and their _____, often funded or owned by a common umbrella organization, the Keiretsu.",
+          "kind": "word_bank",
+          "slots": [
+            "suppliers"
+          ],
+          "displayAnswer": "suppliers"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "... carried out decades of warfare on waste in every part and _____ of their business,",
+          "kind": "word_bank",
+          "slots": [
+            "process"
+          ],
+          "displayAnswer": "process"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "what could be more wasteful than supplies on _____ shelves for eventual use?",
+          "kind": "word_bank",
+          "slots": [
+            "warehouse"
+          ],
+          "displayAnswer": "warehouse"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Out of Japan came _____ supplies, nerve-racking for traditional Western factory managers.",
+          "kind": "word_bank",
+          "slots": [
+            "just-in-time"
+          ],
+          "displayAnswer": "just-in-time"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Behind the handshake between need and supply was something more than _____ computer systems.",
+          "kind": "word_bank",
+          "slots": [
+            "integrated"
+          ],
+          "displayAnswer": "integrated"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "But the vital components were made in new _____",
+          "kind": "word_bank",
+          "slots": [
+            "captive plants"
+          ],
+          "displayAnswer": "captive plants"
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "built by their usual Japanese _____ close to the British plant.",
+          "kind": "word_bank",
+          "slots": [
+            "suppliers"
+          ],
+          "displayAnswer": "suppliers"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "30.3",
+      "instruction": "Complete the table containing expressions from B and C opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Complete the missing verb and noun forms in the table.",
+          "kind": "table_fill",
+          "tableHeaders": [
+            "Verb",
+            "Noun(s)"
+          ],
+          "tableRows": [
+            [
+              "retail",
+              "_____, retailing"
+            ],
+            [
+              "warehouse",
+              "_____, warehousing"
+            ],
+            [
+              "transport",
+              "_____, transportation"
+            ],
+            [
+              "distribute",
+              "_____"
+            ],
+            [
+              "_____",
+              "outsourcing"
+            ]
+          ],
+          "slots": [
+            "retail",
+            "warehouse",
+            "transport",
+            "distribution",
+            "outsource"
+          ],
+          "displayAnswer": "retail, warehouse, transport, distribution, outsource"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Think of a manufacturer in your country and describe its probable supply chain."
+  ],
+  "overToYouSampleAnswer": [
+    "Dell manufactures computers in Lodz, Poland, but many of its suppliers are elsewhere. Many of the components come from China, for example. Components arrive in Gdansk by container ship and are then taken to the plant by truck."
+  ]
+}

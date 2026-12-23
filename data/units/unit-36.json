@@ -1,0 +1,589 @@
+{
+  "unit": 36,
+  "category": "The Internet and Its Uses",
+  "title": "Internet security",
+  "bookTheoryPage": 80,
+  "bookExercisePage": 81,
+  "pdfPages": [
+    81,
+    82
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Attack and defence",
+      "paragraphs": [
+        "Melissa Vorster is a consultant on internet security:",
+        "'I work with companies to try to prevent hackers from infiltrating — illegally penetrating — the companies' computer systems in order to steal or destroy the information on them. Hackers may write programs designed to overload an organization's system with requests for information so that users cannot access it. This is a denial of service attack, and it causes huge inconvenience for customers and lost business for companies.",
+        "'Another problem is viruses. A virus is a small program designed to make computers malfunction, despite the firewalls and anti-virus programs that we install as the technical defences to prevent computers being infected. Computers may also be hijacked — used to send viruses on to other computers. Viruses designed to do this are Trojan horses. These are just some examples of malicious software or malware.'"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Cybercrime",
+      "paragraphs": [
+        "'Cybercrime is criminal activity on the internet. Companies that sell goods and services over the internet need to reassure customers that their credit card details will not be stolen by cybercriminals. Confidential information is encrypted — coded — so that it cannot be read by others. Companies that sell on the internet will display the level of encryption that users of their site benefit from.",
+        "'Internet bank accounts are protected by passwords. Phishing is when criminals try to obtain this information by sending emails that pretend to be from someone's bank, telling them to reconfirm their security details — passwords, etc. — and allowing criminals access to the account. Or they may manage to put spyware on your computer that records passwords, etc. as you type them. This is identity theft.",
+        "'You might get an email telling you that you have won a lottery or that someone's uncle has died and left money that you can claim. These, of course, are scams.'"
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Privacy and confidentiality",
+      "paragraphs": [
+        "'When someone uses the internet, they leave an electronic trail — a record of the sites they visit — and if they buy something, their personal details. This raises issues of privacy and confidentiality. Who should have the right to access and analyze this information?",
+        "'This is all part of the debate about the powers of surveillance — the powers to watch and examine the activities of private individuals — that law enforcement agencies, such as the police, should have. Critics say that the authorities should not snoop into people's private lives; they say that there are big issues of civil liberties at stake. These are freedoms that ordinary people should have without being watched by Big Brother — a term from George Orwell's novel 1984 describing a society that was under constant surveillance.'"
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u36-v01",
+      "term": "anti-virus program",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u36-v02",
+      "term": "Big Brother",
+      "section": "C",
+      "inIndex": true,
+      "definition": "A term from George Orwell's novel 1984 describing a society that was under constant surveillance",
+      "context": "These are freedoms that ordinary people should have without being watched by Big Brother — a term from George Orwell's novel 1984 describing a society that was under constant surveillance.'"
+    },
+    {
+      "id": "u36-v03",
+      "term": "civil liberties",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Critics say that the authorities should not snoop into people's private lives; they say that there are big issues of civil liberties at stake."
+    },
+    {
+      "id": "u36-v04",
+      "term": "code",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u36-v05",
+      "term": "confidentiality",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "This raises issues of privacy and confidentiality."
+    },
+    {
+      "id": "u36-v06",
+      "term": "electronic trail",
+      "section": "C",
+      "inIndex": true,
+      "definition": "A record of the sites they visit",
+      "context": "'When someone uses the internet, they leave an electronic trail — a record of the sites they visit — and if they buy something, their personal details."
+    },
+    {
+      "id": "u36-v07",
+      "term": "encrypt",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u36-v08",
+      "term": "firewall",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u36-v09",
+      "term": "hacker",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u36-v10",
+      "term": "hijack",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u36-v11",
+      "term": "identity theft",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is identity theft."
+    },
+    {
+      "id": "u36-v12",
+      "term": "infect",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u36-v13",
+      "term": "infiltrate",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u36-v14",
+      "term": "install",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "A virus is a small program designed to make computers malfunction, despite the firewalls and anti-virus programs that we install as the technical defences to prevent computers being infected."
+    },
+    {
+      "id": "u36-v15",
+      "term": "internet security",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Melissa Vorster is a consultant on internet security:"
+    },
+    {
+      "id": "u36-v16",
+      "term": "law enforcement agency",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u36-v17",
+      "term": "malicious software",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These are just some examples of malicious software or malware.'"
+    },
+    {
+      "id": "u36-v18",
+      "term": "malware",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "These are just some examples of malicious software or malware.'"
+    },
+    {
+      "id": "u36-v19",
+      "term": "overload",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Hackers may write programs designed to overload an organization's system with requests for information so that users cannot access it."
+    },
+    {
+      "id": "u36-v20",
+      "term": "password",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u36-v21",
+      "term": "phishing",
+      "section": "B",
+      "inIndex": true,
+      "definition": "When criminals try to obtain passwords by sending emails that pretend to be from someone's bank, telling them to reconfirm their security details",
+      "context": "Phishing is when criminals try to obtain this information by sending emails that pretend to be from someone's bank, telling them to reconfirm their security details — passwords, etc. — and allowing criminals access to the account."
+    },
+    {
+      "id": "u36-v22",
+      "term": "privacy",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "This raises issues of privacy and confidentiality."
+    },
+    {
+      "id": "u36-v23",
+      "term": "scam",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u36-v24",
+      "term": "security details",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Passwords, etc",
+      "context": "Phishing is when criminals try to obtain this information by sending emails that pretend to be from someone's bank, telling them to reconfirm their security details — passwords, etc. — and allowing criminals access to the account."
+    },
+    {
+      "id": "u36-v25",
+      "term": "snoop into",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Critics say that the authorities should not snoop into people's private lives; they say that there are big issues of civil liberties at stake."
+    },
+    {
+      "id": "u36-v26",
+      "term": "spyware",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Or they may manage to put spyware on your computer that records passwords, etc. as you type them."
+    },
+    {
+      "id": "u36-v27",
+      "term": "surveillance",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The powers to watch and examine the activities of private individuals",
+      "context": "'This is all part of the debate about the powers of surveillance — the powers to watch and examine the activities of private individuals — that law enforcement agencies, such as the police, should have."
+    },
+    {
+      "id": "u36-v28",
+      "term": "Trojan horse",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u36-v29",
+      "term": "virus",
+      "section": "A",
+      "inIndex": true,
+      "definition": "A small program designed to make computers malfunction",
+      "context": "A virus is a small program designed to make computers malfunction, despite the firewalls and anti-virus programs that we install as the technical defences to prevent computers being infected."
+    },
+    {
+      "id": "u36-v32",
+      "term": "hackers",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "'I work with companies to try to prevent hackers from infiltrating — illegally penetrating — the companies' computer systems in order to steal or destroy the information on them."
+    },
+    {
+      "id": "u36-v33",
+      "term": "infiltrating",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Illegally penetrating",
+      "context": "'I work with companies to try to prevent hackers from infiltrating — illegally penetrating — the companies' computer systems in order to steal or destroy the information on them."
+    },
+    {
+      "id": "u36-v34",
+      "term": "denial of service attack",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "This is a denial of service attack, and it causes huge inconvenience for customers and lost business for companies."
+    },
+    {
+      "id": "u36-v35",
+      "term": "viruses",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "'Another problem is viruses."
+    },
+    {
+      "id": "u36-v36",
+      "term": "firewalls",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "A virus is a small program designed to make computers malfunction, despite the firewalls and anti-virus programs that we install as the technical defences to prevent computers being infected."
+    },
+    {
+      "id": "u36-v38",
+      "term": "infected",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "A virus is a small program designed to make computers malfunction, despite the firewalls and anti-virus programs that we install as the technical defences to prevent computers being infected."
+    },
+    {
+      "id": "u36-v39",
+      "term": "hijacked",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Used to send viruses on to other computers",
+      "context": "Computers may also be hijacked — used to send viruses on to other computers."
+    },
+    {
+      "id": "u36-v40",
+      "term": "Trojan horses",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Viruses designed to do this are Trojan horses."
+    },
+    {
+      "id": "u36-v41",
+      "term": "malicious software or malware",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "These are just some examples of malicious software or malware.'"
+    },
+    {
+      "id": "u36-v42",
+      "term": "Cybercrime",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Criminal activity on the internet",
+      "context": "'Cybercrime is criminal activity on the internet."
+    },
+    {
+      "id": "u36-v43",
+      "term": "cybercriminals",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Companies that sell goods and services over the internet need to reassure customers that their credit card details will not be stolen by cybercriminals."
+    },
+    {
+      "id": "u36-v44",
+      "term": "encrypted",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Coded so that it cannot be read by others",
+      "context": "Confidential information is encrypted — coded — so that it cannot be read by others."
+    },
+    {
+      "id": "u36-v45",
+      "term": "encryption",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Companies that sell on the internet will display the level of encryption that users of their site benefit from."
+    },
+    {
+      "id": "u36-v47",
+      "term": "scams",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "These, of course, are scams.'"
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "36.1",
+      "instruction": "Look at A and B opposite. Complete the article with these expressions: identity theft, infected, infiltrated, malware, scams, security.",
+      "lines": [
+        "Cybercrime booming",
+        "Computer security firm McAfee says that cybercriminals were 'cashing in on consumer anxiety to profit from get rich quick' (1) _____. Another computer (2) _____ group, Sophos, said it now found a new infected website every 4.5 seconds. Each of these websites could lead to the user having his or her computer (3) _____, with the risk of (4) _____, said Sophos in its latest Security Threat Report.",
+        "Sophos said that there were now five times more infected emails being sent than at the beginning of the year. Sophos added that the US remained the biggest source of (5) _____ websites (37.0 per cent) followed by China (27.9 per cent) and Russia (9.1 per cent). It further said that (6) _____ — malicious software — was a growing problem for Apple Macintosh users."
+      ],
+      "answerKey": [
+        "1 scams",
+        "2 security",
+        "3 infiltrated",
+        "4 identity theft",
+        "5 infected",
+        "6 malware"
+      ]
+    },
+    {
+      "exerciseRef": "36.2",
+      "instruction": "Which expressions in B opposite are people talking about here? Use the clue in brackets to help you.",
+      "lines": [
+        "1 'They took my details and applied for a credit card in my name.' (specific crime)",
+        "2 'I change mine to each of the sites I use every couple of months.' (letters and/or numbers)",
+        "3 'I get these emails, supposedly from my bank, asking me to confirm my security details, but you can see they're not really from the bank.' (specific crime)",
+        "4 'Some experts say that in this area we're losing the battle against these guys.' (2 expressions: the activity, and the people involved in it)",
+        "5 'I trust the website because I know they use the most advanced technique to keep my details safe.' (method for doing this)",
+        "6 'The site asks me for my password and the name of my favourite film.' (information)",
+        "7 'It's scary — it lets others know exactly what you're typing.' (software)"
+      ],
+      "answerKey": [
+        "1 identity theft",
+        "2 password",
+        "3 phishing",
+        "4 cybercrime, cybercriminals",
+        "5 encryption",
+        "6 security details",
+        "7 spyware"
+      ]
+    },
+    {
+      "exerciseRef": "36.3",
+      "instruction": "Complete the sentences with expressions from C opposite.",
+      "lines": [
+        "1 Cisco, a maker of telecommunications equipment, sells technology used by _____ around the world in internet surveillance.",
+        "2 Much of what people do online — their search engine queries and the ads they click on — is logged by internet companies, generating intense criticism from groups that compare such activity to George Orwell's _____.",
+        "3 The human resources department should ensure _____ and _____ of employees' personal information under the Data Protection Act.",
+        "4 The Center for Democracy and Technology is a Washington policy center that tries to protect _____ in the digital age.",
+        "5 People think they have anonymity on the internet, but they don't realize they leave an _____.",
+        "6 The US 6th Circuit Court of Appeals in Cincinnati ruled that federal prosecutors should get permission in the form of a search warrant before they _____ into someone's email."
+      ],
+      "answerKey": [
+        "1 law enforcement agencies",
+        "2 Big Brother",
+        "3 privacy, confidentiality",
+        "4 civil liberties",
+        "5 electronic trail",
+        "6 snoop"
+      ]
+    }
+  ],
+  "overToYou": [
+    "Do you feel safe using internet banking? What can you do to minimize the risk?"
+  ],
+  "overToYouSampleAnswer": [
+    "I don't feel nervous about using internet banking. One way of minimizing the risk is to change the password often and not write it down anywhere. And I never put the account details into emails that I might send to people, for example when I write to someone about transferring money to my account."
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "36.1",
+      "instruction": "Look at A and B opposite. Complete the article with these expressions: identity theft, infected, infiltrated, malware, scams, security.",
+      "contextPassage": "Cybercrime booming\n\nComputer security firm McAfee says that cybercriminals were 'cashing in on consumer anxiety to profit from get rich quick' (1) _____. Another computer (2) _____ group, Sophos, said it now found a new infected website every 4.5 seconds. Each of these websites could lead to the user having his or her computer (3) _____, with the risk of (4) _____, said Sophos in its latest Security Threat Report.\n\nSophos said that there were now five times more infected emails being sent than at the beginning of the year. Sophos added that the US remained the biggest source of (5) _____ websites (37.0 per cent) followed by China (27.9 per cent) and Russia (9.1 per cent). It further said that (6) _____ — malicious software — was a growing problem for Apple Macintosh users.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Computer security firm McAfee says that cybercriminals were 'cashing in on consumer anxiety to profit from get rich quick' _____.",
+          "kind": "word_bank",
+          "slots": ["scams"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Another computer _____ group, Sophos, said it now found a new infected website every 4.5 seconds.",
+          "kind": "word_bank",
+          "slots": ["security"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Each of these websites could lead to the user having his or her computer _____...",
+          "kind": "word_bank",
+          "slots": ["infiltrated"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "...with the risk of _____, said Sophos in its latest Security Threat Report.",
+          "kind": "word_bank",
+          "slots": ["identity theft"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Sophos added that the US remained the biggest source of _____ websites (37.0 per cent) followed by China (27.9 per cent) and Russia (9.1 per cent).",
+          "kind": "word_bank",
+          "slots": ["infected"]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "It further said that _____ — malicious software — was a growing problem for Apple Macintosh users.",
+          "kind": "word_bank",
+          "slots": ["malware"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "36.2",
+      "instruction": "Which expressions in B opposite are people talking about here? Use the clue in brackets to help you.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "'They took my details and applied for a credit card in my name.' (specific crime) — _____",
+          "kind": "word_bank",
+          "slots": ["identity theft"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "'I change mine to each of the sites I use every couple of months.' (letters and/or numbers) — _____",
+          "kind": "word_bank",
+          "slots": ["password"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "'I get these emails, supposedly from my bank, asking me to confirm my security details, but you can see they're not really from the bank.' (specific crime) — _____",
+          "kind": "word_bank",
+          "slots": ["phishing"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "'Some experts say that in this area we're losing the battle against these guys.' (2 expressions: the activity, and the people involved in it) — _____, _____",
+          "kind": "word_bank",
+          "slots": ["cybercrime", "cybercriminals"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "'I trust the website because I know they use the most advanced technique to keep my details safe.' (method for doing this) — _____",
+          "kind": "word_bank",
+          "slots": ["encryption"]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "'The site asks me for my password and the name of my favourite film.' (information) — _____",
+          "kind": "word_bank",
+          "slots": ["security details"]
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "'It's scary — it lets others know exactly what you're typing.' (software) — _____",
+          "kind": "word_bank",
+          "slots": ["spyware"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "36.3",
+      "instruction": "Complete the sentences with expressions from C opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Cisco, a maker of telecommunications equipment, sells technology used by _____ around the world in internet surveillance.",
+          "kind": "word_bank",
+          "slots": ["law enforcement agencies"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Much of what people do online — their search engine queries and the ads they click on — is logged by internet companies, generating intense criticism from groups that compare such activity to George Orwell's _____.",
+          "kind": "word_bank",
+          "slots": ["Big Brother"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The human resources department should ensure _____ and _____ of employees' personal information under the Data Protection Act.",
+          "kind": "word_bank",
+          "slots": ["privacy", "confidentiality"],
+          "swapOrderOk": true
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The Center for Democracy and Technology is a Washington policy center that tries to protect _____ in the digital age.",
+          "kind": "word_bank",
+          "slots": ["civil liberties"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "People think they have anonymity on the internet, but they don't realize they leave an _____.",
+          "kind": "word_bank",
+          "slots": ["electronic trail"]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "The US 6th Circuit Court of Appeals in Cincinnati ruled that federal prosecutors should get permission in the form of a search warrant before they _____ into someone's email.",
+          "kind": "word_bank",
+          "slots": ["snoop"]
+        }
+      ]
+    }
+  ]
+}

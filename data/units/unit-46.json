@@ -1,0 +1,564 @@
+{
+  "unit": 46,
+  "category": "Company Finance",
+  "title": "Accounting standards",
+  "bookTheoryPage": 100,
+  "bookExercisePage": 101,
+  "pdfPages": [
+    101,
+    102
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Audits and their transparency",
+      "paragraphs": [
+        "Every company appoints auditors — specialist external accountants — who audit its accounts. The auditors approve the accounts if they think they give a true and fair view of the company's situation. If not, they specify the qualifications they have about the accounts. If auditors do this, it certainly gets investors worried!",
+        "Companies that give misleading — false — information in their accounts are said to cook the books. They may overstate or understate particular amounts — indicating that they are more or less than they really are. Companies that do this are guilty of fraud. But auditors complain that there may be an expectation gap between what they are required by law to do and what clients and investors sometimes expect them to do; auditors say that they should not be expected to pick up every problem.",
+        "Following the scandal of Enron and other corporate collapses in the US, investors became increasingly worried about accounting irregularities or false accounting, and they are demanding that auditors should be more strictly regulated — the authorities should supervise them more closely. Regulators — government agencies checking that the law is applied — are demanding more transparency; they say audits should ensure that the company's accounts should give a clear picture of its true financial situation. They are particularly concerned with:",
+        "• auditor rotation — the principle that companies should be obliged to change their auditors regularly",
+        "• conflict of interests — some say that a company's auditors should not be allowed to do its consultancy work, for example giving tax advice or doing management consultancy."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "International standards",
+      "paragraphs": [
+        "In the UK, the way accounts are presented is governed by regulators such as the Financial Reporting Council (FRC). In the US, they have the Generally Accepted Accounting Principles (GAAP), promoted by the Financial Accounting Standards Board (FASB).",
+        "People and institutions invest in companies worldwide. Therefore it is important for financial reporting to be in a form that means the same thing to people all over the world. This is why accountants worldwide are moving towards International Accounting Standards (IAS) — standards or rules that companies all over the world will, ideally, end up using. These standards will eventually be accepted by bodies — organizations — such as the International Organization of Securities Commissions (IOSCO) representing stock markets all over the world, including the all-important Securities and Exchange Commission (SEC) in the US. This acceptance will facilitate investment by allowing investors from every continent to understand and trust the accounts of companies, wherever they are based.",
+        "The SEC has come under attack for not using its regulatory powers — its right to control financial activities — to prevent the excesses that led to the banking crisis of the years 2007-9. Critics said that its oversight — control — of the financial services industry was not strict enough."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u46-v01",
+      "term": "accounting irregularities",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Following the scandal of Enron and other corporate collapses in the US, investors became increasingly worried about accounting irregularities or false accounting, and they are demanding that auditors should be more strictly regulated — the authorities should supervise them more closely."
+    },
+    {
+      "id": "u46-v02",
+      "term": "audit",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Every company appoints auditors — specialist external accountants — who audit its accounts."
+    },
+    {
+      "id": "u46-v03",
+      "term": "auditor",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Every company appoints auditors — specialist external accountants — who audit its accounts."
+    },
+    {
+      "id": "u46-v04",
+      "term": "auditor rotation",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The principle that companies should be obliged to change their auditors regularly",
+      "context": "• auditor rotation — the principle that companies should be obliged to change their auditors regularly"
+    },
+    {
+      "id": "u46-v05",
+      "term": "body",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "These standards will eventually be accepted by bodies — organizations — such as the International Organization of Securities Commissions (IOSCO) representing stock markets all over the world, including the all-important Securities and Exchange Commission (SEC) in the US."
+    },
+    {
+      "id": "u46-v06",
+      "term": "conflict of interests",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• conflict of interests — some say that a company's auditors should not be allowed to do its consultancy work, for example giving tax advice or doing management consultancy."
+    },
+    {
+      "id": "u46-v07",
+      "term": "excess",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The SEC has come under attack for not using its regulatory powers — its right to control financial activities — to prevent the excesses that led to the banking crisis of the years 2007-9."
+    },
+    {
+      "id": "u46-v08",
+      "term": "false accounting",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Following the scandal of Enron and other corporate collapses in the US, investors became increasingly worried about accounting irregularities or false accounting, and they are demanding that auditors should be more strictly regulated — the authorities should supervise them more closely."
+    },
+    {
+      "id": "u46-v09",
+      "term": "FASB (Financial Accounting Standards Board)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "In the US, they have the Generally Accepted Accounting Principles (GAAP), promoted by the Financial Accounting Standards Board (FASB)."
+    },
+    {
+      "id": "u46-v10",
+      "term": "Financial Accounting Standards",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "In the US, they have the Generally Accepted Accounting Principles (GAAP), promoted by the Financial Accounting Standards Board (FASB)."
+    },
+    {
+      "id": "u46-v11",
+      "term": "Financial Reporting Council",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "In the UK, the way accounts are presented is governed by regulators such as the Financial Reporting Council (FRC)."
+    },
+    {
+      "id": "u46-v12",
+      "term": "fraud",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies that do this are guilty of fraud."
+    },
+    {
+      "id": "u46-v13",
+      "term": "FRC (Financial Reporting Council)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "In the UK, the way accounts are presented is governed by regulators such as the Financial Reporting Council (FRC)."
+    },
+    {
+      "id": "u46-v14",
+      "term": "GAAP (Generally Accepted Accounting Principles)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "In the US, they have the Generally Accepted Accounting Principles (GAAP), promoted by the Financial Accounting Standards Board (FASB)."
+    },
+    {
+      "id": "u46-v15",
+      "term": "Generally Accepted Accounting Principles (GAAP)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "In the US, they have the Generally Accepted Accounting Principles (GAAP), promoted by the Financial Accounting Standards Board (FASB)."
+    },
+    {
+      "id": "u46-v16",
+      "term": "IAS (International Accounting Standards)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is why accountants worldwide are moving towards International Accounting Standards (IAS) — standards or rules that companies all over the world will, ideally, end up using."
+    },
+    {
+      "id": "u46-v17",
+      "term": "information",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies that give misleading — false — information in their accounts are said to cook the books."
+    },
+    {
+      "id": "u46-v18",
+      "term": "International Accounting Standards (IAS)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is why accountants worldwide are moving towards International Accounting Standards (IAS) — standards or rules that companies all over the world will, ideally, end up using."
+    },
+    {
+      "id": "u46-v19",
+      "term": "International Organization of Securities Commissions (IOSCO)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "These standards will eventually be accepted by bodies — organizations — such as the International Organization of Securities Commissions (IOSCO) representing stock markets all over the world, including the all-important Securities and Exchange Commission (SEC) in the US."
+    },
+    {
+      "id": "u46-v20",
+      "term": "IOSCO",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "These standards will eventually be accepted by bodies — organizations — such as the International Organization of Securities Commissions (IOSCO) representing stock markets all over the world, including the all-important Securities and Exchange Commission (SEC) in the US."
+    },
+    {
+      "id": "u46-v21",
+      "term": "misleading information",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies that give misleading — false — information in their accounts are said to cook the books."
+    },
+    {
+      "id": "u46-v22",
+      "term": "oversight",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Critics said that its oversight — control — of the financial services industry was not strict enough."
+    },
+    {
+      "id": "u46-v23",
+      "term": "overstate",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "They may overstate or understate particular amounts — indicating that they are more or less than they really are."
+    },
+    {
+      "id": "u46-v24",
+      "term": "SEC (Securities and Exchange Commission)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "These standards will eventually be accepted by bodies — organizations — such as the International Organization of Securities Commissions (IOSCO) representing stock markets all over the world, including the all-important Securities and Exchange Commission (SEC) in the US."
+    },
+    {
+      "id": "u46-v25",
+      "term": "Securities and Exchange Commission (SEC)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "These standards will eventually be accepted by bodies — organizations — such as the International Organization of Securities Commissions (IOSCO) representing stock markets all over the world, including the all-important Securities and Exchange Commission (SEC) in the US."
+    },
+    {
+      "id": "u46-v26",
+      "term": "standard",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is why accountants worldwide are moving towards International Accounting Standards (IAS) — standards or rules that companies all over the world will, ideally, end up using."
+    },
+    {
+      "id": "u46-v27",
+      "term": "supervise",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Following the scandal of Enron and other corporate collapses in the US, investors became increasingly worried about accounting irregularities or false accounting, and they are demanding that auditors should be more strictly regulated — the authorities should supervise them more closely."
+    },
+    {
+      "id": "u46-v28",
+      "term": "transparency",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Regulators — government agencies checking that the law is applied — are demanding more transparency; they say audits should ensure that the company's accounts should give a clear picture of its true financial situation."
+    },
+    {
+      "id": "u46-v29",
+      "term": "true and fair view",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "The auditors approve the accounts if they think they give a true and fair view of the company's situation."
+    },
+    {
+      "id": "u46-v30",
+      "term": "understate",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "They may overstate or understate particular amounts — indicating that they are more or less than they really are."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "46.1",
+      "instruction": "Complete the article with these expressions from A opposite. Use two of the expressions twice.",
+      "lines": [
+        "Expressions: auditor rotation · auditors · collapsed · cooking the books · fraud · irregularities · overstated · regulator · transparency · understated",
+        "US audit regulator imposes record fine",
+        "A US audit (1) _____ has fined (2) _____ Heath Berwick (HB) a record $9.5 million for unreliable audit reports. The claim centred around HB's auditing of US agricultural products firm Mataymeats, which (3) _____ last year.",
+        "Its financial reports were found to contain accounting (4) _____ and misleading financial statements — its accountants had been (5) _____, with external auditors HB failing to spot the (6) _____. Values of its land assets in Argentina had been (7) _____ over a long period, and costs relating to the Mataymeats wholesale operations were hugely (8) _____.",
+        "Investors in the bankrupt company are now suing Mataymeats' directors for (9) _____. A spokesman for HB said that the conduct described by the (10) _____ was \"not part of HB's culture\" and \"did not represent the professionalism for which HB is known throughout the auditing industry\". He added that those involved had since left the firm.",
+        "HB audited Mataymeats throughout the company's 40-year history. The case will no doubt intensify calls for obligatory (11) _____. Relationships between businesses and their auditors often become too cosy, and a regular change of auditor would hopefully lead to more (12) _____ for investors."
+      ],
+      "answerKey": [
+        "1 regulator",
+        "2 auditors",
+        "3 collapsed",
+        "4 irregularities",
+        "5 cooking the books",
+        "6 irregularities",
+        "7 overstated",
+        "8 understated",
+        "9 fraud",
+        "10 regulator",
+        "11 auditor rotation",
+        "12 transparency"
+      ]
+    },
+    {
+      "exerciseRef": "46.2",
+      "instruction": "Decide if these statements about the article in 46.1 are true, false, or if the information is not given.",
+      "lines": [
+        "1 The regulator fined Mataymeats.",
+        "2 Mataymeats is still in business.",
+        "3 The costs of wholesale operations were miscalculated by a large amount.",
+        "4 The regulator is suing Mataymeats for fraud.",
+        "5 The individual auditors involved are now working elsewhere.",
+        "6 The knowledge that auditors develop about their clients is always beneficial."
+      ],
+      "answerKey": [
+        "1 False: It fined the auditors, Heath Berwick.",
+        "2 False: It collapsed.",
+        "3 True",
+        "4 False: Investors are suing Mataymeats for fraud.",
+        "5 Not given",
+        "6 False: The relationship can be too close."
+      ]
+    },
+    {
+      "exerciseRef": "46.3",
+      "instruction": "Look at B opposite and answer the questions using abbreviations. Which body or set of rules would be most involved with, or relate mainly to the following?",
+      "lines": [
+        "1 a company whose shares are listed on the New York Stock Exchange and that is accused of accounting fraud",
+        "2 the way that something is presented in a UK company's accounts",
+        "3 discussions between stock exchanges around the world on standardizing procedures",
+        "4 the way multinationals around the world account for profits from overseas subsidiaries",
+        "5 the way that something is presented in a US company's accounts"
+      ],
+      "answerKey": [
+        "1 SEC",
+        "2 FRC",
+        "3 IOSCO",
+        "4 IAS",
+        "5 GAAP"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "46.1",
+      "instruction": "Complete the article with these expressions from A opposite. Use two of the expressions twice.",
+      "contextPassage": "US audit regulator imposes record fine\n\nA US audit (1) _____ has fined (2) _____ Heath Berwick (HB) a record $9.5 million for unreliable audit reports. The claim centred around HB's auditing of US agricultural products firm Mataymeats, which (3) _____ last year.\n\nIts financial reports were found to contain accounting (4) _____ and misleading financial statements — its accountants had been (5) _____, with external auditors HB failing to spot the (6) _____. Values of its land assets in Argentina had been (7) _____ over a long period, and costs relating to the Mataymeats wholesale operations were hugely (8) _____.\n\nInvestors in the bankrupt company are now suing Mataymeats' directors for (9) _____. A spokesman for HB said that the conduct described by the (10) _____ was \"not part of HB's culture\" and \"did not represent the professionalism for which HB is known throughout the auditing industry\". He added that those involved had since left the firm.\n\nHB audited Mataymeats throughout the company's 40-year history. The case will no doubt intensify calls for obligatory (11) _____. Relationships between businesses and their auditors often become too cosy, and a regular change of auditor would hopefully lead to more (12) _____ for investors.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "A US audit _____ has fined (2) Heath Berwick (HB) a record $9.5 million for unreliable audit reports.",
+          "kind": "word_bank",
+          "slots": [
+            "regulator"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "A US audit (1) has fined _____ Heath Berwick (HB) a record $9.5 million for unreliable audit reports.",
+          "kind": "word_bank",
+          "slots": [
+            "auditors"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The claim centred around HB's auditing of US agricultural products firm Mataymeats, which _____ last year.",
+          "kind": "word_bank",
+          "slots": [
+            "collapsed"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Its financial reports were found to contain accounting _____ and misleading financial statements.",
+          "kind": "word_bank",
+          "slots": [
+            "irregularities"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Its accountants had been _____, with external auditors HB failing to spot the (6).",
+          "kind": "word_bank",
+          "slots": [
+            "cooking the books"
+          ]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Its accountants had been (5), with external auditors HB failing to spot the _____.",
+          "kind": "word_bank",
+          "slots": [
+            "irregularities"
+          ]
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "Values of its land assets in Argentina had been _____ over a long period.",
+          "kind": "word_bank",
+          "slots": [
+            "overstated"
+          ]
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "Costs relating to the Mataymeats wholesale operations were hugely _____.",
+          "kind": "word_bank",
+          "slots": [
+            "understated"
+          ]
+        },
+        {
+          "numberLabel": "9",
+          "prompt": "Investors in the bankrupt company are now suing Mataymeats' directors for _____.",
+          "kind": "word_bank",
+          "slots": [
+            "fraud"
+          ]
+        },
+        {
+          "numberLabel": "10",
+          "prompt": "A spokesman for HB said that the conduct described by the _____ was \"not part of HB's culture\".",
+          "kind": "word_bank",
+          "slots": [
+            "regulator"
+          ]
+        },
+        {
+          "numberLabel": "11",
+          "prompt": "The case will no doubt intensify calls for obligatory _____.",
+          "kind": "word_bank",
+          "slots": [
+            "auditor rotation"
+          ]
+        },
+        {
+          "numberLabel": "12",
+          "prompt": "A regular change of auditor would hopefully lead to more _____ for investors.",
+          "kind": "word_bank",
+          "slots": [
+            "transparency"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "46.2",
+      "instruction": "Decide if these statements about the article in 46.1 are true, false, or if the information is not given.",
+      "sharedChoices": [
+        {
+          "label": "True",
+          "value": "true"
+        },
+        {
+          "label": "False",
+          "value": "false"
+        },
+        {
+          "label": "Not given",
+          "value": "not_given"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "The regulator fined Mataymeats.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False — It fined the auditors, Heath Berwick."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Mataymeats is still in business.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False — It collapsed."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The costs of wholesale operations were miscalculated by a large amount.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The regulator is suing Mataymeats for fraud.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False — Investors are suing Mataymeats for fraud."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "The individual auditors involved are now working elsewhere.",
+          "kind": "choice",
+          "correctChoice": "not_given",
+          "displayAnswer": "Not given"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "The knowledge that auditors develop about their clients is always beneficial.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False — The relationship can become too close."
+        }
+      ]
+    },
+    {
+      "exerciseRef": "46.3",
+      "instruction": "Look at B opposite and answer the questions using abbreviations. Which body or set of rules would be most involved with, or relate mainly to the following?",
+      "distractorPool": [
+        "FASB"
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "a company whose shares are listed on the New York Stock Exchange and that is accused of accounting fraud: _____",
+          "kind": "word_bank",
+          "slots": [
+            "SEC"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "the way that something is presented in a UK company's accounts: _____",
+          "kind": "word_bank",
+          "slots": [
+            "FRC"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "discussions between stock exchanges around the world on standardizing procedures: _____",
+          "kind": "word_bank",
+          "slots": [
+            "IOSCO"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "the way multinationals around the world account for profits from overseas subsidiaries: _____",
+          "kind": "word_bank",
+          "slots": [
+            "IAS"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "the way that something is presented in a US company's accounts: _____",
+          "kind": "word_bank",
+          "slots": [
+            "GAAP"
+          ]
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Describe a case of false accounting that you remember. What happened to the people involved?"
+  ],
+  "overToYouSampleAnswer": [
+    "There was recently a case in the UK of a charity whose chief accountant was taking money to finance his luxurious lifestyle. He ended up in prison."
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "unit": 23,
+  "category": "Marketing",
+  "title": "The four Ps and beyond",
+  "bookTheoryPage": 54,
+  "bookExercisePage": 55,
+  "pdfPages": [
+    55,
+    56
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "The four Ps",
+      "paragraphs": [
+        "Susanna Chang is marketing manager at a mobile phone company:",
+        "'Of course, marketing is often defined in terms of the following:",
+        "Product — deciding what products or services to sell. The word 'product' for us can refer to a product or a service, or a combination of these. We have to decide what our offers or offerings — products, services and combinations of these — will be.",
+        "Pricing — setting prices that are attractive to customers and that are profitable for the company.",
+        "Place — finding suitable distribution channels and outlets to reach these customer groups.",
+        "Promotion — all the activities, not just advertising and other forms of communication, used to support the product. This includes everything from pre-sales information to after-sales service.",
+        "'These are the traditional four Ps of the marketing mix — the factors that we use in different combinations for different products and different potential buyers (see Unit 24).'"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Three more Ps",
+      "paragraphs": [
+        "'But in services such as mobile phone communications, we also have to think about the following:",
+        "People — The people in contact with our customers must have the right attitude — way of behaving, etc. — whether in our shops or in our call centres. They have to be helpful, well trained and highly informed about our products and highly motivated to sell them. They are the public face of the company, not only during the sales process but afterwards. Customers can come back with their phones to get more \"training\" from our sales assistants on how to use them. This after-sales service is all part of the overall sales support.",
+        "Process — This is the whole series of events from initial interest in our company's services, purchase of a phone, connection, invoicing, etc. This should be as efficient — well-run, problem-free, etc. — as possible and contribute to a positive customer experience.",
+        "Physical evidence — Customers can see our phones in our shops or on our website, but they have to be convinced of the benefits of our service as a whole. Until they do, the service remains intangible — not visible. We provide physical evidence of services by giving in-store demonstrations of people using our phones, accessing the internet, etc.",
+        "'So my job is much more than organizing advertising campaigns. I work with engineers, finance people and other senior managers to find offerings that will appeal to customers.'"
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u23-v01",
+      "term": "advertising",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Promotion — all the activities, not just advertising and other forms of communication, used to support the product."
+    },
+    {
+      "id": "u23-v02",
+      "term": "after-sales service",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "This includes everything from pre-sales information to after-sales service."
+    },
+    {
+      "id": "u23-v03",
+      "term": "attitude",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Way of behaving, etc.",
+      "context": "People — The people in contact with our customers must have the right attitude — way of behaving, etc. — whether in our shops or in our call centres."
+    },
+    {
+      "id": "u23-v04",
+      "term": "communication",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Promotion — all the activities, not just advertising and other forms of communication, used to support the product."
+    },
+    {
+      "id": "u23-v05",
+      "term": "customer experience",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This should be as efficient — well-run, problem-free, etc. — as possible and contribute to a positive customer experience."
+    },
+    {
+      "id": "u23-v06",
+      "term": "distribution channel",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u23-v07",
+      "term": "efficient",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Well-run, problem-free, etc.",
+      "context": "This should be as efficient — well-run, problem-free, etc. — as possible and contribute to a positive customer experience."
+    },
+    {
+      "id": "u23-v08",
+      "term": "four Ps",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "'These are the traditional four Ps of the marketing mix — the factors that we use in different combinations for different products and different potential buyers (see Unit 24).'"
+    },
+    {
+      "id": "u23-v09",
+      "term": "helpful",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "They have to be helpful, well trained and highly informed about our products and highly motivated to sell them."
+    },
+    {
+      "id": "u23-v10",
+      "term": "highly informed",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "They have to be helpful, well trained and highly informed about our products and highly motivated to sell them."
+    },
+    {
+      "id": "u23-v11",
+      "term": "highly motivated",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "They have to be helpful, well trained and highly informed about our products and highly motivated to sell them."
+    },
+    {
+      "id": "u23-v12",
+      "term": "in contact with",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "People — The people in contact with our customers must have the right attitude — way of behaving, etc. — whether in our shops or in our call centres."
+    },
+    {
+      "id": "u23-v13",
+      "term": "intangible",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Not visible",
+      "context": "Until they do, the service remains intangible — not visible."
+    },
+    {
+      "id": "u23-v14",
+      "term": "marketing mix",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The factors that we use in different combinations for different products and different potential buyers (see Unit 24)",
+      "context": "'These are the traditional four Ps of the marketing mix — the factors that we use in different combinations for different products and different potential buyers (see Unit 24).'"
+    },
+    {
+      "id": "u23-v15",
+      "term": "offer",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u23-v16",
+      "term": "offering",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u23-v17",
+      "term": "outlet",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u23-v18",
+      "term": "people",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The people in contact with our customers must have the right attitude",
+      "context": "People — The people in contact with our customers must have the right attitude — way of behaving, etc. — whether in our shops or in our call centres."
+    },
+    {
+      "id": "u23-v19",
+      "term": "physical evidence",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Customers can see our phones in our shops or on our website, but they have to be convinced of the benefits of our service as a whole",
+      "context": "Physical evidence — Customers can see our phones in our shops or on our website, but they have to be convinced of the benefits of our service as a whole."
+    },
+    {
+      "id": "u23-v20",
+      "term": "place",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Finding suitable distribution channels and outlets to reach these customer groups",
+      "context": "Place — finding suitable distribution channels and outlets to reach these customer groups."
+    },
+    {
+      "id": "u23-v21",
+      "term": "pricing",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Setting prices that are attractive to customers and that are profitable for the company",
+      "context": "Pricing — setting prices that are attractive to customers and that are profitable for the company."
+    },
+    {
+      "id": "u23-v22",
+      "term": "process",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The whole series of events from initial interest in our company's services, purchase of a phone, connection, invoicing, etc.",
+      "context": "Process — This is the whole series of events from initial interest in our company's services, purchase of a phone, connection, invoicing, etc."
+    },
+    {
+      "id": "u23-v23",
+      "term": "product",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Deciding what products or services to sell",
+      "context": "Product — deciding what products or services to sell."
+    },
+    {
+      "id": "u23-v24",
+      "term": "promotion",
+      "section": "A",
+      "inIndex": true,
+      "definition": "All the activities, not just advertising and other forms of communication, used to support the product",
+      "context": "Promotion — all the activities, not just advertising and other forms of communication, used to support the product."
+    },
+    {
+      "id": "u23-v25",
+      "term": "sales process",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "They are the public face of the company, not only during the sales process but afterwards."
+    },
+    {
+      "id": "u23-v26",
+      "term": "well-trained",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u23-v27",
+      "term": "offers or offerings",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Products, services and combinations of these",
+      "context": "We have to decide what our offers or offerings — products, services and combinations of these — will be."
+    },
+    {
+      "id": "u23-v28",
+      "term": "distribution channels",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Place — finding suitable distribution channels and outlets to reach these customer groups."
+    },
+    {
+      "id": "u23-v29",
+      "term": "outlets",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Place — finding suitable distribution channels and outlets to reach these customer groups."
+    },
+    {
+      "id": "u23-v34",
+      "term": "sales support",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "This after-sales service is all part of the overall sales support."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "23.1",
+      "instruction": "Susanna Chang is talking about her organization. To which 'P' of the marketing mix in A opposite is she referring to in each of her statements?",
+      "lines": [
+        "1 We want to offer calls at a lower cost than our competitors.",
+        "2 We don't put our own brand on mobile phones — we sell phones from different manufacturers for use on different call plans: both pre-paid and monthly-billed customers.",
+        "3 We advertise more and more on the internet.",
+        "4 We have our own high-street outlets, but we don't sell through other chains.",
+        "5 We phone existing customers to try to persuade them to buy more sophisticated phones where they can download other services.",
+        "6 We sponsor sports events."
+      ],
+      "answerKey": [
+        "1 pricing 4 place",
+        "2 product 5 promotion",
+        "3 promotion 6 promotion"
+      ]
+    },
+    {
+      "exerciseRef": "23.2",
+      "instruction": "Look at B opposite. Complete the section headings (a-c) with the three Ps from B opposite. Then complete the gaps (1-7) with expressions from B. Use some expressions more than once.",
+      "lines": [
+        "a _____: A service can't be experienced before it is delivered. This means that choosing to use a service can be perceived as a risky business because you are buying something (1) _____. This uncertainty can be reduced by helping customers to 'see' what they are buying. Facilities such as a clean, tidy reception area can help to reassure them.",
+        "b _____: Anyone who comes into (2) _____ with your customers will make an impression, and that can have a profound effect, positive or negative, on customer satisfaction. It is essential that all employees who work with customers are the right kind of people for the job. They must be highly informed and (3) _____, be appropriately trained, and have the right (4) _____ in dealing with customers. The level of after-sales (5) _____ and advice provided by a business is one way of adding value to what you offer, and can give you an important edge over your competitors.",
+        "c _____: The (6) _____ of giving a service, and the behaviour of those who deliver it, are crucial to customer satisfaction. Issues such as waiting times, the information given to customers and (7) _____ staff are all vital to keep customers happy. Customers are not interested in the details of how your business runs. What matters to them is that the business works for them."
+      ],
+      "answerKey": [
+        "a physical evidence",
+        "b people",
+        "c process",
+        "1 intangible",
+        "2 contact",
+        "3 motivated",
+        "4 attitude",
+        "5 service",
+        "6 process",
+        "7 helpful"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "23.1",
+      "instruction": "Susanna Chang is talking about her organization. To which 'P' of the marketing mix in A opposite is she referring to in each of her statements?",
+      "sharedChoices": [
+        { "label": "Product", "value": "product" },
+        { "label": "Pricing", "value": "pricing" },
+        { "label": "Place", "value": "place" },
+        { "label": "Promotion", "value": "promotion" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "We want to offer calls at a lower cost than our competitors.",
+          "kind": "choice",
+          "correctChoice": "pricing",
+          "displayAnswer": "Pricing"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "We don't put our own brand on mobile phones — we sell phones from different manufacturers for use on different call plans: both pre-paid and monthly-billed customers.",
+          "kind": "choice",
+          "correctChoice": "product",
+          "displayAnswer": "Product"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "We advertise more and more on the internet.",
+          "kind": "choice",
+          "correctChoice": "promotion",
+          "displayAnswer": "Promotion"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "We have our own high-street outlets, but we don't sell through other chains.",
+          "kind": "choice",
+          "correctChoice": "place",
+          "displayAnswer": "Place"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "We phone existing customers to try to persuade them to buy more sophisticated phones where they can download other services.",
+          "kind": "choice",
+          "correctChoice": "promotion",
+          "displayAnswer": "Promotion"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "We sponsor sports events.",
+          "kind": "choice",
+          "correctChoice": "promotion",
+          "displayAnswer": "Promotion"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "23.2",
+      "instruction": "Look at B opposite. Complete the section headings (a–c) with the three Ps from B opposite. Then complete the gaps (1–7) with expressions from B. Use some expressions more than once.",
+      "contextPassage": "(a) _____\nA service can't be experienced before it is delivered. This means that choosing to use a service can be perceived as a risky business because you are buying something (1) _____. This uncertainty can be reduced by helping customers to 'see' what they are buying. Facilities such as a clean, tidy reception area can help to reassure them.\n\n(b) _____\nAnyone who comes into (2) _____ with your customers will make an impression, and that can have a profound effect, positive or negative, on customer satisfaction. It is essential that all employees who work with customers are the right kind of people for the job. They must be highly informed and (3) _____, be appropriately trained, and have the right (4) _____ in dealing with customers. The level of after-sales (5) _____ and advice provided by a business is one way of adding value to what you offer, and can give you an important edge over your competitors.\n\n(c) _____\nThe (6) _____ of giving a service, and the behaviour of those who deliver it, are crucial to customer satisfaction. Issues such as waiting times, the information given to customers and (7) _____ staff are all vital to keep customers happy. Customers are not interested in the details of how your business runs. What matters to them is that the business works for them.",
+      "questions": [
+        {
+          "numberLabel": "a",
+          "prompt": "Section heading (a): _____",
+          "kind": "word_bank",
+          "slots": ["Physical evidence"]
+        },
+        {
+          "numberLabel": "b",
+          "prompt": "Section heading (b): _____",
+          "kind": "word_bank",
+          "slots": ["People"]
+        },
+        {
+          "numberLabel": "c",
+          "prompt": "Section heading (c): _____",
+          "kind": "word_bank",
+          "slots": ["Process"]
+        },
+        {
+          "numberLabel": "1",
+          "prompt": "This means that choosing to use a service can be perceived as a risky business because you are buying something _____.",
+          "kind": "word_bank",
+          "slots": ["intangible"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Anyone who comes into _____ with your customers will make an impression, and that can have a profound effect, positive or negative, on customer satisfaction.",
+          "kind": "word_bank",
+          "slots": ["contact"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "They must be highly informed and _____, be appropriately trained, and have the right attitude in dealing with customers.",
+          "kind": "word_bank",
+          "slots": ["motivated"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "They must be highly informed and motivated, be appropriately trained, and have the right _____ in dealing with customers.",
+          "kind": "word_bank",
+          "slots": ["attitude"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "The level of after-sales _____ and advice provided by a business is one way of adding value to what you offer, and can give you an important edge over your competitors.",
+          "kind": "word_bank",
+          "slots": ["service"]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "The _____ of giving a service, and the behaviour of those who deliver it, are crucial to customer satisfaction.",
+          "kind": "word_bank",
+          "slots": ["process"]
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "Issues such as waiting times, the information given to customers and _____ staff are all vital to keep customers happy.",
+          "kind": "word_bank",
+          "slots": ["helpful"]
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Think of a product that you bought recently. Describe your purchase in terms of the four Ps in A opposite.",
+    "Now describe a service you have bought recently in terms of the additional Ps in B opposite."
+  ],
+  "overToYouSampleAnswer": [
+    "I was attracted to my new LG high-definition screen (product) by their TV advertising (promotion). The product was available in department stores and electrical goods stores, but I preferred to buy it online (place). I paid slightly less than I would have done in traditional retail outlets (pricing).",
+    "I took my car to be serviced yesterday. When I went into the service centre, it took five minutes for someone to come to greet me (people). I left the car, but they didn't phone me to tell me what was going on. So when I went to pick it up, I found they had done all sorts of work, some of which wasn't necessary (process). But they did show me a component that had broken and that had really needed replacing (physical evidence)."
+  ]
+}

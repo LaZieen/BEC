@@ -1,0 +1,640 @@
+{
+  "unit": 44,
+  "category": "Company Finance",
+  "title": "Comparing performance",
+  "bookTheoryPage": 96,
+  "bookExercisePage": 97,
+  "pdfPages": [
+    97,
+    98
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Profit and profitability",
+      "paragraphs": [
+        "The profit made by a company in a particular period is also referred to as its earnings — profits after tax — or net income — money produced minus everything spent to produce it. There are different indicators of profitability — level of profit in relation to what is required to produce it. One measure is EBITDA — earnings before interest, tax, depreciation and amortization (see Unit 41 for these last two items). Comparing the EBITDA of different companies is a good way of comparing their fundamental operating performance before other financial and tax considerations are taken into account. It may be used to see if a company is good at generating cash or cashflow (see Unit 43).",
+        "Note: A company's profit (uncountable) from a particular period may also be referred to as its profits (plural). Profits is also used to refer to several periods or several companies."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Investment ratios",
+      "paragraphs": [
+        "Another way of comparing companies is by looking at investment ratios — the relationship of one key figure to another.",
+        "One important ratio is return on assets (ROA), where you look at a company's profits for the year in relation to the value of its assets (see Unit 41) to see how well managers are using those resources. This is an indicator of how well the company is using its capacity — the maximum number of products it can produce in a particular period. Particular levels of ROA may indicate that a company is operating at full capacity or it may have spare capacity.",
+        "If a company uses relatively few resources compared to similar companies to generate a higher level of profits, you can say, slightly informally, that it is sweating its assets. But it may reach a point where it is not investing enough in new buildings, equipment, etc. There are limits to how far assets can be made to sweat!",
+        "And in companies that depend on knowledge workers for their success, physical assets are less important, so ROA is a less useful measure of performance here."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Return on equity",
+      "paragraphs": [
+        "Return on equity (ROE) measures how well a company's managers are using shareholders' equity (see Unit 42) to invest in activities and resources that generate profit for shareholders. For example, if in a particular year profit before tax is £50,000 and the company has shareholders' equity at that time of £500,000, it has ROE in that year of 10 per cent.",
+        "Like all ratios, this can be compared with figures from other companies in the same industry, or for the same company from year to year. One figure by itself doesn't mean very much."
+      ]
+    },
+    {
+      "letter": "D",
+      "title": "Leverage",
+      "paragraphs": [
+        "To get a better return on equity, companies may borrow in the form of loans and/or bonds. The amount of a company's borrowing and the interest it pays on this in relation to its share capital is its income leverage. This ratio can be expressed as a percentage; for example, a company that makes £80,000 in operating profit in a particular period and pays £20,000 in interest has leverage of 25 per cent. This can also be expressed in terms of interest cover — the number of times it could pay the interest out of its operating profit; in this case four times.",
+        "A company with a lot of borrowing in relation to its share capital is highly or heavily leveraged. You can also say that it is heavily indebted. A company that has difficulty in making payments on its debt is over-leveraged. A company that reduces the amount of debt that it has deleverages.",
+        "Note: Leverage is also called gearing, especially in BrE. Companies may be said to be highly geared."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u44-v01",
+      "term": "assets",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "One important ratio is return on assets (ROA), where you look at a company's profits for the year in relation to the value of its assets (see Unit 41) to see how well managers are using those resources."
+    },
+    {
+      "id": "u44-v02",
+      "term": "capacity",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The maximum number of products it can produce in a particular period",
+      "context": "This is an indicator of how well the company is using its capacity — the maximum number of products it can produce in a particular period."
+    },
+    {
+      "id": "u44-v03",
+      "term": "cashflow",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "It may be used to see if a company is good at generating cash or cashflow (see Unit 43)."
+    },
+    {
+      "id": "u44-v04",
+      "term": "deleverage",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u44-v05",
+      "term": "distribute",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u44-v06",
+      "term": "earnings",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Profits after tax",
+      "context": "The profit made by a company in a particular period is also referred to as its earnings — profits after tax — or net income — money produced minus everything spent to produce it."
+    },
+    {
+      "id": "u44-v07",
+      "term": "EBITDA (earnings before interest, tax, depreciation and amortization)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Earnings before interest, tax, depreciation and amortization",
+      "context": "One measure is EBITDA — earnings before interest, tax, depreciation and amortization (see Unit 41 for these last two items)."
+    },
+    {
+      "id": "u44-v08",
+      "term": "gearing",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: Leverage is also called gearing, especially in BrE. Companies may be said to be highly geared."
+    },
+    {
+      "id": "u44-v09",
+      "term": "generate cash",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u44-v10",
+      "term": "generate cashflow",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u44-v11",
+      "term": "heavily indebted",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "You can also say that it is heavily indebted."
+    },
+    {
+      "id": "u44-v12",
+      "term": "highly geared",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: Leverage is also called gearing, especially in BrE. Companies may be said to be highly geared."
+    },
+    {
+      "id": "u44-v13",
+      "term": "highly leveraged",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u44-v14",
+      "term": "income leverage",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "The amount of a company's borrowing and the interest it pays on this in relation to its share capital is its income leverage."
+    },
+    {
+      "id": "u44-v15",
+      "term": "indebted",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "You can also say that it is heavily indebted."
+    },
+    {
+      "id": "u44-v16",
+      "term": "interest cover",
+      "section": "D",
+      "inIndex": true,
+      "definition": "The number of times it could pay the interest out of its operating profit",
+      "context": "This can also be expressed in terms of interest cover — the number of times it could pay the interest out of its operating profit; in this case four times."
+    },
+    {
+      "id": "u44-v17",
+      "term": "investment ratio",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u44-v18",
+      "term": "knowledge worker",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u44-v19",
+      "term": "leverage",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "The amount of a company's borrowing and the interest it pays on this in relation to its share capital is its income leverage."
+    },
+    {
+      "id": "u44-v20",
+      "term": "net income",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Money produced minus everything spent to produce it",
+      "context": "The profit made by a company in a particular period is also referred to as its earnings — profits after tax — or net income — money produced minus everything spent to produce it."
+    },
+    {
+      "id": "u44-v21",
+      "term": "operate at full capacity",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u44-v22",
+      "term": "operating performance",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Comparing the EBITDA of different companies is a good way of comparing their fundamental operating performance before other financial and tax considerations are taken into account."
+    },
+    {
+      "id": "u44-v23",
+      "term": "over-leveraged",
+      "section": "D",
+      "inIndex": true,
+      "definition": "",
+      "context": "A company that has difficulty in making payments on its debt is over-leveraged."
+    },
+    {
+      "id": "u44-v24",
+      "term": "physical assets",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "And in companies that depend on knowledge workers for their success, physical assets are less important, so ROA is a less useful measure of performance here."
+    },
+    {
+      "id": "u44-v25",
+      "term": "profit",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "The profit made by a company in a particular period is also referred to as its earnings — profits after tax — or net income — money produced minus everything spent to produce it."
+    },
+    {
+      "id": "u44-v26",
+      "term": "profitability",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Level of profit in relation to what is required to produce it",
+      "context": "There are different indicators of profitability — level of profit in relation to what is required to produce it."
+    },
+    {
+      "id": "u44-v27",
+      "term": "profits",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "The profit made by a company in a particular period is also referred to as its earnings — profits after tax — or net income — money produced minus everything spent to produce it."
+    },
+    {
+      "id": "u44-v28",
+      "term": "return on assets (ROA)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "A company's profits for the year in relation to the value of its assets",
+      "context": "One important ratio is return on assets (ROA), where you look at a company's profits for the year in relation to the value of its assets (see Unit 41) to see how well managers are using those resources."
+    },
+    {
+      "id": "u44-v29",
+      "term": "return on equity (ROE)",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Return on equity (ROE) measures how well a company's managers are using shareholders' equity (see Unit 42) to invest in activities and resources that generate profit for shareholders."
+    },
+    {
+      "id": "u44-v30",
+      "term": "ROA (return on assets)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "One important ratio is return on assets (ROA), where you look at a company's profits for the year in relation to the value of its assets (see Unit 41) to see how well managers are using those resources."
+    },
+    {
+      "id": "u44-v31",
+      "term": "ROE (return on equity)",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Return on equity (ROE) measures how well a company's managers are using shareholders' equity (see Unit 42) to invest in activities and resources that generate profit for shareholders."
+    },
+    {
+      "id": "u44-v32",
+      "term": "shareholders' equity",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Return on equity (ROE) measures how well a company's managers are using shareholders' equity (see Unit 42) to invest in activities and resources that generate profit for shareholders."
+    },
+    {
+      "id": "u44-v33",
+      "term": "spare capacity",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Particular levels of ROA may indicate that a company is operating at full capacity or it may have spare capacity."
+    },
+    {
+      "id": "u44-v34",
+      "term": "sweat assets",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u44-v35",
+      "term": "Profit and profitability",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u44-v36",
+      "term": "generating cash or cashflow",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "It may be used to see if a company is good at generating cash or cashflow (see Unit 43)."
+    },
+    {
+      "id": "u44-v37",
+      "term": "Investment ratios",
+      "section": "B",
+      "inIndex": false,
+      "definition": "The relationship of one key figure to another",
+      "context": "Another way of comparing companies is by looking at investment ratios — the relationship of one key figure to another."
+    },
+    {
+      "id": "u44-v38",
+      "term": "return",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "One important ratio is return on assets (ROA), where you look at a company's profits for the year in relation to the value of its assets (see Unit 41) to see how well managers are using those resources."
+    },
+    {
+      "id": "u44-v39",
+      "term": "return on assets (ROA)",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "One important ratio is return on assets (ROA), where you look at a company's profits for the year in relation to the value of its assets (see Unit 41) to see how well managers are using those resources."
+    },
+    {
+      "id": "u44-v41",
+      "term": "sweating its assets",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "If a company uses relatively few resources compared to similar companies to generate a higher level of profits, you can say, slightly informally, that it is sweating its assets."
+    },
+    {
+      "id": "u44-v42",
+      "term": "knowledge workers",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "And in companies that depend on knowledge workers for their success, physical assets are less important, so ROA is a less useful measure of performance here."
+    },
+    {
+      "id": "u44-v43",
+      "term": "Return on equity",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Return on equity (ROE) measures how well a company's managers are using shareholders' equity (see Unit 42) to invest in activities and resources that generate profit for shareholders."
+    },
+    {
+      "id": "u44-v44",
+      "term": "Return on equity (ROE)",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Return on equity (ROE) measures how well a company's managers are using shareholders' equity (see Unit 42) to invest in activities and resources that generate profit for shareholders."
+    },
+    {
+      "id": "u44-v45",
+      "term": "highly or heavily leveraged",
+      "section": "D",
+      "inIndex": false,
+      "definition": "",
+      "context": "A company with a lot of borrowing in relation to its share capital is highly or heavily leveraged."
+    },
+    {
+      "id": "u44-v46",
+      "term": "deleverages",
+      "section": "D",
+      "inIndex": false,
+      "definition": "",
+      "context": "A company that reduces the amount of debt that it has deleverages."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "44.1",
+      "instruction": "Complete the extract with these expressions from A opposite. Use one of the expressions twice.",
+      "lines": [
+        "Expressions: amortization and depreciation · cashflow · EBITDA · net income",
+        "Sequoia has received investor inquiries as to why our cashflow has been so much better than reported net income.",
+        "This is partly accounted for by non-cash factors such as (1) _____.",
+        "If we look at Sequoia's (2) _____, our excellent (3) _____ is understandable.",
+        "Our (4) _____ in the quarter was $93,000, but our (5) _____ was $253,000 for the same period, or $160,000 higher."
+      ],
+      "answerKey": [
+        "1 amortization and depreciation",
+        "2 net income",
+        "3 EBITDA",
+        "4 cashflow",
+        "5 EBITDA"
+      ]
+    },
+    {
+      "exerciseRef": "44.2",
+      "instruction": "Match the underlined words with the expressions in B and C opposite to which they refer.",
+      "lines": [
+        "1 They're the most profitable assets at the market research firm AC Nielsen, rather than machinery, buildings, and so on, so this is not a very useful measure in judging its success.",
+        "2 British Rail was famous for using its trains and other equipment in the most intensive way possible — but the equipment broke down more often and wore out faster than it would otherwise. (2 expressions)",
+        "3 In manufacturing, a return on money invested by shareholders of 15 per cent would be quite a good figure.",
+        "4 Until recently in banking, a figure for profits in relation to the money available to a bank of 1 per cent was considered reasonable.",
+        "5 This money is what shareholders have invested over the years, plus any profits not distributed in the form of dividends and ROE is calculated to see how well it's being used."
+      ],
+      "answerKey": [
+        "1 knowledge workers, physical assets, return on assets (ROA)",
+        "2 sweating its assets / operating at full capacity",
+        "3 return on equity (ROE)",
+        "4 return on assets (ROA)",
+        "5 shareholders' equity"
+      ]
+    },
+    {
+      "exerciseRef": "44.3",
+      "instruction": "Match the two parts of these sentences containing expressions from D opposite.",
+      "lines": [
+        "1 These bonds are often issued by highly",
+        "2 For building firms that were heavily",
+        "3 We needed to reduce debt and de-",
+        "4 High-risk bonds perform better when the economy is booming, helping heavily",
+        "5 The company is massively over-",
+        "6 Many firms are too highly",
+        "a leveraged, the slowdown was catastrophic — it's a bad time to be a builder but a good time to buy a house.",
+        "b leverage in order to survive.",
+        "c geared, having borrowed to expand their businesses in the boom and now, with incomes falling, interest payments that are difficult to make.",
+        "d leveraged and owes much more to lenders than its operations will ever bring in.",
+        "e leveraged small companies to make scheduled payments of interest and principal.",
+        "f indebted companies that then have trouble meeting interest payments."
+      ],
+      "answerKey": [
+        "1 f",
+        "2 a",
+        "3 b",
+        "4 e",
+        "5 d",
+        "6 c"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "44.1",
+      "instruction": "Complete the extract with these expressions from A opposite. Use one of the expressions twice.",
+      "contextPassage": "Expressions: amortization and depreciation · cashflow · EBITDA · net income\n\nSequoia has received investor inquiries as to why our cashflow has been so much better than reported net income. This is partly accounted for by non-cash factors such as (1) _____. If we look at Sequoia's (2) _____, our excellent (3) _____ is understandable. Our (4) _____ in the quarter was $93,000, but our (5) _____ was $253,000 for the same period, or $160,000 higher.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "This is partly accounted for by non-cash factors such as _____.",
+          "kind": "word_bank",
+          "slots": ["amortization and depreciation"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "If we look at Sequoia's _____, our excellent (3) [ ... ] is understandable.",
+          "kind": "word_bank",
+          "slots": ["net income"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "If we look at Sequoia's (2) [ ... ], our excellent _____ is understandable.",
+          "kind": "word_bank",
+          "slots": ["EBITDA"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Our _____ in the quarter was $93,000...",
+          "kind": "word_bank",
+          "slots": ["cashflow"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "...but our _____ was $253,000 for the same period, or $160,000 higher.",
+          "kind": "word_bank",
+          "slots": ["EBITDA"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "44.2",
+      "instruction": "Match the highlighted words with the expressions in B and C opposite to which they refer.",
+      "questions": [
+        {
+          "numberLabel": "1a",
+          "prompt": "**They're** the most profitable assets at the market research firm AC Nielsen...",
+          "kind": "word_bank",
+          "slots": ["knowledge workers"]
+        },
+        {
+          "numberLabel": "1b",
+          "prompt": "...rather than **machinery, buildings, and so on**...",
+          "kind": "word_bank",
+          "slots": ["physical assets"]
+        },
+        {
+          "numberLabel": "1c",
+          "prompt": "...so **this** is not a very useful measure in judging its success.",
+          "kind": "word_bank",
+          "slots": ["return on assets (ROA)"],
+          "acceptedAnswers": ["return on assets (ROA)", "return on assets", "ROA"],
+          "displayAnswer": "return on assets (ROA)"
+        },
+        {
+          "numberLabel": "2a",
+          "prompt": "British Rail was famous for **using its trains and other equipment in the most intensive way possible** — but the equipment broke down more often and wore out faster than it would otherwise. (1st expression)",
+          "kind": "word_bank",
+          "slots": ["sweating its assets"],
+          "acceptedAnswers": ["sweating its assets", "operating at full capacity"],
+          "displayAnswer": "sweating its assets"
+        },
+        {
+          "numberLabel": "2b",
+          "prompt": "British Rail was famous for **using its trains and other equipment in the most intensive way possible** — but the equipment broke down more often and wore out faster than it would otherwise. (2nd expression)",
+          "kind": "word_bank",
+          "slots": ["operating at full capacity"],
+          "acceptedAnswers": ["operating at full capacity", "sweating its assets"],
+          "displayAnswer": "operating at full capacity"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "In manufacturing, a **return on money invested by shareholders** of 15 per cent would be quite a good figure.",
+          "kind": "word_bank",
+          "slots": ["return on equity (ROE)"],
+          "acceptedAnswers": ["return on equity (ROE)", "return on equity", "ROE"],
+          "displayAnswer": "return on equity (ROE)"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Until recently in banking, a figure for **profits in relation to the money available to a bank** of 1 per cent was considered reasonable.",
+          "kind": "word_bank",
+          "slots": ["return on assets (ROA)"],
+          "acceptedAnswers": ["return on assets (ROA)", "return on assets", "ROA"],
+          "displayAnswer": "return on assets (ROA)"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "**This money** is what shareholders have invested over the years, plus any profits not distributed in the form of dividends and ROE is calculated to see how well it's being used.",
+          "kind": "word_bank",
+          "slots": ["shareholders' equity"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "44.3",
+      "instruction": "Match the two parts of these sentences containing expressions from D opposite.",
+      "sharedChoices": [
+        { "label": "a — leveraged, the slowdown was catastrophic — it's a bad time to be a builder but a good time to buy a house.", "value": "a" },
+        { "label": "b — leverage in order to survive.", "value": "b" },
+        { "label": "c — geared, having borrowed to expand their businesses in the boom and now, with incomes falling, interest payments that are difficult to make.", "value": "c" },
+        { "label": "d — leveraged and owes much more to lenders than its operations will ever bring in.", "value": "d" },
+        { "label": "e — leveraged small companies to make scheduled payments of interest and principal.", "value": "e" },
+        { "label": "f — indebted companies that then have trouble meeting interest payments.", "value": "f" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "These bonds are often issued by highly",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — indebted companies that then have trouble meeting interest payments."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "For building firms that were heavily",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — leveraged, the slowdown was catastrophic — it's a bad time to be a builder but a good time to buy a house."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "We needed to reduce debt and de-",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — leverage in order to survive."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "High-risk bonds perform better when the economy is booming, helping heavily",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — leveraged small companies to make scheduled payments of interest and principal."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "The company is massively over-",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — leveraged and owes much more to lenders than its operations will ever bring in."
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Many firms are too highly",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — geared, having borrowed to expand their businesses in the boom and now, with incomes falling, interest payments that are difficult to make."
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Is your organization (school, company, etc.) sweating its assets? Or does it have spare capacity? Give an overview of the situation."
+  ],
+  "overToYouSampleAnswer": [
+    "The university that I go to is really sweating its assets. All the lecture rooms are full all the time, there are usually long queues in the restaurants and there are normally people waiting to use the computers in the library. I don't think they could increase the number of students without making further investments."
+  ]
+}

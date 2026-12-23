@@ -1,0 +1,534 @@
+{
+  "unit": 61,
+  "category": "Intercultural Issues",
+  "title": "Intercultural meetings",
+  "bookTheoryPage": 130,
+  "bookExercisePage": 131,
+  "pdfPages": [
+    131,
+    132
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Meeting preparation",
+      "paragraphs": [
+        "Just after they arrived in Germany, the team (see Unit 60) were to have their first formal meeting chaired by the team leader, Louise, an American engineer. Before the meeting, she made these personal notes on the agenda.",
+        "1 agree the basic rules",
+        "2 everyone works",
+        "3 decide who will do what",
+        "4 independence",
+        "5 being told what to do all the time"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Cultural preparation",
+      "paragraphs": [
+        "To understand more about how his American boss Louise might run the meeting, Carlos read this article about business meetings in the US.",
+        "Note: Key words from this article appear in Exercise 61.2 (aggression / aggressive, confrontation / confrontational, diplomacy / diplomatic, focus / focused, harmony / harmonious, vagueness / vague)."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Running the meeting",
+      "paragraphs": [
+        "Louise called — told everyone to come to — the meeting and said these things to various participants.",
+        "a You're being rude. Could you tone down your comments, please?",
+        "b You're getting off the point. We don't need to hear about your living arrangements.",
+        "c OK, now we have your detailed proposals, but we can't see the wood for the trees — the proposals are too detailed.",
+        "d Please give me a yes or no answer.",
+        "e OK Carlos, can we keep the humour for some other time?",
+        "f Let's keep the ball rolling here. We need to keep going. Please say what you have to say.",
+        "g I know I'm the one in charge, but come out and say what you think!",
+        "h I know it's not on the agenda, but we need to discuss this now.",
+        "Note: BrE: humour; AmE: humor."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u61-v01",
+      "term": "aggressive",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: Key words from this article appear in Exercise 61.2 (aggression / aggressive, confrontation / confrontational, diplomacy / diplomatic, focus / focused, harmony / harmonious, vagueness / vague)."
+    },
+    {
+      "id": "u61-v02",
+      "term": "confrontational",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: Key words from this article appear in Exercise 61.2 (aggression / aggressive, confrontation / confrontational, diplomacy / diplomatic, focus / focused, harmony / harmonious, vagueness / vague)."
+    },
+    {
+      "id": "u61-v03",
+      "term": "demographic changes / demographic segmentation",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u61-v04",
+      "term": "diplomacy",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: Key words from this article appear in Exercise 61.2 (aggression / aggressive, confrontation / confrontational, diplomacy / diplomatic, focus / focused, harmony / harmonious, vagueness / vague)."
+    },
+    {
+      "id": "u61-v05",
+      "term": "get off the point",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "b You're getting off the point. We don't need to hear about your living arrangements."
+    },
+    {
+      "id": "u61-v06",
+      "term": "ground rules",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u61-v07",
+      "term": "harmony",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: Key words from this article appear in Exercise 61.2 (aggression / aggressive, confrontation / confrontational, diplomacy / diplomatic, focus / focused, harmony / harmonious, vagueness / vague)."
+    },
+    {
+      "id": "u61-v08",
+      "term": "off the point",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "b You're getting off the point."
+    },
+    {
+      "id": "u61-v09",
+      "term": "support",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u61-v10",
+      "term": "tone down",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Could you tone down your comments, please?"
+    },
+    {
+      "id": "u61-v11",
+      "term": "vagueness",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Note: Key words from this article appear in Exercise 61.2 (aggression / aggressive, confrontation / confrontational, diplomacy / diplomatic, focus / focused, harmony / harmonious, vagueness / vague)."
+    },
+    {
+      "id": "u61-v15",
+      "term": "called",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Told everyone to come to",
+      "context": "Louise called — told everyone to come to — the meeting and said these things to various participants."
+    },
+    {
+      "id": "u61-v17",
+      "term": "tone down your comments",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "a You're being rude. Could you tone down your comments, please?"
+    },
+    {
+      "id": "u61-v18",
+      "term": "You're getting off the point",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "b You're getting off the point. We don't need to hear about your living arrangements."
+    },
+    {
+      "id": "u61-v19",
+      "term": "Please give me a yes or no answer",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "d Please give me a yes or no answer."
+    },
+    {
+      "id": "u61-v20",
+      "term": "can we keep the humour for some other time",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "e OK Carlos, can we keep the humour for some other time?"
+    },
+    {
+      "id": "u61-v21",
+      "term": "humour",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: BrE: humour; AmE: humor."
+    },
+    {
+      "id": "u61-v22",
+      "term": "humor",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: BrE: humour; AmE: humor."
+    },
+    {
+      "id": "u61-v23",
+      "term": "Let's keep the ball rolling here",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "f Let's keep the ball rolling here. We need to keep going. Please say what you have to say."
+    },
+    {
+      "id": "u61-v24",
+      "term": "come out and say what you think",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "g I know I'm the one in charge, but come out and say what you think!"
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "61.1",
+      "instruction": "Look at A opposite. Here are some more notes (a-f) that Louise makes relating to the meeting agenda. Decide if each one refers to 1) Ground rules for meetings, or 2) Team working.",
+      "lines": [
+        "a Team to be encouraged to socialize together once a week in the evening — no going home straight after work that evening!",
+        "b People should come to meetings prepared, and with any information that will be required.",
+        "c No 'talking over' each other — each participant should be allowed to finish.",
+        "d When working on tasks, don't expect the team leader to provide all the answers.",
+        "e No making or receiving phone calls or text messages.",
+        "f Team members to undergo three days' cultural awareness training to avoid future misunderstandings at work."
+      ],
+      "answerKey": [
+        "1 b, c, e 2 a, d, f"
+      ]
+    },
+    {
+      "exerciseRef": "61.2",
+      "instruction": "Complete the table with words from B opposite.",
+      "lines": [
+        "Noun | Adjective",
+        "aggression | _____",
+        "confrontation | _____",
+        "_____ | diplomatic",
+        "_____ | focused",
+        "_____ | harmonious",
+        "_____ | vague"
+      ],
+      "answerKey": [
+        "Noun | Adjective",
+        "aggression | aggressive",
+        "confrontation | confrontational",
+        "diplomacy | diplomatic",
+        "focus | focused",
+        "harmony | harmonious",
+        "vagueness | vague"
+      ]
+    },
+    {
+      "exerciseRef": "61.3",
+      "instruction": "Now match the adjectives in 61.2 above with their meanings.",
+      "lines": [
+        "1 wanting to protect other people's feelings",
+        "2 pleasant and friendly",
+        "3 not wasting time",
+        "4 not clear",
+        "5 describing situations where there is argument and disagreement",
+        "6 angry and hostile"
+      ],
+      "answerKey": [
+        "1 diplomatic 4 vague",
+        "2 harmonious 5 confrontational",
+        "3 focused 6 aggressive"
+      ]
+    },
+    {
+      "exerciseRef": "61.4",
+      "instruction": "Look at C opposite. Match the different types of behaviour observed by Carlos during the meeting (1-8) with what the chair of the meeting said in reaction to each one (a-h).",
+      "lines": [
+        "1 has great respect for team leader and doesn't say anything unless invited to",
+        "2 keeps silent while others are talking and waits several seconds before he responds",
+        "3 doesn't say 'no' directly — I get the impression he thinks it's impolite",
+        "4 communicates in a very direct way, perhaps over-direct",
+        "5 came to the meeting with detailed proposals — maybe too detailed!",
+        "6 seems to think that meetings should be more like a social event — doesn't keep to the point",
+        "7 can't stand not following the agenda",
+        "8 made jokes, but not everyone laughed"
+      ],
+      "answerKey": [
+        "1 g 2 f 3 d 4 a",
+        "5 c 6 b 7 h 8 e"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "61.1",
+      "instruction": "Look at A opposite. Here are some more notes (a-f) that Louise makes relating to the meeting agenda. Decide if each one refers to 1) Ground rules for meetings, or 2) Team working.",
+      "sharedChoices": [
+        {
+          "label": "1 — Ground rules for meetings",
+          "value": "1"
+        },
+        {
+          "label": "2 — Team working",
+          "value": "2"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "a",
+          "prompt": "Team to be encouraged to socialize together once a week in the evening — no going home straight after work that evening!",
+          "kind": "choice",
+          "correctChoice": "2",
+          "displayAnswer": "2 — Team working"
+        },
+        {
+          "numberLabel": "b",
+          "prompt": "People should come to meetings prepared, and with any information that will be required.",
+          "kind": "choice",
+          "correctChoice": "1",
+          "displayAnswer": "1 — Ground rules for meetings"
+        },
+        {
+          "numberLabel": "c",
+          "prompt": "No 'talking over' each other — each participant should be allowed to finish.",
+          "kind": "choice",
+          "correctChoice": "1",
+          "displayAnswer": "1 — Ground rules for meetings"
+        },
+        {
+          "numberLabel": "d",
+          "prompt": "When working on tasks, don't expect the team leader to provide all the answers.",
+          "kind": "choice",
+          "correctChoice": "2",
+          "displayAnswer": "2 — Team working"
+        },
+        {
+          "numberLabel": "e",
+          "prompt": "No making or receiving phone calls or text messages.",
+          "kind": "choice",
+          "correctChoice": "1",
+          "displayAnswer": "1 — Ground rules for meetings"
+        },
+        {
+          "numberLabel": "f",
+          "prompt": "Team members to undergo three days' cultural awareness training to avoid future misunderstandings at work.",
+          "kind": "choice",
+          "correctChoice": "2",
+          "displayAnswer": "2 — Team working"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "61.2",
+      "instruction": "Complete the table with words from B opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Complete the missing noun and adjective forms in the table.",
+          "kind": "table_fill",
+          "tableHeaders": [
+            "Noun",
+            "Adjective"
+          ],
+          "tableRows": [
+            [
+              "aggression",
+              "_____"
+            ],
+            [
+              "confrontation",
+              "_____"
+            ],
+            [
+              "_____",
+              "diplomatic"
+            ],
+            [
+              "_____",
+              "focused"
+            ],
+            [
+              "_____",
+              "harmonious"
+            ],
+            [
+              "_____",
+              "vague"
+            ]
+          ],
+          "slots": [
+            "aggressive",
+            "confrontational",
+            "diplomacy",
+            "focus",
+            "harmony",
+            "vagueness"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "61.3",
+      "instruction": "Now match the adjectives in 61.2 above with their meanings.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Match each adjective from 61.2 with its meaning.",
+          "kind": "pair_match",
+          "matchPairs": [
+            {
+              "left": "diplomatic",
+              "right": "wanting to protect other people's feelings"
+            },
+            {
+              "left": "harmonious",
+              "right": "pleasant and friendly"
+            },
+            {
+              "left": "focused",
+              "right": "not wasting time"
+            },
+            {
+              "left": "vague",
+              "right": "not clear"
+            },
+            {
+              "left": "confrontational",
+              "right": "describing situations where there is argument and disagreement"
+            },
+            {
+              "left": "aggressive",
+              "right": "angry and hostile"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "61.4",
+      "instruction": "Look at C opposite. Match the different types of behaviour observed by Carlos during the meeting (1-8) with what the chair of the meeting said in reaction to each one (a-h).",
+      "sharedChoices": [
+        {
+          "label": "a — You're being rude. Could you tone down your comments, please?",
+          "value": "a"
+        },
+        {
+          "label": "b — You're getting off the point. We don't need to hear about your living arrangements.",
+          "value": "b"
+        },
+        {
+          "label": "c — OK, now we have your detailed proposals, but we can't see the wood for the trees — the proposals are too detailed.",
+          "value": "c"
+        },
+        {
+          "label": "d — Please give me a yes or no answer.",
+          "value": "d"
+        },
+        {
+          "label": "e — OK Carlos, can we keep the humour for some other time?",
+          "value": "e"
+        },
+        {
+          "label": "f — Let's keep the ball rolling here. We need to keep going. Please say what you have to say.",
+          "value": "f"
+        },
+        {
+          "label": "g — I know I'm the one in charge, but come out and say what you think!",
+          "value": "g"
+        },
+        {
+          "label": "h — I know it's not on the agenda, but we need to discuss this now.",
+          "value": "h"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "has great respect for team leader and doesn't say anything unless invited to",
+          "kind": "choice",
+          "correctChoice": "g",
+          "displayAnswer": "g — I know I'm the one in charge, but come out and say what you think!"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "keeps silent while others are talking and waits several seconds before he responds",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — Let's keep the ball rolling here. We need to keep going. Please say what you have to say."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "doesn't say 'no' directly — I get the impression he thinks it's impolite",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — Please give me a yes or no answer."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "communicates in a very direct way, perhaps over-direct",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — You're being rude. Could you tone down your comments, please?"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "came to the meeting with detailed proposals — maybe too detailed!",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — OK, now we have your detailed proposals, but we can't see the wood for the trees — the proposals are too detailed."
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "seems to think that meetings should be more like a social event — doesn't keep to the point",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — You're getting off the point. We don't need to hear about your living arrangements."
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "can't stand not following the agenda",
+          "kind": "choice",
+          "correctChoice": "h",
+          "displayAnswer": "h — I know it's not on the agenda, but we need to discuss this now."
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "made jokes, but not everyone laughed",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — OK Carlos, can we keep the humour for some other time?"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Imagine that a visitor from the English-speaking world is coming to your country. Give some tips on what to expect and how to behave in meetings."
+  ],
+  "overToYouSampleAnswer": [
+    "In the Czech Republic, people are usually pretty punctual. We like to plan meetings well in advance and it can be quite difficult to set up a meeting at short notice. We like to arrive with the feeling that we are well-prepared and with all the facts and figures at our disposal. Czechs tend not to show too much emotion within a business meeting and there is limited body language and facial expressions, but this doesn't mean that we're not interested."
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "unit": 45,
+  "category": "Company Finance",
+  "title": "Shareholder value",
+  "bookTheoryPage": 98,
+  "bookExercisePage": 99,
+  "pdfPages": [
+    99,
+    100
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Yield",
+      "paragraphs": [
+        "Investors look at the yield of a company's shares — the dividend per share that it pays out in relation to the share price. For example, a company whose shares are worth €20 and that pays a dividend of €1 has a yield of 5 per cent.",
+        "Those investors interested in high dividend payouts look for income shares — shares that have high dividends in relation to their prices. Others look for growth shares, typically with lower yields, if they think the company's profits will grow over the coming years and that the shares will increase in value."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Price-earnings ratio",
+      "paragraphs": [
+        "But companies do not pay out all their earnings in dividends each period. Not all earnings are distributed to shareholders; companies keep some as retained earnings (see Units 40 and 42). Investors want to know how well their money is working for them and one way of doing this is to look at the earnings per share (EPS). This is calculated by dividing the after-tax profit by the number of shares outstanding — the number issued and in existence. For example, if a company has an after-tax profit of €1 million and has four million shares outstanding, it has EPS of 25 cents. Investors can also use the earnings per share to work out the price-earnings ratio (PE ratio) — this is the share price divided by the earnings per share. A company with EPS of 25 cents and a current share price of €5 has a PE ratio of 20.",
+        "This ratio gives an idea of how expensive a share is in relation to the profit the company is making. If investors are willing to pay for shares with a higher-than-average PE ratio, it may be because they expect the company to have higher-than-average profits growth in the future and they are thus willing to pay more for these higher predicted earnings."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Maximizing shareholder value",
+      "paragraphs": [
+        "Shareholders in a company obviously want to maximize their return on investment (ROI) or return. They increasingly look at how the company is managed in terms of shareholder value — the total amount the shares they hold are paying out in dividends — and the increase in the value of their shares during the time that they hold them.",
+        "If a company's shareholders could get the same or better ROI by putting their money on deposit in a bank, they will not be too pleased with the company's managers. So shareholders are watching senior managers' decisions increasingly closely. A company may say that it wants to maximize shareholder value, and use its assets and potential assets in the most profitable way. This implies key strategic decisions such as making the right acquisitions, and divestment (see Unit 19) of business units that do not make enough profit even if they are not actually loss-making.",
+        "Note: singular: return on investment; plural: returns on investment"
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u45-v01",
+      "term": "acquisition",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u45-v02",
+      "term": "divestment",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "This implies key strategic decisions such as making the right acquisitions, and divestment (see Unit 19) of business units that do not make enough profit even if they are not actually loss-making."
+    },
+    {
+      "id": "u45-v03",
+      "term": "dividend payout",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u45-v04",
+      "term": "dividend per share",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Investors look at the yield of a company's shares — the dividend per share that it pays out in relation to the share price."
+    },
+    {
+      "id": "u45-v05",
+      "term": "earnings",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "But companies do not pay out all their earnings in dividends each period."
+    },
+    {
+      "id": "u45-v06",
+      "term": "earnings per share (EPS)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Investors want to know how well their money is working for them and one way of doing this is to look at the earnings per share (EPS)."
+    },
+    {
+      "id": "u45-v07",
+      "term": "EPS (earnings per share)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Investors want to know how well their money is working for them and one way of doing this is to look at the earnings per share (EPS)."
+    },
+    {
+      "id": "u45-v08",
+      "term": "growth shares",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Others look for growth shares, typically with lower yields, if they think the company's profits will grow over the coming years and that the shares will increase in value."
+    },
+    {
+      "id": "u45-v09",
+      "term": "income shares",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Those investors interested in high dividend payouts look for income shares — shares that have high dividends in relation to their prices."
+    },
+    {
+      "id": "u45-v10",
+      "term": "maximize shareholder value",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "A company may say that it wants to maximize shareholder value, and use its assets and potential assets in the most profitable way."
+    },
+    {
+      "id": "u45-v11",
+      "term": "PE ratio (price-earnings ratio)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Investors can also use the earnings per share to work out the price-earnings ratio (PE ratio) — this is the share price divided by the earnings per share."
+    },
+    {
+      "id": "u45-v12",
+      "term": "price-earnings ratio (PE ratio)",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Investors can also use the earnings per share to work out the price-earnings ratio (PE ratio) — this is the share price divided by the earnings per share."
+    },
+    {
+      "id": "u45-v13",
+      "term": "return on investment (ROI)",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Shareholders in a company obviously want to maximize their return on investment (ROI) or return."
+    },
+    {
+      "id": "u45-v14",
+      "term": "ROI (return on investment)",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Shareholders in a company obviously want to maximize their return on investment (ROI) or return."
+    },
+    {
+      "id": "u45-v15",
+      "term": "shares outstanding",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The number issued and in existence",
+      "context": "This is calculated by dividing the after-tax profit by the number of shares outstanding — the number issued and in existence."
+    },
+    {
+      "id": "u45-v16",
+      "term": "strategic decision",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u45-v17",
+      "term": "yield",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Investors look at the yield of a company's shares — the dividend per share that it pays out in relation to the share price."
+    },
+    {
+      "id": "u45-v18",
+      "term": "dividend payouts",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Those investors interested in high dividend payouts look for income shares — shares that have high dividends in relation to their prices."
+    },
+    {
+      "id": "u45-v19",
+      "term": "earnings per share (EPS)",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Investors want to know how well their money is working for them and one way of doing this is to look at the earnings per share (EPS)."
+    },
+    {
+      "id": "u45-v20",
+      "term": "price-earnings ratio (PE ratio)",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Investors can also use the earnings per share to work out the price-earnings ratio (PE ratio) — this is the share price divided by the earnings per share."
+    },
+    {
+      "id": "u45-v21",
+      "term": "return on investment (ROI) or return",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Shareholders in a company obviously want to maximize their return on investment (ROI) or return."
+    },
+    {
+      "id": "u45-v22",
+      "term": "shareholder value",
+      "section": "C",
+      "inIndex": false,
+      "definition": "The total amount the shares they hold are paying out in dividends — and the increase in the value of their shares during the time that they hold them",
+      "context": "They increasingly look at how the company is managed in terms of shareholder value — the total amount the shares they hold are paying out in dividends — and the increase in the value of their shares during the time that they hold them."
+    },
+    {
+      "id": "u45-v23",
+      "term": "return on investment",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Shareholders in a company obviously want to maximize their return on investment (ROI) or return."
+    },
+    {
+      "id": "u45-v24",
+      "term": "returns on investment",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "Note: singular: return on investment; plural: returns on investment"
+    },
+    {
+      "id": "u45-v26",
+      "term": "value",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Others look for growth shares, typically with lower yields, if they think the company's profits will grow over the coming years and that the shares will increase in value."
+    },
+    {
+      "id": "u45-v27",
+      "term": "strategic",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "This implies key strategic decisions such as making the right acquisitions, and divestment (see Unit 19) of business units that do not make enough profit even if they are not actually loss-making."
+    },
+    {
+      "id": "u45-v28",
+      "term": "decisions",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "So shareholders are watching senior managers' decisions increasingly closely."
+    },
+    {
+      "id": "u45-v29",
+      "term": "acquisitions",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "This implies key strategic decisions such as making the right acquisitions, and divestment (see Unit 19) of business units that do not make enough profit even if they are not actually loss-making."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "45.1",
+      "instruction": "Complete the crossword with the correct form of words from A, B and C opposite.",
+      "lines": [
+        "Across",
+        "2 see 12 across",
+        "6 The number of a company's shares in existence is the number _____. (11)",
+        "7 the share price divided by the profit 'belonging' to that share (2, 5)",
+        "8 A company may keep these for a rainy day. (8, 8)",
+        "10 Some profits are _____ to shareholders, some not. (11)",
+        "12 and 2 what many investors want companies to do (8, 11, 5)",
+        "13 occasions when one company buys another, or the companies bought (12)",
+        "14 abbreviation relating to profit per share (3)",
+        "15 and 9 down choice that a company makes hoping to become more profitable (9, 8)",
+        "Down",
+        "1 and 3 companies' profitability in relation to what investors have put in (7, 2, 10)",
+        "4 If a company doesn't keep all the profit from a particular period, there's a _____. (8, 6)",
+        "5 describing shares that increase in value (6)",
+        "8 an abbreviation relating to what you get back (3)",
+        "11 describing shares that produce good dividends (6)"
+      ],
+      "answerKey": [
+        "Across",
+        "2 shareholder value",
+        "6 outstanding",
+        "7 PE ratio",
+        "8 retained earnings",
+        "10 distributed",
+        "12 maximize",
+        "13 acquisitions",
+        "14 EPS",
+        "15 strategic",
+        "Down",
+        "1 returns",
+        "3 on investment",
+        "4 dividend payout",
+        "5 growth",
+        "8 ROI",
+        "9 decision",
+        "11 income"
+      ]
+    },
+    {
+      "exerciseRef": "45.2",
+      "instruction": "Complete the sentences with appropriate forms of expressions from C opposite.",
+      "lines": [
+        "1 The role of the Chief Financial Officer is to enable the best use of capital so as to _____.",
+        "2 Consider the outsourcing of a large part of the manufacturing load and the consequent _____ of many plants.",
+        "3 Nokia made a _____ to concentrate on telecommunications and become a leading supplier of mobile telephone technology and networks.",
+        "4 Programs that provide childhood nutrition, education and agricultural know-how can pay big dividends — the _____ often exceed 20 per cent a year.",
+        "5 There is room for growth because there are many small companies available as _____."
+      ],
+      "answerKey": [
+        "1 maximize shareholder value",
+        "2 divestment",
+        "3 strategic decision",
+        "4 returns on investment (ROI)",
+        "5 acquisition"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "45.1",
+      "instruction": "Complete the crossword with the correct form of words from A, B and C opposite.",
+      "questions": [
+        {
+          "numberLabel": "A2",
+          "prompt": "Across 2 (with 12 across): what many investors want companies to do — maximize _____ (11, 5)",
+          "kind": "word_bank",
+          "slots": ["shareholder value"]
+        },
+        {
+          "numberLabel": "A6",
+          "prompt": "Across 6: The number of a company's shares in existence is the number _____. (11)",
+          "kind": "word_bank",
+          "slots": ["outstanding"]
+        },
+        {
+          "numberLabel": "A7",
+          "prompt": "Across 7: the share price divided by the profit 'belonging' to that share (2, 5) — _____",
+          "kind": "word_bank",
+          "slots": ["PE ratio"]
+        },
+        {
+          "numberLabel": "A8",
+          "prompt": "Across 8: A company may keep these for a rainy day. (8, 8) — _____",
+          "kind": "word_bank",
+          "slots": ["retained earnings"]
+        },
+        {
+          "numberLabel": "A10",
+          "prompt": "Across 10: Some profits are _____ to shareholders, some not. (11)",
+          "kind": "word_bank",
+          "slots": ["distributed"]
+        },
+        {
+          "numberLabel": "A12",
+          "prompt": "Across 12 (with 2 across): what many investors want companies to do — _____ shareholder value (8)",
+          "kind": "word_bank",
+          "slots": ["maximize"]
+        },
+        {
+          "numberLabel": "A13",
+          "prompt": "Across 13: occasions when one company buys another, or the companies bought (12) — _____",
+          "kind": "word_bank",
+          "slots": ["acquisitions"]
+        },
+        {
+          "numberLabel": "A14",
+          "prompt": "Across 14: abbreviation relating to profit per share (3) — _____",
+          "kind": "word_bank",
+          "slots": ["EPS"]
+        },
+        {
+          "numberLabel": "A15",
+          "prompt": "Across 15 (with 9 down): choice that a company makes hoping to become more profitable — _____ decision (9)",
+          "kind": "word_bank",
+          "slots": ["strategic"]
+        },
+        {
+          "numberLabel": "D1",
+          "prompt": "Down 1 (with 3 down): companies' profitability in relation to what investors have put in — _____ on investment (7)",
+          "kind": "word_bank",
+          "slots": ["returns"]
+        },
+        {
+          "numberLabel": "D3",
+          "prompt": "Down 3 (with 1 down): companies' profitability in relation to what investors have put in — returns _____ (2, 10)",
+          "kind": "word_bank",
+          "slots": ["on investment"]
+        },
+        {
+          "numberLabel": "D4",
+          "prompt": "Down 4: If a company doesn't keep all the profit from a particular period, there's a _____. (8, 6)",
+          "kind": "word_bank",
+          "slots": ["dividend payout"]
+        },
+        {
+          "numberLabel": "D5",
+          "prompt": "Down 5: describing shares that increase in value (6) — _____",
+          "kind": "word_bank",
+          "slots": ["growth"]
+        },
+        {
+          "numberLabel": "D8",
+          "prompt": "Down 8: an abbreviation relating to what you get back (3) — _____",
+          "kind": "word_bank",
+          "slots": ["ROI"]
+        },
+        {
+          "numberLabel": "D9",
+          "prompt": "Down 9 (with 15 across): choice that a company makes hoping to become more profitable — strategic _____ (8)",
+          "kind": "word_bank",
+          "slots": ["decision"]
+        },
+        {
+          "numberLabel": "D11",
+          "prompt": "Down 11: describing shares that produce good dividends (6) — _____",
+          "kind": "word_bank",
+          "slots": ["income"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "45.2",
+      "instruction": "Complete the sentences with appropriate forms of expressions from C opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "The role of the Chief Financial Officer is to enable the best use of capital so as to _____.",
+          "kind": "word_bank",
+          "slots": ["maximize shareholder value"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Consider the outsourcing of a large part of the manufacturing load and the consequent _____ of many plants.",
+          "kind": "word_bank",
+          "slots": ["divestment"]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Nokia made a _____ to concentrate on telecommunications and become a leading supplier of mobile telephone technology and networks.",
+          "kind": "word_bank",
+          "slots": ["strategic decision"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Programs that provide childhood nutrition, education and agricultural know-how can pay big dividends — the _____ often exceed 20 per cent a year.",
+          "kind": "word_bank",
+          "slots": ["returns on investment"],
+          "acceptedAnswers": ["returns on investment", "returns on investment (ROI)", "ROI"],
+          "displayAnswer": "returns on investment (ROI)"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "There is room for growth because there are many small companies available as _____.",
+          "kind": "word_bank",
+          "slots": ["acquisitions"],
+          "acceptedAnswers": ["acquisitions", "acquisition"],
+          "displayAnswer": "acquisitions (book key: acquisition)"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "It often makes sense to maximize shareholder value by divesting loss-making businesses and investing in other areas, but is this always easy to do? Why? / Why not?"
+  ],
+  "overToYouSampleAnswer": [
+    "• This is not always easy to do because managers may have high commitment to the industry that they know and in which many will have spent their entire careers. They may even have an emotional attachment to it.",
+    "• In smaller firms, and in some cultures, managers may not want to be forced to fire loyal employees.",
+    "• And the knowledge that managers have of their industry may not be usable or applicable in the new activity that they want to get into."
+  ]
+}

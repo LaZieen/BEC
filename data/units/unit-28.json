@@ -1,0 +1,560 @@
+{
+  "unit": 28,
+  "category": "Marketing",
+  "title": "Brands and branding",
+  "bookTheoryPage": 64,
+  "bookExercisePage": 65,
+  "pdfPages": [
+    65,
+    66
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Brand equity",
+      "paragraphs": [
+        "A brand is a name given to a product or group of products so that they can be easily recognized. 'The most distinctive power of professional marketers is their ability to create, maintain, protect and enhance — strengthen the power of — brands,' says Philip Kotler*.",
+        "Here are some frequent combinations with 'brand'. These are some of the issues in branding — the art and science of using brands:",
+        "• brand image — what people think of when they think of a brand",
+        "• brand loyalty — the degree to which people continue to buy a brand",
+        "• brand awareness — the degree to which people know about a brand",
+        "• brand identity — what a brand means, represents, etc.",
+        "• brand recognition — the degree to which people recognize a brand",
+        "• brand equity — the value of a brand to its owners, as sometimes shown on a firm's balance sheet",
+        "Note: The combinations with 'brand' are given in descending order of frequency."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Brand positioning and differentiation",
+      "paragraphs": [
+        "A firm can position a brand by emphasizing its characteristics and benefits in relation to other brands — this is brand positioning. A company can position its products in a particular way in relation to each other and/or to competing products — product positioning — or it can position itself in relation to other companies. This can be represented on a positioning map. Here is an example of a positioning map for different brands of breakfast food:",
+        "Positioning map axes — Vertical axis: High price per 100 grams (top) to Low price per 100 grams (bottom). Horizontal axis: Low in calories (left) to High in calories (right). Brands plotted from top to bottom: Brand C, Brand B, Brand A.",
+        "Differentiation is when a company designs a product in a way that distinguishes it from competitors' brands and communicates the comparative benefits to customers in its sales documentation, advertising, etc. For example, Air New Zealand ran a series of advertisements with scenes 'filmed recently in our cabins'. By showing these authentic scenes, the airline wanted to differentiate itself as genuinely more caring towards customers, more human, etc."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Brand stretching",
+      "paragraphs": [
+        "A flagship brand is the most important brand owned by an organization — for example, 'Coke' is the most famous of the many soft drink brands owned by Coca-Cola. A generic brand is one used on a variety of different products. For example, the brand name 'Nestlé' is used on all the food products the company owns, even if another brand name is also used on some of the products. Brand stretching or brand extension is when a company uses an existing brand name for new types of product. Consumers are expected to associate some of the same characteristics with the new product — think of the product in the same ways — but there are limits to this. Brand stretching can lead to brand dilution, making the brand less powerful, and thus can damage the core — main brand."
+      ]
+    }
+  ],
+  "footnotes": [
+    "*Philip Kotler and Kevin Keller: Marketing Management, Pearson, 2008."
+  ],
+  "vocabulary": [
+    {
+      "id": "u28-v01",
+      "term": "associate",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Consumers are expected to associate some of the same characteristics with the new product — think of the product in the same ways — but there are limits to this."
+    },
+    {
+      "id": "u28-v02",
+      "term": "brand",
+      "section": "A",
+      "inIndex": true,
+      "definition": "A name given to a product or group of products so that they can be easily recognized",
+      "context": "A brand is a name given to a product or group of products so that they can be easily recognized."
+    },
+    {
+      "id": "u28-v03",
+      "term": "brand awareness",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The degree to which people know about a brand",
+      "context": "• brand awareness — the degree to which people know about a brand"
+    },
+    {
+      "id": "u28-v04",
+      "term": "brand differentiation",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u28-v05",
+      "term": "brand dilution",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Brand stretching can lead to brand dilution, making the brand less powerful, and thus can damage the core — main brand."
+    },
+    {
+      "id": "u28-v06",
+      "term": "brand equity",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The value of a brand to its owners, as sometimes shown on a firm's balance sheet",
+      "context": "• brand equity — the value of a brand to its owners, as sometimes shown on a firm's balance sheet"
+    },
+    {
+      "id": "u28-v07",
+      "term": "brand extension",
+      "section": "C",
+      "inIndex": true,
+      "definition": "When a company uses an existing brand name for new types of product",
+      "context": "Brand stretching or brand extension is when a company uses an existing brand name for new types of product."
+    },
+    {
+      "id": "u28-v08",
+      "term": "brand identity",
+      "section": "A",
+      "inIndex": true,
+      "definition": "What a brand means, represents, etc.",
+      "context": "• brand identity — what a brand means, represents, etc."
+    },
+    {
+      "id": "u28-v09",
+      "term": "brand image",
+      "section": "A",
+      "inIndex": true,
+      "definition": "What people think of when they think of a brand",
+      "context": "• brand image — what people think of when they think of a brand"
+    },
+    {
+      "id": "u28-v10",
+      "term": "brand loyalty",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The degree to which people continue to buy a brand",
+      "context": "• brand loyalty — the degree to which people continue to buy a brand"
+    },
+    {
+      "id": "u28-v11",
+      "term": "brand positioning",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "A firm can position a brand by emphasizing its characteristics and benefits in relation to other brands — this is brand positioning."
+    },
+    {
+      "id": "u28-v12",
+      "term": "brand recognition",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The degree to which people recognize a brand",
+      "context": "• brand recognition — the degree to which people recognize a brand"
+    },
+    {
+      "id": "u28-v13",
+      "term": "brand stretching",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Brand stretching or brand extension is when a company uses an existing brand name for new types of product."
+    },
+    {
+      "id": "u28-v14",
+      "term": "branding",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The art and science of using brands",
+      "context": "Here are some frequent combinations with 'brand'. These are some of the issues in branding — the art and science of using brands:"
+    },
+    {
+      "id": "u28-v15",
+      "term": "damage the core brand",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Brand stretching can lead to brand dilution, making the brand less powerful, and thus can damage the core — main brand."
+    },
+    {
+      "id": "u28-v16",
+      "term": "enhance brands",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "'The most distinctive power of professional marketers is their ability to create, maintain, protect and enhance — strengthen the power of — brands,' says Philip Kotler*."
+    },
+    {
+      "id": "u28-v17",
+      "term": "flagship brand",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The most important brand owned by an organization — for example, 'Coke' is the most famous of the many soft drink brands owned by Coca-Cola",
+      "context": "A flagship brand is the most important brand owned by an organization — for example, 'Coke' is the most famous of the many soft drink brands owned by Coca-Cola."
+    },
+    {
+      "id": "u28-v18",
+      "term": "generic brand",
+      "section": "C",
+      "inIndex": true,
+      "definition": "One used on a variety of different products",
+      "context": "A generic brand is one used on a variety of different products."
+    },
+    {
+      "id": "u28-v19",
+      "term": "maintain brands",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "'The most distinctive power of professional marketers is their ability to create, maintain, protect and enhance — strengthen the power of — brands,' says Philip Kotler*."
+    },
+    {
+      "id": "u28-v20",
+      "term": "position",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "A firm can position a brand by emphasizing its characteristics and benefits in relation to other brands — this is brand positioning."
+    },
+    {
+      "id": "u28-v21",
+      "term": "position brands",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u28-v22",
+      "term": "position itself",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "A company can position its products in a particular way in relation to each other and/or to competing products — product positioning — or it can position itself in relation to other companies."
+    },
+    {
+      "id": "u28-v23",
+      "term": "position products",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u28-v24",
+      "term": "positioning map",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This can be represented on a positioning map."
+    },
+    {
+      "id": "u28-v25",
+      "term": "product positioning",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Positioning products in a particular way in relation to each other and/or to competing products",
+      "context": "A company can position its products in a particular way in relation to each other and/or to competing products — product positioning — or it can position itself in relation to other companies."
+    },
+    {
+      "id": "u28-v26",
+      "term": "protect brands",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "'The most distinctive power of professional marketers is their ability to create, maintain, protect and enhance — strengthen the power of — brands,' says Philip Kotler*."
+    },
+    {
+      "id": "u28-v27",
+      "term": "create, maintain, protect",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "'The most distinctive power of professional marketers is their ability to create, maintain, protect and enhance — strengthen the power of — brands,' says Philip Kotler*."
+    },
+    {
+      "id": "u28-v28",
+      "term": "enhance",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Strengthen the power of",
+      "context": "'The most distinctive power of professional marketers is their ability to create, maintain, protect and enhance — strengthen the power of — brands,' says Philip Kotler*."
+    },
+    {
+      "id": "u28-v30",
+      "term": "image",
+      "section": "A",
+      "inIndex": false,
+      "definition": "What people think of when they think of a brand",
+      "context": "• brand image — what people think of when they think of a brand"
+    },
+    {
+      "id": "u28-v31",
+      "term": "loyalty",
+      "section": "A",
+      "inIndex": false,
+      "definition": "The degree to which people continue to buy a brand",
+      "context": "• brand loyalty — the degree to which people continue to buy a brand"
+    },
+    {
+      "id": "u28-v36",
+      "term": "position a brand",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "A firm can position a brand by emphasizing its characteristics and benefits in relation to other brands — this is brand positioning."
+    },
+    {
+      "id": "u28-v37",
+      "term": "position its products",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "A company can position its products in a particular way in relation to each other and/or to competing products — product positioning — or it can position itself in relation to other companies."
+    },
+    {
+      "id": "u28-v38",
+      "term": "differentiation",
+      "section": "B",
+      "inIndex": false,
+      "definition": "When a company designs a product in a way that distinguishes it from competitors' brands and communicates the comparative benefits to customers",
+      "context": "Differentiation is when a company designs a product in a way that distinguishes it from competitors' brands and communicates the comparative benefits to customers in its sales documentation, advertising, etc."
+    },
+    {
+      "id": "u28-v39",
+      "term": "differentiate",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "By showing these authentic scenes, the airline wanted to differentiate itself as genuinely more caring towards customers, more human, etc."
+    },
+    {
+      "id": "u28-v40",
+      "term": "damage the core",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Main brand",
+      "context": "Brand stretching can lead to brand dilution, making the brand less powerful, and thus can damage the core — main brand."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "28.1",
+      "instruction": "Match the two parts of these sentences containing expressions from A and B opposite.",
+      "lines": [
+        "Stems:",
+        "1 We saw Formula 1 motor racing as a cost-effective opportunity of increasing our brand",
+        "2 Taco Bell's strong brand",
+        "3 Simon and Sullivan (2007) define brand",
+        "4 Pharmaceutical companies sold prescription drugs at college health centers at large discounts so as to grab customers at a young age to build brand",
+        "5 Cingular did a tremendous job of building brand",
+        "6 It's true that BMW's brand",
+        "Options:",
+        "a image evokes food dripping with sour cream and cheddar cheese.",
+        "b recognition, but the name change made sense because AT&T needed to have a single, unified brand.",
+        "c awareness worldwide.",
+        "d identity is to do with more aggressive, more fashionable, more exciting, sportier cars than competing luxury brands.",
+        "e equity as the profits from branded products over and above the profits that would result from the sale of unbranded products.",
+        "f loyalty that might last a lifetime."
+      ],
+      "answerKey": [
+        "1 c 2 a 3 e 4 f 5 b 6 d"
+      ]
+    },
+    {
+      "exerciseRef": "28.2",
+      "instruction": "Look at B opposite. Complete each sentence with the correct form of the word in brackets.",
+      "lines": [
+        "1 Las Vegas has successfully _____ (position) itself as an attractive destination for conventions.",
+        "2 When SGI brought out the Altix, they _____ (position) it as a workhorse that would run with minimum fuss rather than as a breakthrough machine designed to set supercomputer records.",
+        "3 The brand _____ (position) has shifted with a new marketing strategy, significantly enhancing the fashionability of the Burberry brand.",
+        "4 Superior products and processes provide a means to _____ (differentiate) the corporation from its competitors.",
+        "5 The term '_____' (differentiate) is preferable because it throws the emphasis on the need to be 'better' than rival products not just in some general way but in precisely specified ways.",
+        "6 The marketers of all these different brands of vodka will say, 'Well, ours tastes better' or 'Ours is special this way or that way' — they're all trying to _____ (differentiate) their brand."
+      ],
+      "answerKey": [
+        "1 positioned",
+        "2 positioned",
+        "3 positioning",
+        "4 differentiate",
+        "5 differentiation",
+        "6 differentiate"
+      ]
+    },
+    {
+      "exerciseRef": "28.3",
+      "instruction": "Look at C opposite. Was each of these brand extensions successful, do you think? Give reasons for your thinking.",
+      "lines": [
+        "1 Ivory soap extended to dishwashing liquid and gentle care clothes washing detergent.",
+        "2 Bic pens extended to perfume using the 'small disposable pocket items' association.",
+        "3 Coke extended to New Coke.",
+        "4 Dole pineapple juice extended to fruit juice, fruit salad and frozen fruit bars.",
+        "5 Woolite fabric wash extended to carpet cleaner spray.",
+        "6 Campbell soups extended to spaghetti sauce."
+      ],
+      "answerKey": [
+        "The real outcome is given in each case, followed by a possible explanation.",
+        "1 Successful: The idea of 'gentleness' carried across smoothly to the new products.",
+        "2 Unsuccessful: Bic is too closely associated with pens and razors.",
+        "3 Unsuccessful: Coke was 'the real thing', so New Coke could not logically also be the real thing.",
+        "4 Successful: all in the same category and closely associated",
+        "5 Successful: both in the same category and closely associated",
+        "6 Unsuccessful: soup and spaghetti sauce not close enough together"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "28.1",
+      "instruction": "Match the two parts of these sentences containing expressions from A and B opposite.",
+      "sharedChoices": [
+        { "label": "a — image evokes food dripping with sour cream and cheddar cheese.", "value": "a" },
+        { "label": "b — recognition, but the name change made sense because AT&T needed to have a single, unified brand.", "value": "b" },
+        { "label": "c — awareness worldwide.", "value": "c" },
+        { "label": "d — identity is to do with more aggressive, more fashionable, more exciting, sportier cars than competing luxury brands.", "value": "d" },
+        { "label": "e — equity as the profits from branded products over and above the profits that would result from the sale of unbranded products.", "value": "e" },
+        { "label": "f — loyalty that might last a lifetime.", "value": "f" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "We saw Formula 1 motor racing as a cost-effective opportunity of increasing our brand ...",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — awareness worldwide."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Taco Bell's strong brand ...",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — image evokes food dripping with sour cream and cheddar cheese."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Simon and Sullivan (2007) define brand ...",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — equity as the profits from branded products over and above the profits that would result from the sale of unbranded products."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Pharmaceutical companies sold prescription drugs at college health centers at large discounts so as to grab customers at a young age to build brand ...",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — loyalty that might last a lifetime."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Cingular did a tremendous job of building brand ...",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — recognition, but the name change made sense because AT&T needed to have a single, unified brand."
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "It's true that BMW's brand ...",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — identity is to do with more aggressive, more fashionable, more exciting, sportier cars than competing luxury brands."
+        }
+      ]
+    },
+    {
+      "exerciseRef": "28.2",
+      "instruction": "Look at B opposite. Complete each sentence with the correct form of the word in brackets.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Las Vegas has successfully _____ (position) itself as an attractive destination for conventions.",
+          "kind": "word_bank",
+          "slots": ["positioned"],
+          "displayAnswer": "positioned"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "When SGI brought out the Altix, they _____ (position) it as a workhorse that would run with minimum fuss rather than as a breakthrough machine designed to set supercomputer records.",
+          "kind": "word_bank",
+          "slots": ["positioned"],
+          "displayAnswer": "positioned"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The brand _____ (position) has shifted with a new marketing strategy, significantly enhancing the fashionability of the Burberry brand.",
+          "kind": "word_bank",
+          "slots": ["positioning"],
+          "displayAnswer": "positioning"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Superior products and processes provide a means to _____ (differentiate) the corporation from its competitors.",
+          "kind": "word_bank",
+          "slots": ["differentiate"],
+          "displayAnswer": "differentiate"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "The term '_____' (differentiate) is preferable because it throws the emphasis on the need to be 'better' than rival products not just in some general way but in precisely specified ways.",
+          "kind": "word_bank",
+          "slots": ["differentiation"],
+          "displayAnswer": "differentiation"
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "The marketers of all these different brands of vodka will say, 'Well, ours tastes better' or 'Ours is special this way or that way' — they're all trying to _____ (differentiate) their brand.",
+          "kind": "word_bank",
+          "slots": ["differentiate"],
+          "displayAnswer": "differentiate"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "28.3",
+      "instruction": "Look at C opposite. Was each of these brand extensions successful, do you think?",
+      "contextPassage": "Decide whether each real-world brand extension was successful or unsuccessful. After answering, read the real outcome and explanation from the book.",
+      "sharedChoices": [
+        { "label": "Successful", "value": "successful" },
+        { "label": "Unsuccessful", "value": "unsuccessful" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Ivory soap extended to dishwashing liquid and gentle care clothes washing detergent.",
+          "kind": "choice",
+          "correctChoice": "successful",
+          "displayAnswer": "Successful — The idea of 'gentleness' carried across smoothly to the new products."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Bic pens extended to perfume using the 'small disposable pocket items' association.",
+          "kind": "choice",
+          "correctChoice": "unsuccessful",
+          "displayAnswer": "Unsuccessful — Bic is too closely associated with pens and razors."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Coke extended to New Coke.",
+          "kind": "choice",
+          "correctChoice": "unsuccessful",
+          "displayAnswer": "Unsuccessful — Coke was 'the real thing', so New Coke could not logically also be the real thing."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Dole pineapple juice extended to fruit juice, fruit salad and frozen fruit bars.",
+          "kind": "choice",
+          "correctChoice": "successful",
+          "displayAnswer": "Successful — All in the same category and closely associated."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Woolite fabric wash extended to carpet cleaner spray.",
+          "kind": "choice",
+          "correctChoice": "successful",
+          "displayAnswer": "Successful — Both in the same category and closely associated."
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Campbell soups extended to spaghetti sauce.",
+          "kind": "choice",
+          "correctChoice": "unsuccessful",
+          "displayAnswer": "Unsuccessful — Soup and spaghetti sauce were not close enough together."
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Think about your organization or one you would like to work for. What are its brands? What are its flagship brands? Are there any examples of brand extension?"
+  ],
+  "overToYouSampleAnswer": [
+    "I work for Unilever and our food brands include Lipton, Flora, Becel, Blue Band, Hellmann's, Knorr, Bertolli, Calvé, Magnum and Cornetto. There's no flagship brand as such, as we are strong in so many different product categories. We prefer to develop completely new brands rather than brand extensions of different brands."
+  ]
+}

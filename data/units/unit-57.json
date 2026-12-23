@@ -1,0 +1,580 @@
+{
+  "unit": 57,
+  "category": "The Global Economy",
+  "title": "Trade",
+  "bookTheoryPage": 122,
+  "bookExercisePage": 123,
+  "pdfPages": [
+    123,
+    124
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Dismantling the barriers",
+      "paragraphs": [
+        "Free trade areas or blocs such as:",
+        "• the EEA (European Economic Area) — containing the European Union plus some other countries",
+        "• NAFTA (North American Free Trade Area) — Canada, US and Mexico",
+        "• GAFTA (Greater Arab Free Trade Area)",
+        "• Mercosur — a grouping of South American countries",
+        "have dismantled — abolished — trade barriers between their member countries, or moved towards dismantling them. These barriers include:",
+        "• tariffs — taxes on imported goods",
+        "• quotas — limits on the number of goods that can be imported",
+        "Supporters of free trade believe that there is increased prosperity for all if goods and services can be freely bought and sold all around the world. The World Trade Organization (WTO) is working to remove or dismantle trade barriers and to resolve trade disputes — disagreements about trade. However, countries of the North have yet to open up their markets fully to agricultural goods from the South. WTO negotiations are permanently ongoing. The latest stage of negotiations is referred to as the Doha round, after the Gulf city in Qatar where they began in 2001."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Protected industries",
+      "paragraphs": [
+        "American steel executives complain that they have higher costs than many other steel-producing countries and that they can't compete with their prices. They say that some countries are dumping their steel — selling it for less than it costs to produce. So they asked the government to impose tariffs on imported steel.",
+        "But steel producers in other countries feel that the US is engaging in unfair trade practices; from their point of view it's protectionism. They say that they believe in free trade, and that they should be allowed to compete in an open world market for steel.",
+        "And even within free trade areas, during the economic crisis of 2007–9 there were calls by some politicians for companies to repatriate production to their home countries in order to qualify for financial assistance from the government."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Fair trade",
+      "paragraphs": [
+        "Claire Longdon is a consumer in Britain:",
+        "'I believe in fair trade. When I buy products, especially commodities like coffee or bananas, I look for the Fairtrade mark. The Fairtrade organization makes sure that producers and growers, often smallholders — small farmers — are paid a fair price, not just the market price, which can be catastrophically low. Producers are encouraged to form co-operatives — organizations jointly owned by them — in order to sell their product without going through the usual middlemen — wholesalers.",
+        "Prices can fall dramatically when there is overproduction around the world, causing a glut in a particular commodity, but Fairtrade guarantees prices paid to producers.'"
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u57-v01",
+      "term": "blocs",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Free trade areas or blocs such as:"
+    },
+    {
+      "id": "u57-v02",
+      "term": "commodity",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Prices can fall dramatically when there is overproduction around the world, causing a glut in a particular commodity, but Fairtrade guarantees prices paid to producers."
+    },
+    {
+      "id": "u57-v03",
+      "term": "dismantle",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "The World Trade Organization (WTO) is working to remove or dismantle trade barriers and to resolve trade disputes — disagreements about trade."
+    },
+    {
+      "id": "u57-v04",
+      "term": "dump",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u57-v05",
+      "term": "EEA (European Economic Area)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• the EEA (European Economic Area) — containing the European Union plus some other countries"
+    },
+    {
+      "id": "u57-v06",
+      "term": "European Economic Area (EEA)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• the EEA (European Economic Area) — containing the European Union plus some other countries"
+    },
+    {
+      "id": "u57-v07",
+      "term": "factory",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u57-v08",
+      "term": "Fairtrade mark",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "When I buy products, especially commodities like coffee or bananas, I look for the Fairtrade mark."
+    },
+    {
+      "id": "u57-v09",
+      "term": "family-owned businesses",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u57-v10",
+      "term": "free trade",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Free trade areas or blocs such as:"
+    },
+    {
+      "id": "u57-v11",
+      "term": "free trade areas",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Free trade areas or blocs such as:"
+    },
+    {
+      "id": "u57-v12",
+      "term": "GAFTA (Greater Arab Free Trade Area)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• GAFTA (Greater Arab Free Trade Area)"
+    },
+    {
+      "id": "u57-v13",
+      "term": "glut",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Prices can fall dramatically when there is overproduction around the world, causing a glut in a particular commodity, but Fairtrade guarantees prices paid to producers."
+    },
+    {
+      "id": "u57-v14",
+      "term": "Greater Arab Free Trade Area (GAFTA)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• GAFTA (Greater Arab Free Trade Area)"
+    },
+    {
+      "id": "u57-v15",
+      "term": "growers",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "The Fairtrade organization makes sure that producers and growers, often smallholders — small farmers — are paid a fair price, not just the market price, which can be catastrophically low."
+    },
+    {
+      "id": "u57-v16",
+      "term": "Mercosur",
+      "section": "A",
+      "inIndex": true,
+      "definition": "A grouping of South American countries",
+      "context": "• Mercosur — a grouping of South American countries"
+    },
+    {
+      "id": "u57-v17",
+      "term": "middlemen",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Wholesalers",
+      "context": "Producers are encouraged to form co-operatives — organizations jointly owned by them — in order to sell their product without going through the usual middlemen — wholesalers."
+    },
+    {
+      "id": "u57-v18",
+      "term": "NAFTA (North American Free Trade Area)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• NAFTA (North American Free Trade Area) — Canada, US and Mexico"
+    },
+    {
+      "id": "u57-v19",
+      "term": "North American Free Trade Area",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• NAFTA (North American Free Trade Area) — Canada, US and Mexico"
+    },
+    {
+      "id": "u57-v20",
+      "term": "open up a market",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u57-v21",
+      "term": "overproduction",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Prices can fall dramatically when there is overproduction around the world, causing a glut in a particular commodity, but Fairtrade guarantees prices paid to producers."
+    },
+    {
+      "id": "u57-v22",
+      "term": "producers",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "But steel producers in other countries feel that the US is engaging in unfair trade practices; from their point of view it's protectionism."
+    },
+    {
+      "id": "u57-v23",
+      "term": "protectionism",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "But steel producers in other countries feel that the US is engaging in unfair trade practices; from their point of view it's protectionism."
+    },
+    {
+      "id": "u57-v24",
+      "term": "quota",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u57-v25",
+      "term": "repatriate",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "And even within free trade areas, during the economic crisis of 2007–9 there were calls by some politicians for companies to repatriate production to their home countries in order to qualify for financial assistance from the government."
+    },
+    {
+      "id": "u57-v26",
+      "term": "smallholders",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Small farmers",
+      "context": "The Fairtrade organization makes sure that producers and growers, often smallholders — small farmers — are paid a fair price, not just the market price, which can be catastrophically low."
+    },
+    {
+      "id": "u57-v27",
+      "term": "tariff",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u57-v28",
+      "term": "trade barriers",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "have dismantled — abolished — trade barriers between their member countries, or moved towards dismantling them."
+    },
+    {
+      "id": "u57-v29",
+      "term": "trade disputes",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Disagreements about trade",
+      "context": "The World Trade Organization (WTO) is working to remove or dismantle trade barriers and to resolve trade disputes — disagreements about trade."
+    },
+    {
+      "id": "u57-v30",
+      "term": "unfair trade practices",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "But steel producers in other countries feel that the US is engaging in unfair trade practices; from their point of view it's protectionism."
+    },
+    {
+      "id": "u57-v31",
+      "term": "World Trade Organization (WTO)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "The World Trade Organization (WTO) is working to remove or dismantle trade barriers and to resolve trade disputes — disagreements about trade."
+    },
+    {
+      "id": "u57-v32",
+      "term": "WTO (World Trade Organization)",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "The World Trade Organization (WTO) is working to remove or dismantle trade barriers and to resolve trade disputes — disagreements about trade."
+    },
+    {
+      "id": "u57-v33",
+      "term": "Free trade areas or blocs",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Free trade areas or blocs such as:"
+    },
+    {
+      "id": "u57-v34",
+      "term": "EEA (European Economic Area)",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• the EEA (European Economic Area) — containing the European Union plus some other countries"
+    },
+    {
+      "id": "u57-v35",
+      "term": "NAFTA (North American Free Trade Area)",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• NAFTA (North American Free Trade Area) — Canada, US and Mexico"
+    },
+    {
+      "id": "u57-v37",
+      "term": "GAFTA (Greater Arab Free Trade Area)",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• GAFTA (Greater Arab Free Trade Area)"
+    },
+    {
+      "id": "u57-v38",
+      "term": "dismantled",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Abolished",
+      "context": "have dismantled — abolished — trade barriers between their member countries, or moved towards dismantling them."
+    },
+    {
+      "id": "u57-v39",
+      "term": "tariffs",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Taxes on imported goods",
+      "context": "• tariffs — taxes on imported goods"
+    },
+    {
+      "id": "u57-v40",
+      "term": "quotas",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Limits on the number of goods that can be imported",
+      "context": "• quotas — limits on the number of goods that can be imported"
+    },
+    {
+      "id": "u57-v41",
+      "term": "World Trade Organization (WTO)",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "The World Trade Organization (WTO) is working to remove or dismantle trade barriers and to resolve trade disputes — disagreements about trade."
+    },
+    {
+      "id": "u57-v42",
+      "term": "open up their markets",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "However, countries of the North have yet to open up their markets fully to agricultural goods from the South."
+    },
+    {
+      "id": "u57-v43",
+      "term": "Doha round",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "The latest stage of negotiations is referred to as the Doha round, after the Gulf city in Qatar where they began in 2001."
+    },
+    {
+      "id": "u57-v44",
+      "term": "dumping",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Selling it for less than it costs to produce",
+      "context": "They say that some countries are dumping their steel — selling it for less than it costs to produce."
+    },
+    {
+      "id": "u57-v45",
+      "term": "fair trade",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "'I believe in fair trade."
+    },
+    {
+      "id": "u57-v46",
+      "term": "commodities",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "When I buy products, especially commodities like coffee or bananas, I look for the Fairtrade mark."
+    },
+    {
+      "id": "u57-v47",
+      "term": "Fairtrade",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "When I buy products, especially commodities like coffee or bananas, I look for the Fairtrade mark."
+    },
+    {
+      "id": "u57-v49",
+      "term": "co-operatives",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Organizations jointly owned by them",
+      "context": "Producers are encouraged to form co-operatives — organizations jointly owned by them — in order to sell their product without going through the usual middlemen — wholesalers."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "57.1",
+      "instruction": "Complete the sentences with appropriate forms of expressions from A and B opposite.",
+      "lines": [
+        "1 US and EU business leaders now need to focus on removing _____ between the two blocs rather than aim to create a single _____ area.",
+        "2 He said raising prices by increasing _____ on Japanese luxury cars would give Detroit's Big Three automakers an excuse to increase their own luxury car prices.",
+        "3 The BRIC economies have been growing and _____ their markets. They offer many new opportunities.",
+        "4 The European Union warned that South Korea should open up its car market, accusing the country of _____.",
+        "5 If the Commerce Department rules that Mexico is _____ tomatoes, consumers can expect higher tomato prices because the US will impose _____ on them, limiting the numbers that can be imported."
+      ],
+      "answerKey": [
+        "1 trade barriers, free trade",
+        "2 tariffs",
+        "3 opening up",
+        "4 protectionism",
+        "5 dumping, quotas"
+      ]
+    },
+    {
+      "exerciseRef": "57.2",
+      "instruction": "Look at C opposite. Then read the article and decide if the statements below are true or false.",
+      "lines": [
+        "Smallholders are too often overlooked by companies and policymakers alike, but they could hold the key to helping solve the food crisis and tackling poverty. Just 20 years ago, Rwanda was utterly devastated. They are now rebuilding their economy, with organized smallholders at its heart. Just 20 years ago, Maraba village was one of the country's poorest; their low-quality coffee was sold straight off the bushes to passing middlemen. Today, the Maraba farmers have organized themselves into a Fairtrade-certified cooperative, have four washing stations (the first stage in processing coffee), have trained the first generation of cuppers, or tasters, who are constantly improving quality, and are commanding record premiums for their prize-winning beans. They are roasting and selling their coffee all over Rwanda as well as exporting it through Union Handroasted to UK shop shelves.",
+        "These are the most innovative farmers I have ever met — constantly researching new ways to improve productivity, such as making organic compost, or to add value, such as roasting at a village level, using traditional techniques. And they have sparked an economic revival that sees Maraba now among the more prosperous villages in Rwanda, as evidenced by the bustling bank and choice of hairdressing salons, while the farmers are now building and running a nursery school. It is an economic revival that, with the right support, smallholders could lead worldwide. Some 450 million smallholder farming households cultivate two hectares or less, and with their families they make up a third of all humanity. Increasing their incomes will therefore be vital to improving the incomes of the poor. Indeed, because smallholders tend to spend more income on local goods and services, they could be the impetus that stimulates virtuous economic circles in local economies.",
+        "1 Rwandan smallholders have only recently started growing coffee.",
+        "2 They have started selling their produce abroad as well as across Rwanda.",
+        "3 They have improved the quality of what they grow.",
+        "4 They have not always been prosperous in relation to others in Rwanda, but now they are.",
+        "5 Smallholders around the world, and their families, represent one-third of everyone alive today."
+      ],
+      "answerKey": [
+        "1 false 4 true",
+        "2 true 5 true",
+        "3 true"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "57.1",
+      "instruction": "Complete the sentences with appropriate forms of expressions from A and B opposite.",
+      "distractorPool": [
+        "trade disputes",
+        "repatriate"
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "US and EU business leaders now need to focus on removing _____ between the two blocs rather than aim to create a single _____ area.",
+          "kind": "word_bank",
+          "slots": [
+            "trade barriers",
+            "free trade"
+          ],
+          "displayAnswer": "trade barriers, free trade"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "He said raising prices by increasing _____ on Japanese luxury cars would give Detroit's Big Three automakers an excuse to increase their own luxury car prices.",
+          "kind": "word_bank",
+          "slots": [
+            "tariffs"
+          ],
+          "displayAnswer": "tariffs"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The BRIC economies have been growing and _____ their markets. They offer many new opportunities.",
+          "kind": "word_bank",
+          "slots": [
+            "opening up"
+          ],
+          "displayAnswer": "opening up"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The European Union warned that South Korea should open up its car market, accusing the country of _____.",
+          "kind": "word_bank",
+          "slots": [
+            "protectionism"
+          ],
+          "displayAnswer": "protectionism"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "If the Commerce Department rules that Mexico is _____ tomatoes, consumers can expect higher tomato prices because the US will impose _____ on them, limiting the numbers that can be imported.",
+          "kind": "word_bank",
+          "slots": [
+            "dumping",
+            "quotas"
+          ],
+          "displayAnswer": "dumping, quotas"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "57.2",
+      "instruction": "Look at C opposite. Then read the article and decide if the statements below are true or false.",
+      "contextPassage": "Smallholders are too often overlooked by companies and policymakers alike, but they could hold the key to helping solve the food crisis and tackling poverty. Just 20 years ago, Rwanda was utterly devastated. They are now rebuilding their economy, with organized smallholders at its heart. Just 20 years ago, Maraba village was one of the country's poorest; their low-quality coffee was sold straight off the bushes to passing middlemen. Today, the Maraba farmers have organized themselves into a Fairtrade-certified cooperative, have four washing stations (the first stage in processing coffee), have trained the first generation of cuppers, or tasters, who are constantly improving quality, and are commanding record premiums for their prize-winning beans. They are roasting and selling their coffee all over Rwanda as well as exporting it through Union Handroasted to UK shop shelves.\n\nThese are the most innovative farmers I have ever met — constantly researching new ways to improve productivity, such as making organic compost, or to add value, such as roasting at a village level, using traditional techniques. And they have sparked an economic revival that sees Maraba now among the more prosperous villages in Rwanda, as evidenced by the bustling bank and choice of hairdressing salons, while the farmers are now building and running a nursery school. It is an economic revival that, with the right support, smallholders could lead worldwide. Some 450 million smallholder farming households cultivate two hectares or less, and with their families they make up a third of all humanity. Increasing their incomes will therefore be vital to improving the incomes of the poor. Indeed, because smallholders tend to spend more income on local goods and services, they could be the impetus that stimulates virtuous economic circles in local economies.",
+      "sharedChoices": [
+        {
+          "label": "True",
+          "value": "true"
+        },
+        {
+          "label": "False",
+          "value": "false"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Rwandan smallholders have only recently started growing coffee.",
+          "kind": "choice",
+          "correctChoice": "false",
+          "displayAnswer": "False"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "They have started selling their produce abroad as well as across Rwanda.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "They have improved the quality of what they grow.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "They have not always been prosperous in relation to others in Rwanda, but now they are.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Smallholders around the world, and their families, represent one-third of everyone alive today.",
+          "kind": "choice",
+          "correctChoice": "true",
+          "displayAnswer": "True"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Do you / Would you buy Fairtrade products? Why? / Why not?"
+  ],
+  "overToYouSampleAnswer": [
+    "Yes, I buy Fairtrade products because they help small farmers around the world to make a decent living."
+  ]
+}

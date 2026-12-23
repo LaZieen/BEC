@@ -1,0 +1,531 @@
+{
+  "unit": 35,
+  "category": "The Internet and Its Uses",
+  "title": "Knowledge and the internet",
+  "bookTheoryPage": 78,
+  "bookExercisePage": 79,
+  "pdfPages": [
+    79,
+    80
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Knowledge creation",
+      "paragraphs": [
+        "Ikujiro Nonaka and Hirotaka Takeuchi suggest a model of knowledge creation — the way that knowledge in a company is built up. They see this as a process that is continually growing and developing. To understand and manage it effectively, they suggest the SECI model. They see this as a repeated process that will build up an organization's knowledge over time. These steps are to be found in a learning organization, one that is able to produce innovation — new ideas and products (see Unit 20). Knowledge is a company's intellectual capital.",
+        "• a Socialization: spreading tacit — unspoken — knowledge by sharing experience in working on something.",
+        "• b Externalization: developing concepts, often with analogies — when one idea is used to increase understanding of another — that allow them to be communicated.",
+        "• c Combination: sorting, adding and combining ideas to 'make' new knowledge.",
+        "• d Internalization: through learning by doing and hands-on experience, the knowledge becomes part of the individual's knowledge base — what they know — and thus becomes an asset — something valuable — for the organization."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Intranets",
+      "paragraphs": [
+        "One way of making knowledge available to everyone in a company is through a company or corporate intranet — a website specifically for a company's employees. For example, in project development, they can look at how past projects were organized, how much they cost, etc. They can see new ideas that were proposed but that were never taken up. Employees can tap into a vast amount of information. There can be chat rooms and forums (see Unit 34) for discussion of ideas and the spreading of knowledge.",
+        "A possible problem is managing this knowledge and making it available in usable ways. The information has to be well-organized, otherwise there is a danger that people will be overwhelmed by information overload. There has to be metadata — information about where the content is to be found."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Global communities",
+      "paragraphs": [
+        "Rob McEwen is the CEO of Goldcorp Inc, a gold mining company:",
+        "'We completely changed our approach to knowledge. We were having trouble finding gold in a particular place, so we made all the information we had accessible on a collaborative site on the internet. Until then, a lot of this information had been proprietary — we owned it and didn't share it.",
+        "'This is mass collaboration, collective intelligence, crowd intelligence or crowdsourcing, call it what you will; anyone who wants to can collaborate on an online project. We gave prize money for successful suggestions about where to find gold, but there are cases, such as the online encyclopaedia Wikipedia, where networks of people do this for enjoyment, recognition by others, or opportunities to socialize with others. They may be referred to as prosumers — contributors to the \"products\" that result.'"
+      ]
+    }
+  ],
+  "footnotes": [
+    "* In Ronald J. Burke and Cary L. Cooper (eds.): Building More Effective Organizations, CUP, 2007."
+  ],
+  "vocabulary": [
+    {
+      "id": "u35-v01",
+      "term": "analogies",
+      "section": "A",
+      "inIndex": true,
+      "definition": "When one idea is used to increase understanding of another",
+      "context": "• b Externalization: developing concepts, often with analogies — when one idea is used to increase understanding of another — that allow them to be communicated."
+    },
+    {
+      "id": "u35-v02",
+      "term": "chat room",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "There can be chat rooms and forums (see Unit 34) for discussion of ideas and the spreading of knowledge."
+    },
+    {
+      "id": "u35-v03",
+      "term": "collaborate on",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "'This is mass collaboration, collective intelligence, crowd intelligence or crowdsourcing, call it what you will; anyone who wants to can collaborate on an online project."
+    },
+    {
+      "id": "u35-v04",
+      "term": "collaboration",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "'This is mass collaboration, collective intelligence, crowd intelligence or crowdsourcing, call it what you will; anyone who wants to can collaborate on an online project."
+    },
+    {
+      "id": "u35-v05",
+      "term": "collaborative site",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "We were having trouble finding gold in a particular place, so we made all the information we had accessible on a collaborative site on the internet."
+    },
+    {
+      "id": "u35-v06",
+      "term": "collective intelligence",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "'This is mass collaboration, collective intelligence, crowd intelligence or crowdsourcing, call it what you will; anyone who wants to can collaborate on an online project."
+    },
+    {
+      "id": "u35-v07",
+      "term": "combination",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Sorting, adding and combining ideas to 'make' new knowledge",
+      "context": "• c Combination: sorting, adding and combining ideas to 'make' new knowledge."
+    },
+    {
+      "id": "u35-v08",
+      "term": "company intranet",
+      "section": "B",
+      "inIndex": true,
+      "definition": "A website specifically for a company's employees",
+      "context": "One way of making knowledge available to everyone in a company is through a company or corporate intranet — a website specifically for a company's employees."
+    },
+    {
+      "id": "u35-v09",
+      "term": "corporate intranet",
+      "section": "B",
+      "inIndex": true,
+      "definition": "A website specifically for a company's employees",
+      "context": "One way of making knowledge available to everyone in a company is through a company or corporate intranet — a website specifically for a company's employees."
+    },
+    {
+      "id": "u35-v10",
+      "term": "crowd intelligence",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "'This is mass collaboration, collective intelligence, crowd intelligence or crowdsourcing, call it what you will; anyone who wants to can collaborate on an online project."
+    },
+    {
+      "id": "u35-v11",
+      "term": "externalization",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Developing concepts, often with analogies, that allow them to be communicated",
+      "context": "• b Externalization: developing concepts, often with analogies — when one idea is used to increase understanding of another — that allow them to be communicated."
+    },
+    {
+      "id": "u35-v12",
+      "term": "forum",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "There can be chat rooms and forums (see Unit 34) for discussion of ideas and the spreading of knowledge."
+    },
+    {
+      "id": "u35-v13",
+      "term": "hands-on experience",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• d Internalization: through learning by doing and hands-on experience, the knowledge becomes part of the individual's knowledge base — what they know — and thus becomes an asset — something valuable — for the organization."
+    },
+    {
+      "id": "u35-v14",
+      "term": "information overload",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The information has to be well-organized, otherwise there is a danger that people will be overwhelmed by information overload."
+    },
+    {
+      "id": "u35-v15",
+      "term": "intellectual capital",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Knowledge is a company's intellectual capital."
+    },
+    {
+      "id": "u35-v16",
+      "term": "internalization",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Through learning by doing and hands-on experience, the knowledge becomes part of the individual's knowledge base",
+      "context": "• d Internalization: through learning by doing and hands-on experience, the knowledge becomes part of the individual's knowledge base — what they know — and thus becomes an asset — something valuable — for the organization."
+    },
+    {
+      "id": "u35-v17",
+      "term": "knowledge base",
+      "section": "A",
+      "inIndex": true,
+      "definition": "What they know",
+      "context": "• d Internalization: through learning by doing and hands-on experience, the knowledge becomes part of the individual's knowledge base — what they know — and thus becomes an asset — something valuable — for the organization."
+    },
+    {
+      "id": "u35-v18",
+      "term": "knowledge creation",
+      "section": "A",
+      "inIndex": true,
+      "definition": "The way that knowledge in a company is built up",
+      "context": "Ikujiro Nonaka and Hirotaka Takeuchi suggest a model of knowledge creation — the way that knowledge in a company is built up."
+    },
+    {
+      "id": "u35-v19",
+      "term": "learn by doing",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "• d Internalization: through learning by doing and hands-on experience, the knowledge becomes part of the individual's knowledge base — what they know — and thus becomes an asset — something valuable — for the organization."
+    },
+    {
+      "id": "u35-v20",
+      "term": "learning organization",
+      "section": "A",
+      "inIndex": true,
+      "definition": "One that is able to produce innovation — new ideas and products",
+      "context": "These steps are to be found in a learning organization, one that is able to produce innovation — new ideas and products (see Unit 20)."
+    },
+    {
+      "id": "u35-v21",
+      "term": "mass collaboration",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "'This is mass collaboration, collective intelligence, crowd intelligence or crowdsourcing, call it what you will; anyone who wants to can collaborate on an online project."
+    },
+    {
+      "id": "u35-v22",
+      "term": "metadata",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Information about where the content is to be found",
+      "context": "There has to be metadata — information about where the content is to be found."
+    },
+    {
+      "id": "u35-v23",
+      "term": "network",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "We gave prize money for successful suggestions about where to find gold, but there are cases, such as the online encyclopaedia Wikipedia, where networks of people do this for enjoyment, recognition by others, or opportunities to socialize with others."
+    },
+    {
+      "id": "u35-v24",
+      "term": "proprietary",
+      "section": "C",
+      "inIndex": true,
+      "definition": "We owned it and didn't share it",
+      "context": "Until then, a lot of this information had been proprietary — we owned it and didn't share it."
+    },
+    {
+      "id": "u35-v25",
+      "term": "prosumer",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Contributors to the \"products\" that result",
+      "context": "They may be referred to as prosumers — contributors to the \"products\" that result.'"
+    },
+    {
+      "id": "u35-v26",
+      "term": "socialization",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Spreading tacit — unspoken — knowledge by sharing experience in working on something",
+      "context": "• a Socialization: spreading tacit — unspoken — knowledge by sharing experience in working on something."
+    },
+    {
+      "id": "u35-v27",
+      "term": "tacit",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Unspoken",
+      "context": "• a Socialization: spreading tacit — unspoken — knowledge by sharing experience in working on something."
+    },
+    {
+      "id": "u35-v28",
+      "term": "tap into",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Employees can tap into a vast amount of information."
+    },
+    {
+      "id": "u35-v29",
+      "term": "the SECI model",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "To understand and manage it effectively, they suggest the SECI model."
+    },
+    {
+      "id": "u35-v30",
+      "term": "innovation",
+      "section": "A",
+      "inIndex": false,
+      "definition": "New ideas and products",
+      "context": "These steps are to be found in a learning organization, one that is able to produce innovation — new ideas and products (see Unit 20)."
+    },
+    {
+      "id": "u35-v32",
+      "term": "learning by doing",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• d Internalization: through learning by doing and hands-on experience, the knowledge becomes part of the individual's knowledge base — what they know — and thus becomes an asset — something valuable — for the organization."
+    },
+    {
+      "id": "u35-v35",
+      "term": "asset",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Something valuable",
+      "context": "• d Internalization: through learning by doing and hands-on experience, the knowledge becomes part of the individual's knowledge base — what they know — and thus becomes an asset — something valuable — for the organization."
+    },
+    {
+      "id": "u35-v37",
+      "term": "chat rooms",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "There can be chat rooms and forums (see Unit 34) for discussion of ideas and the spreading of knowledge."
+    },
+    {
+      "id": "u35-v38",
+      "term": "forums",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "There can be chat rooms and forums (see Unit 34) for discussion of ideas and the spreading of knowledge."
+    },
+    {
+      "id": "u35-v39",
+      "term": "content",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "There has to be metadata — information about where the content is to be found."
+    },
+    {
+      "id": "u35-v41",
+      "term": "networks",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "We gave prize money for successful suggestions about where to find gold, but there are cases, such as the online encyclopaedia Wikipedia, where networks of people do this for enjoyment, recognition by others, or opportunities to socialize with others."
+    },
+    {
+      "id": "u35-v42",
+      "term": "prosumers",
+      "section": "C",
+      "inIndex": false,
+      "definition": "Contributors to the \"products\" that result",
+      "context": "They may be referred to as prosumers — contributors to the \"products\" that result.'"
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "35.1",
+      "instruction": "Match the expressions (1-4) with the stages (a-d) in A opposite.",
+      "lines": [
+        "1 A manager compared the flow of components through the production process in terms of a river.",
+        "2 A production worker showed a new employee how to do a particular part of the production process.",
+        "3 An employee found some useful data on the internet and combined it with data from within the company in order to solve a problem.",
+        "4 Employees worked together to apply new knowledge on production techniques to their own production line."
+      ],
+      "answerKey": [
+        "1 b 2 d 3 c 4 a"
+      ]
+    },
+    {
+      "exerciseRef": "35.2",
+      "instruction": "Match the two parts of the sentences containing expressions from A and B opposite.",
+      "lines": [
+        "Stems:",
+        "1 I feel that this experience really helped build my knowledge",
+        "2 Alavi and Tiwana* define knowledge",
+        "3 People and intellectual",
+        "4 A-Space will operate like a corporate",
+        "5 People who feel overwhelmed by information",
+        "6 The County Intelligence Initiative taps",
+        "Options:",
+        "a capital are the key assets of a modern organization.",
+        "b intranet, where companies post important information for employees.",
+        "c into the expertise of local people and allows local and county governments to share data.",
+        "d creation as the 'development of \"new\" organizational know-how and capability.'",
+        "e base for the engineering task ahead of me.",
+        "f overload will believe the research showing that worldwide information production is increasing at an average rate of 30 per cent each year."
+      ],
+      "answerKey": [
+        "1 e 2 d 3 a 4 b 5 f 6 c"
+      ]
+    },
+    {
+      "exerciseRef": "35.3",
+      "instruction": "Look at C opposite. Read the article and answer the questions.",
+      "lines": [
+        "The World Community Grid (WCG) is a virtual supercomputer, created by millions of home computers worldwide. It is tackling problems from childhood brain cancer to AIDS, water purification to more efficient solar power. Now, the grid is helping to find a cure for Ebola.",
+        "And anyone can take part by signing up and creating an account for their PC or mobile phone, choosing projects and downloading the relevant software.",
+        "Stanley Litow, president of the IBM International Foundation, was part of the team who came up with the WCG concept 10 years ago. \"When it was launched at IBM, it was very new technology. Even now, when people donate power on their computer, they're surprised it's possible. The technology only works if there are massive numbers of people involved. There are now more than three million devices involved, and 700,000 people donating processing power.\"",
+        "Whenever a computer is dormant, it will start running research. This means that scientists searching for cures, who are faced with millions of compounds — one of which may be the key to disabling a disease — can accelerate their research. It would take years to examine each compound in a laboratory. Computer modelling accelerates this process by identifying the most likely compounds for lab testing. This either requires access to a supercomputer — which can cost a million pounds, a sum that's inconceivable to underfunded research teams — or they can partner with the World Community Grid virtual supercomputer.",
+        "1 In which general areas does WCG undertake research?",
+        "2 What form does crowdsourcing take?",
+        "3 What must they do to contribute to the project?",
+        "4 How might people collaborating in the project become prosumers in relation to solar technology?"
+      ],
+      "answerKey": [
+        "1 cancer, AIDS, water purification, solar power",
+        "2 People donate processing time on their computers to perform very complex calculations.",
+        "3 Sign up and create an account for their PC or mobile phone, choose projects and download the relevant software.",
+        "4 They contribute computing power to help develop more efficient solar power, which they may later use themselves as consumers."
+      ]
+    }
+  ],
+  "overToYou": [],
+  "overToYouSampleAnswer": [],
+  "curatedExercises": [
+    {
+      "exerciseRef": "35.1",
+      "instruction": "Match the examples (1-4) with the stages (a-d) in A opposite.",
+      "sharedChoices": [
+        { "label": "a — Socialization", "value": "a" },
+        { "label": "b — Externalization", "value": "b" },
+        { "label": "c — Combination", "value": "c" },
+        { "label": "d — Internalization", "value": "d" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "A manager compared the flow of components through the production process in terms of a river.",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — Externalization"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "A production worker showed a new employee how to do a particular part of the production process.",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — Internalization"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "An employee found some useful data on the internet and combined it with data from within the company in order to solve a problem.",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — Combination"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Employees worked together to apply new knowledge on production techniques to their own production line.",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — Socialization"
+        }
+      ]
+    },
+    {
+      "exerciseRef": "35.2",
+      "instruction": "Match the two parts of the sentences containing expressions from A and B opposite.",
+      "sharedChoices": [
+        { "label": "a — capital are the key assets of a modern organization.", "value": "a" },
+        { "label": "b — intranet, where companies post important information for employees.", "value": "b" },
+        { "label": "c — into the expertise of local people and allows local and county governments to share data.", "value": "c" },
+        { "label": "d — creation as the 'development of \"new\" organizational know-how and capability.'", "value": "d" },
+        { "label": "e — base for the engineering task ahead of me.", "value": "e" },
+        { "label": "f — overload will believe the research showing that worldwide information production is increasing at an average rate of 30 per cent each year.", "value": "f" }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "I feel that this experience really helped build my knowledge...",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — base for the engineering task ahead of me."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Alavi and Tiwana* define knowledge...",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — creation as the 'development of \"new\" organizational know-how and capability.'"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "People and intellectual...",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — capital are the key assets of a modern organization."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "A-Space will operate like a corporate...",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — intranet, where companies post important information for employees."
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "People who feel overwhelmed by information...",
+          "kind": "choice",
+          "correctChoice": "f",
+          "displayAnswer": "f — overload will believe the research showing that worldwide information production is increasing at an average rate of 30 per cent each year."
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "The County Intelligence Initiative taps...",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — into the expertise of local people and allows local and county governments to share data."
+        }
+      ]
+    },
+    {
+      "exerciseRef": "35.3",
+      "instruction": "Look at C opposite. Read the article and answer the questions.",
+      "contextPassage": "The World Community Grid (WCG) is a virtual supercomputer, created by millions of home computers worldwide. It is tackling problems from childhood brain cancer to AIDS, water purification to more efficient solar power. Now, the grid is helping to find a cure for Ebola.\n\nAnd anyone can take part by signing up and creating an account for their PC or mobile phone, choosing projects and downloading the relevant software.\n\nStanley Litow, president of the IBM International Foundation, was part of the team who came up with the WCG concept 10 years ago. \"When it was launched at IBM, it was very new technology. Even now, when people donate power on their computer, they're surprised it's possible. The technology only works if there are massive numbers of people involved. There are now more than three million devices involved, and 700,000 people donating processing power.\"\n\nWhenever a computer is dormant, it will start running research. This means that scientists searching for cures, who are faced with millions of compounds — one of which may be the key to disabling a disease — can accelerate their research. It would take years to examine each compound in a laboratory. Computer modelling accelerates this process by identifying the most likely compounds for lab testing. This either requires access to a supercomputer — which can cost a million pounds, a sum that's inconceivable to underfunded research teams — or they can partner with the World Community Grid virtual supercomputer.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "In which general areas does WCG undertake research?",
+          "kind": "self_check",
+          "displayAnswer": "Childhood brain cancer, AIDS, water purification, more efficient solar power, and finding a cure for Ebola."
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "What form does crowdsourcing take?",
+          "kind": "self_check",
+          "displayAnswer": "People donate spare processing power/time on their computers or mobile phones to perform very complex calculations when their devices are dormant."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "What must they do to contribute to the project?",
+          "kind": "self_check",
+          "displayAnswer": "Sign up and create an account for their PC or mobile phone, choose projects, and download the relevant software."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "How might people collaborating in the project become prosumers in relation to solar technology?",
+          "kind": "self_check",
+          "displayAnswer": "By contributing their computing power to research on more efficient solar power, they help produce a technology that they may later consume/use themselves."
+        }
+      ]
+    }
+  ]
+}

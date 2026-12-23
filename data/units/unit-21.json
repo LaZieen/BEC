@@ -1,0 +1,551 @@
+{
+  "unit": 21,
+  "category": "Competitive Strategy",
+  "title": "Preparing for the future",
+  "bookTheoryPage": 50,
+  "bookExercisePage": 51,
+  "pdfPages": [
+    51,
+    52
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Scenario planning",
+      "paragraphs": [
+        "Manuel Ricardo works on long-term strategy in a large oil company:",
+        "'My job is to contribute to long-term plans for our future activities. We have to anticipate — judge and estimate — what competitors' behaviour and activities will be. We also have to look at trends in the general social and economic environment, and be ready to respond to changes in society and changes in the economy as a whole. This is called scenario planning. In our organization, we imagine ways in which the energy industry might change and evolve — how the industry might develop — and what the place of oil will be in relation to alternative fuels in 20, 50 or 100 years from now.'"
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Futurology",
+      "paragraphs": [
+        "'I'm a kind of futurologist or futurist. Of course, futurology is not an exact science, but there are ways of forecasting or predicting the future in a structured manner. There is the Delphi method, where a panel of experts make forecasts about a subject independently, and the forecasts are circulated to the other members of the group. Each member then comments on the others' observations. The process is iterative — repeated several times. Opinions converge — become more similar — and experts reach a consensus — an agreement about what is likely to happen. The method can be used to make predictions in a number of different applications — uses.",
+        "'The technique is based on the idea that a structured group will produce more accurate results than an unstructured one or from individuals working on their own. It can be adapted for use in face-to-face meetings, and is then called mini-Delphi or Estimate-Talk-Estimate (ETE).'"
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Risk management",
+      "paragraphs": [
+        "'A related area is risk management. Operating in politically unstable countries is one of the most extreme examples of where we have to manage risk. The dangers there may include nationalization of assets by the government.",
+        "'Elsewhere, we may be accused of working with governments that people do not approve of. We have to think about the impact of this in terms of our reputation for social responsibility (see Unit 49).",
+        "'There is the danger of oil spills from ships transporting our oil, with the resulting pollution and associated costs of fines, cleaning up, etc. In addition, there is the much greater long-term cost of the negative effect this has on our image — the way the company is perceived. A badly handled oil spill is a public relations disaster.",
+        "'These are some of the potential crises we face. We try to have contingency plans or crisis management plans for all the risks we can think of.",
+        "'If our computer systems are damaged, for example in a fire, we have business continuity plans, involving back-up machines on another site so that we can carry on working normally.'",
+        "Note: singular: crisis; plural: crises."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u21-v01",
+      "term": "applications",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "The method can be used to make predictions in a number of different applications — uses."
+    },
+    {
+      "id": "u21-v02",
+      "term": "business continuity plan",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u21-v03",
+      "term": "Delphi method",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u21-v04",
+      "term": "establish a",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u21-v05",
+      "term": "forecast",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u21-v06",
+      "term": "futurist",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "'I'm a kind of futurologist or futurist."
+    },
+    {
+      "id": "u21-v07",
+      "term": "futurologist",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "'I'm a kind of futurologist or futurist."
+    },
+    {
+      "id": "u21-v08",
+      "term": "futurology",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Not an exact science, but there are ways of forecasting or predicting the future in a structured manner",
+      "context": "Of course, futurology is not an exact science, but there are ways of forecasting or predicting the future in a structured manner."
+    },
+    {
+      "id": "u21-v09",
+      "term": "image",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The way the company is perceived",
+      "context": "In addition, there is the much greater long-term cost of the negative effect this has on our image — the way the company is perceived."
+    },
+    {
+      "id": "u21-v10",
+      "term": "impact on society",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u21-v11",
+      "term": "iterative",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Repeated several times",
+      "context": "The process is iterative — repeated several times."
+    },
+    {
+      "id": "u21-v12",
+      "term": "make forecasts",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "There is the Delphi method, where a panel of experts make forecasts about a subject independently, and the forecasts are circulated to the other members of the group."
+    },
+    {
+      "id": "u21-v13",
+      "term": "meet expectations",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u21-v14",
+      "term": "mini-Delphi",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "It can be adapted for use in face-to-face meetings, and is then called mini-Delphi or Estimate-Talk-Estimate (ETE).'"
+    },
+    {
+      "id": "u21-v15",
+      "term": "nationalization of assets",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "The dangers there may include nationalization of assets by the government."
+    },
+    {
+      "id": "u21-v16",
+      "term": "panel of experts",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "There is the Delphi method, where a panel of experts make forecasts about a subject independently, and the forecasts are circulated to the other members of the group."
+    },
+    {
+      "id": "u21-v17",
+      "term": "policy & strategy",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u21-v18",
+      "term": "predict",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u21-v19",
+      "term": "prediction",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u21-v20",
+      "term": "public relations disaster",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "A badly handled oil spill is a public relations disaster."
+    },
+    {
+      "id": "u21-v21",
+      "term": "reach a consensus",
+      "section": "B",
+      "inIndex": true,
+      "definition": "An agreement about what is likely to happen",
+      "context": "Opinions converge — become more similar — and experts reach a consensus — an agreement about what is likely to happen."
+    },
+    {
+      "id": "u21-v22",
+      "term": "respond to changes",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "We also have to look at trends in the general social and economic environment, and be ready to respond to changes in society and changes in the economy as a whole."
+    },
+    {
+      "id": "u21-v23",
+      "term": "risk management",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "'A related area is risk management."
+    },
+    {
+      "id": "u21-v24",
+      "term": "scenario planning",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is called scenario planning."
+    },
+    {
+      "id": "u21-v25",
+      "term": "social and economic environment",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "We also have to look at trends in the general social and economic environment, and be ready to respond to changes in society and changes in the economy as a whole."
+    },
+    {
+      "id": "u21-v26",
+      "term": "social responsibility",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "We have to think about the impact of this in terms of our reputation for social responsibility (see Unit 49)."
+    },
+    {
+      "id": "u21-v27",
+      "term": "structured group",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u21-v28",
+      "term": "anticipate",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Judge and estimate",
+      "context": "We have to anticipate — judge and estimate — what competitors' behaviour and activities will be."
+    },
+    {
+      "id": "u21-v29",
+      "term": "evolve",
+      "section": "A",
+      "inIndex": false,
+      "definition": "How the industry might develop",
+      "context": "In our organization, we imagine ways in which the energy industry might change and evolve — how the industry might develop — and what the place of oil will be in relation to alternative fuels in 20, 50 or 100 years from now.'"
+    },
+    {
+      "id": "u21-v30",
+      "term": "futurologist or futurist",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "'I'm a kind of futurologist or futurist."
+    },
+    {
+      "id": "u21-v31",
+      "term": "forecasting or predicting",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Of course, futurology is not an exact science, but there are ways of forecasting or predicting the future in a structured manner."
+    },
+    {
+      "id": "u21-v32",
+      "term": "Delphi method",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "There is the Delphi method, where a panel of experts make forecasts about a subject independently, and the forecasts are circulated to the other members of the group."
+    },
+    {
+      "id": "u21-v34",
+      "term": "converge",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Become more similar",
+      "context": "Opinions converge — become more similar — and experts reach a consensus — an agreement about what is likely to happen."
+    },
+    {
+      "id": "u21-v35",
+      "term": "predictions",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "The method can be used to make predictions in a number of different applications — uses."
+    },
+    {
+      "id": "u21-v36",
+      "term": "nationalization",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "The dangers there may include nationalization of assets by the government."
+    },
+    {
+      "id": "u21-v38",
+      "term": "crises",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "'These are some of the potential crises we face."
+    },
+    {
+      "id": "u21-v39",
+      "term": "contingency plans",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "We try to have contingency plans or crisis management plans for all the risks we can think of."
+    },
+    {
+      "id": "u21-v41",
+      "term": "business continuity plans",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "'If our computer systems are damaged, for example in a fire, we have business continuity plans, involving back-up machines on another site so that we can carry on working normally.'"
+    },
+    {
+      "id": "u21-v42",
+      "term": "crisis",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "We try to have contingency plans or crisis management plans for all the risks we can think of."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "21.1",
+      "instruction": "Manuel Ricardo is talking about the oil industry. Match the underlined words relating to the expressions in A and B opposite that he is referring to.",
+      "lines": [
+        "1 'In studying the trends in the wider picture, we may find that there is increasing consumer demand for alternative fuels such as wind energy, and we have to take account of this change in consumer expectations.'",
+        "2 'Of course, people in my profession take into account all the factors we can in making our forecasts, but what we do is an inexact science.'",
+        "3 'One of the problems with this approach is that the members will come up with the same ideas as the other participants. There is always a danger when you have a view that everyone shares that you exclude other possibilities.'",
+        "4 'When you make these, you can't avoid looking to the past.'",
+        "5 'Of course, it is an inexact science — the only thing you can say for sure is that the future will be like the past, but different.'",
+        "6 'In this area, some of our competitors are talking about scenarios over periods up to 300 years!'",
+        "7 'This process of finding ideas and submitting them to others who then challenge them and send them back with comments can be very useful.' (3 expressions)",
+        "8 'It's very difficult to predict how industries will change and develop, and even more difficult to predict new industries that might emerge.'"
+      ],
+      "answerKey": [
+        "1 (social and economic) environment",
+        "2 futurologists/futurists",
+        "3 the Delphi method, panel, a consensus",
+        "4 forecasts",
+        "5 futurology",
+        "6 scenario planning",
+        "7 mini-Delphi / Estimate-Talk-Estimate / ETE",
+        "8 evolve"
+      ]
+    },
+    {
+      "exerciseRef": "21.2",
+      "instruction": "Look at C opposite. Match the shareholder questions (1-5) with the chief executive's answers (a-e).",
+      "lines": [
+        "1 'Would you be prepared if the company's executives were kidnapped when working abroad?'",
+        "2 'Do you approve of the government's initiative on preventing children under 16 from smoking?'",
+        "3 'What are you doing to protect the company's image in health issues generally?'",
+        "4 'Is there a risk of nationalization of the company's assets by foreign governments?'",
+        "5 'Are you sure that you have done everything to prevent damage to the company's reputation in extreme or unusual situations?'",
+        "Options:",
+        "a 'Yes, we are fully aware of our social responsibility in this area.'",
+        "b 'Protecting the image of any tobacco company is difficult, but we support, for example, the European Union's plans for stricter health warnings on cigarette packets. We know our image will suffer if we don't.'",
+        "c 'Yes, we have the best public relations firm in the business who know exactly what to do to prevent public relations disasters.'",
+        "d 'No, the trend now is for governments to sell state-owned assets in the tobacco industry, rather than buy them!'",
+        "e 'Yes, we have contingency plans to deal with that. A special crisis management team will meet to deal with the situation.'"
+      ],
+      "answerKey": [
+        "1 e 2 a 3 b 4 d 5 c"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "21.1",
+      "instruction": "Manuel Ricardo is talking about the oil industry. Replace the highlighted words with the corresponding expressions from A and B opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "'In studying the trends in **the wider picture**, we may find that there is increasing consumer demand for alternative fuels such as wind energy, and we have to take account of this change in consumer expectations.'",
+          "kind": "word_bank",
+          "slots": ["social and economic environment"],
+          "displayAnswer": "(social and economic) environment",
+          "acceptedAnswers": ["social and economic environment", "environment"]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "'Of course, **people in my profession** take into account all the factors we can in making our forecasts, but what we do is an inexact science.'",
+          "kind": "word_bank",
+          "slots": ["futurologists"],
+          "displayAnswer": "futurologists / futurists",
+          "acceptedAnswers": ["futurologists", "futurists"]
+        },
+        {
+          "numberLabel": "3a",
+          "prompt": "'One of the problems with **this approach** is that the members will come up with the same ideas as the other participants.'",
+          "kind": "word_bank",
+          "slots": ["the Delphi method"],
+          "acceptedAnswers": ["the Delphi method", "Delphi method"]
+        },
+        {
+          "numberLabel": "3b",
+          "prompt": "'...the members will come up with the same ideas as **the other participants**.'",
+          "kind": "word_bank",
+          "slots": ["panel"],
+          "displayAnswer": "panel (of experts)",
+          "acceptedAnswers": ["panel", "panel of experts"]
+        },
+        {
+          "numberLabel": "3c",
+          "prompt": "'There is always a danger when you have **a view that everyone shares** that you exclude other possibilities.'",
+          "kind": "word_bank",
+          "slots": ["a consensus"],
+          "acceptedAnswers": ["a consensus", "consensus"]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "'When you make **these**, you can't avoid looking to the past.'",
+          "kind": "word_bank",
+          "slots": ["forecasts"]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "'Of course, **it** is an inexact science — the only thing you can say for sure is that the future will be like the past, but different.'",
+          "kind": "word_bank",
+          "slots": ["futurology"]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "'In **this area**, some of our competitors are talking about scenarios over periods up to 300 years!'",
+          "kind": "word_bank",
+          "slots": ["scenario planning"]
+        },
+        {
+          "numberLabel": "7",
+          "prompt": "'**This process of finding ideas and submitting them to others who then challenge them and send them back with comments** can be very useful.' (3 possible expressions)",
+          "kind": "word_bank",
+          "slots": ["mini-Delphi"],
+          "displayAnswer": "mini-Delphi / Estimate-Talk-Estimate / ETE",
+          "acceptedAnswers": ["mini-Delphi", "Estimate-Talk-Estimate", "ETE"]
+        },
+        {
+          "numberLabel": "8",
+          "prompt": "'It's very difficult to predict how industries will **change and develop**, and even more difficult to predict new industries that might emerge.'",
+          "kind": "word_bank",
+          "slots": ["evolve"]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "21.2",
+      "instruction": "Look at C opposite. Match the shareholder questions (1-5) with the chief executive's answers (a-e).",
+      "sharedChoices": [
+        {
+          "label": "a — 'Yes, we are fully aware of our social responsibility in this area.'",
+          "value": "a"
+        },
+        {
+          "label": "b — 'Protecting the image of any tobacco company is difficult, but we support, for example, the European Union's plans for stricter health warnings on cigarette packets. We know our image will suffer if we don't.'",
+          "value": "b"
+        },
+        {
+          "label": "c — 'Yes, we have the best public relations firm in the business who know exactly what to do to prevent public relations disasters.'",
+          "value": "c"
+        },
+        {
+          "label": "d — 'No, the trend now is for governments to sell state-owned assets in the tobacco industry, rather than buy them!'",
+          "value": "d"
+        },
+        {
+          "label": "e — 'Yes, we have contingency plans to deal with that. A special crisis management team will meet to deal with the situation.'",
+          "value": "e"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "'Would you be prepared if the company's executives were kidnapped when working abroad?'",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — 'Yes, we have contingency plans to deal with that. A special crisis management team will meet to deal with the situation.'"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "'Do you approve of the government's initiative on preventing children under 16 from smoking?'",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — 'Yes, we are fully aware of our social responsibility in this area.'"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "'What are you doing to protect the company's image in health issues generally?'",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — 'Protecting the image of any tobacco company is difficult, but we support, for example, the European Union's plans for stricter health warnings on cigarette packets. We know our image will suffer if we don't.'"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "'Is there a risk of nationalization of the company's assets by foreign governments?'",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — 'No, the trend now is for governments to sell state-owned assets in the tobacco industry, rather than buy them!'"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "'Are you sure that you have done everything to prevent damage to the company's reputation in extreme or unusual situations?'",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — 'Yes, we have the best public relations firm in the business who know exactly what to do to prevent public relations disasters.'"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "What is the biggest risk for your organization or one you would like to work for?",
+    "How has your organization handled risks in the past? What lessons has it learnt?"
+  ],
+  "overToYouSampleAnswer": [
+    "I work for a tour operator and the biggest risk is that, through no fault of our own, we go bankrupt. This can leave thousands of customers abroad and unable to get home. This would be very unfortunate, for our customers and for us, so we do everything we can to avoid bankruptcy!",
+    "We almost went bankrupt once a few years ago when we had financial controls that were less strict than today's, but we learnt our lesson and now the business is run much better, with close attention to costs and financial results."
+  ]
+}

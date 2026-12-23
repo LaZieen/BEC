@@ -1,0 +1,667 @@
+{
+  "unit": 17,
+  "category": "Competitive Strategy",
+  "title": "Competition",
+  "bookTheoryPage": 42,
+  "bookExercisePage": 43,
+  "pdfPages": [
+    43,
+    44
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Competition",
+      "paragraphs": [
+        "Very strong competition in an industry can also be described as:",
+        "• cut-throat",
+        "• ferocious",
+        "• intense",
+        "• fierce",
+        "• stiff",
+        "Actions that increase competition are said to encourage, intensify or sharpen it. Actions that limit competition are said to harm, inhibit or stifle it.",
+        "The main competitors in a particular industry are its key players (see Unit 19). Smaller competitors may be referred to as minor players.",
+        "Situations where there is only one supplier and no competition are monopolies."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "'Competing' and 'competitive'",
+      "paragraphs": [
+        "Competing and competitive are adjectives related to 'competition'. Two companies may produce competing products — products that compete with each other. A competitive product is one that has real and specific benefits in relation to others of the same type.",
+        "Here are some frequent combinations with 'competing':",
+        "• competing bids — price offers for a company in a takeover",
+        "• competing offerings — products from different companies",
+        "• competing suppliers — companies offering similar products or services",
+        "• competing technologies — technical ways of doing something",
+        "Here are some frequent combinations with 'competitive':",
+        "• competitive position — where a company is in relation to its competitors in terms of size, growth, etc.",
+        "• competitive pressure — the force that one competitor can bring to bear in relation to another",
+        "• competitive price — one that is similar to or lower than those for similar products",
+        "• competitive threat — something that one competitor may do to weaken another's position",
+        "• competitive advantage — superior products, performance, etc. that a competitor can offer in relation to others and which give it a lead over its rivals",
+        "• competitive edge — superior products, performance, etc. that a competitor can offer in relation to others and which give it a lead over its rivals",
+        "• competitive strategy — a plan or plans for success in relation to competitors, and the study of this in business schools"
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u17-v01",
+      "term": "competing",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Competing and competitive are adjectives related to 'competition'."
+    },
+    {
+      "id": "u17-v02",
+      "term": "competing bids",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Price offers for a company in a takeover",
+      "context": "• competing bids — price offers for a company in a takeover"
+    },
+    {
+      "id": "u17-v03",
+      "term": "competing offerings",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Products from different companies",
+      "context": "• competing offerings — products from different companies"
+    },
+    {
+      "id": "u17-v04",
+      "term": "competing products",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Products that compete with each other",
+      "context": "Two companies may produce competing products — products that compete with each other."
+    },
+    {
+      "id": "u17-v05",
+      "term": "competing suppliers",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Companies offering similar products or services",
+      "context": "• competing suppliers — companies offering similar products or services"
+    },
+    {
+      "id": "u17-v06",
+      "term": "competing technologies",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Technical ways of doing something",
+      "context": "• competing technologies — technical ways of doing something"
+    },
+    {
+      "id": "u17-v07",
+      "term": "competitive",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Adjective related to 'competition'",
+      "context": "Competing and competitive are adjectives related to 'competition'."
+    },
+    {
+      "id": "u17-v08",
+      "term": "competitive advantage",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Superior products, performance, etc. that a competitor can offer in relation to others and which give it a lead over its rivals",
+      "context": "• competitive advantage — superior products, performance, etc. that a competitor can offer in relation to others and which give it a lead over its rivals"
+    },
+    {
+      "id": "u17-v09",
+      "term": "competitive edge",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Superior products, performance, etc. that a competitor can offer in relation to others and which give it a lead over its rivals",
+      "context": "• competitive edge — superior products, performance, etc. that a competitor can offer in relation to others and which give it a lead over its rivals"
+    },
+    {
+      "id": "u17-v10",
+      "term": "competitive position",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Where a company is in relation to its competitors in terms of size, growth, etc.",
+      "context": "• competitive position — where a company is in relation to its competitors in terms of size, growth, etc."
+    },
+    {
+      "id": "u17-v11",
+      "term": "competitive pressure",
+      "section": "B",
+      "inIndex": true,
+      "definition": "The force that one competitor can bring to bear in relation to another",
+      "context": "• competitive pressure — the force that one competitor can bring to bear in relation to another"
+    },
+    {
+      "id": "u17-v12",
+      "term": "competitive price",
+      "section": "B",
+      "inIndex": true,
+      "definition": "One that is similar to or lower than those for similar products",
+      "context": "• competitive price — one that is similar to or lower than those for similar products"
+    },
+    {
+      "id": "u17-v13",
+      "term": "competitive product",
+      "section": "B",
+      "inIndex": true,
+      "definition": "One that has real and specific benefits in relation to others of the same type",
+      "context": "A competitive product is one that has real and specific benefits in relation to others of the same type."
+    },
+    {
+      "id": "u17-v14",
+      "term": "competitive strategy",
+      "section": "B",
+      "inIndex": true,
+      "definition": "A plan or plans for success in relation to competitors, and the study of this in business schools",
+      "context": "• competitive strategy — a plan or plans for success in relation to competitors, and the study of this in business schools"
+    },
+    {
+      "id": "u17-v15",
+      "term": "competitive threat",
+      "section": "B",
+      "inIndex": true,
+      "definition": "Something that one competitor may do to weaken another's position",
+      "context": "• competitive threat — something that one competitor may do to weaken another's position"
+    },
+    {
+      "id": "u17-v16",
+      "term": "competitor",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "• competitive pressure — the force that one competitor can bring to bear in relation to another"
+    },
+    {
+      "id": "u17-v17",
+      "term": "cut-throat competition",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u17-v18",
+      "term": "encourage competition",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u17-v19",
+      "term": "ferocious competition",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u17-v20",
+      "term": "harm competition",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u17-v21",
+      "term": "inhibit competition",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u17-v22",
+      "term": "intense competition",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u17-v23",
+      "term": "intensify",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Actions that increase competition are said to encourage, intensify or sharpen it."
+    },
+    {
+      "id": "u17-v24",
+      "term": "key player",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u17-v25",
+      "term": "minor player",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u17-v26",
+      "term": "monopoly",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u17-v27",
+      "term": "sharpen",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Actions that increase competition are said to encourage, intensify or sharpen it."
+    },
+    {
+      "id": "u17-v28",
+      "term": "stiff competition",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u17-v29",
+      "term": "stifle competition",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u17-v30",
+      "term": "competition",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Very strong competition in an industry can also be described as:"
+    },
+    {
+      "id": "u17-v32",
+      "term": "ferocious",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• ferocious"
+    },
+    {
+      "id": "u17-v34",
+      "term": "fierce",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• fierce"
+    },
+    {
+      "id": "u17-v35",
+      "term": "stiff",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "• stiff"
+    },
+    {
+      "id": "u17-v38",
+      "term": "stifle",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Actions that limit competition are said to harm, inhibit or stifle it."
+    },
+    {
+      "id": "u17-v39",
+      "term": "competitors",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "The main competitors in a particular industry are its key players (see Unit 19)."
+    },
+    {
+      "id": "u17-v40",
+      "term": "key players",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "The main competitors in a particular industry are its key players (see Unit 19)."
+    },
+    {
+      "id": "u17-v41",
+      "term": "minor players",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Smaller competitors may be referred to as minor players."
+    },
+    {
+      "id": "u17-v42",
+      "term": "monopolies",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Situations where there is only one supplier and no competition are monopolies."
+    },
+    {
+      "id": "u17-v43",
+      "term": "competitive product",
+      "section": "B",
+      "inIndex": false,
+      "definition": "One that has real and specific benefits in relation to others of the same type",
+      "context": "A competitive product is one that has real and specific benefits in relation to others of the same type."
+    },
+    {
+      "id": "u17-v44",
+      "term": "bids",
+      "section": "B",
+      "inIndex": false,
+      "definition": "price offers for a company in a takeover",
+      "context": "• competing bids — price offers for a company in a takeover"
+    },
+    {
+      "id": "u17-v45",
+      "term": "offerings",
+      "section": "B",
+      "inIndex": false,
+      "definition": "products from different companies",
+      "context": "• competing offerings — products from different companies"
+    },
+    {
+      "id": "u17-v47",
+      "term": "technologies",
+      "section": "B",
+      "inIndex": false,
+      "definition": "technical ways of doing something",
+      "context": "• competing technologies — technical ways of doing something"
+    },
+    {
+      "id": "u17-v48",
+      "term": "position",
+      "section": "B",
+      "inIndex": false,
+      "definition": "where a company is in relation to its competitors in terms of size, growth, etc.",
+      "context": "• competitive position — where a company is in relation to its competitors in terms of size, growth, etc."
+    },
+    {
+      "id": "u17-v49",
+      "term": "pressure",
+      "section": "B",
+      "inIndex": false,
+      "definition": "the force that one competitor can bring to bear in relation to another",
+      "context": "• competitive pressure — the force that one competitor can bring to bear in relation to another"
+    },
+    {
+      "id": "u17-v50",
+      "term": "price",
+      "section": "B",
+      "inIndex": false,
+      "definition": "one that is similar to or lower than those for similar products",
+      "context": "• competitive price — one that is similar to or lower than those for similar products"
+    },
+    {
+      "id": "u17-v51",
+      "term": "threat",
+      "section": "B",
+      "inIndex": false,
+      "definition": "something that one competitor may do to weaken another's position",
+      "context": "• competitive threat — something that one competitor may do to weaken another's position"
+    },
+    {
+      "id": "u17-v52",
+      "term": "advantage",
+      "section": "B",
+      "inIndex": false,
+      "definition": "superior products, performance, etc. that a competitor can offer in relation to others and which give it a lead over its rivals",
+      "context": "• competitive advantage — superior products, performance, etc. that a competitor can offer in relation to others and which give it a lead over its rivals"
+    },
+    {
+      "id": "u17-v53",
+      "term": "edge",
+      "section": "B",
+      "inIndex": false,
+      "definition": "superior products, performance, etc. that a competitor can offer in relation to others and which give it a lead over its rivals",
+      "context": "• competitive edge — superior products, performance, etc. that a competitor can offer in relation to others and which give it a lead over its rivals"
+    },
+    {
+      "id": "u17-v54",
+      "term": "strategy",
+      "section": "B",
+      "inIndex": false,
+      "definition": "a plan or plans for success in relation to competitors, and the study of this in business schools",
+      "context": "• competitive strategy — a plan or plans for success in relation to competitors, and the study of this in business schools"
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "17.1",
+      "instruction": "Complete the sentences with appropriate forms of the correct verb in brackets from A opposite.",
+      "lines": [
+        "1 In banking in the European Union, 25 separate national rules and all sorts of exceptions may result in _____ (encourage / stifle) competition rather than _____ (encourage / stifle) it.",
+        "2 Fast bullet trains have _____ (intensify / harm) competition in South Korea's domestic travel market.",
+        "3 The Federal Trade Competition rejected the idea that the combined companies would _____ (intensify / harm) competition, noting that the two parties weren't direct competitors.",
+        "4 International agreements regulating market access by airlines _____ (sharpen / inhibit) competition and are bad for customers.",
+        "5 Consumers should welcome new entrants to the credit market, not just because it widens their choice, but because it could lower the cost of credit by _____ (sharpen / inhibit) competition."
+      ],
+      "answerKey": [
+        "1 stifling, encouraging",
+        "2 intensified",
+        "3 harm",
+        "4 inhibit",
+        "5 sharpening"
+      ]
+    },
+    {
+      "exerciseRef": "17.2",
+      "instruction": "Look at B opposite. Match the two parts of these extracts containing expressions with 'competing'.",
+      "lines": [
+        "1 What is to stop supposedly competing",
+        "2 Commtouch can position itself in the middle of the competing",
+        "3 Diamond Fields Resources Inc was the target of competing",
+        "4 The software is 25 per cent cheaper than competing",
+        "Options:",
+        "a bids from mining giants Inco Ltd and Xstrata.",
+        "b suppliers from secretly agreeing to keep prices high?",
+        "c offerings, with prices ranging from $300 to $450.",
+        "d technologies by offering 'unified messaging solutions'."
+      ],
+      "answerKey": [
+        "1 b 2 d 3 a 4 c"
+      ]
+    },
+    {
+      "exerciseRef": "17.3",
+      "instruction": "Look at B opposite again. Complete the sentences with appropriate forms of words that can follow 'competitive'.",
+      "lines": [
+        "1 He was criticized for being too Eurocentric and failing to pay sufficient attention to the competitive _____ from south-east Asia.",
+        "2 The trick is to find businesses that can sustain their performances over the long term and have some competitive _____ (2 expressions) to keep them ahead of their rivals.",
+        "3 For the price-conscious consumer, alternative retail outlets can offer organic food at more competitive _____.",
+        "4 BankOne will enhance its competitive _____ and boost its financial growth through the transaction, which is expected to add to earnings immediately.",
+        "5 Mall stores are under the most competitive _____ that they've been under in their 40-year history, with new discounters and superstores increasingly moving in alongside traditional malls.",
+        "6 Decades of management theorizing around the world have produced mountains of books, many of which promise to deliver the secrets of success. But there is no consensus on competitive _____."
+      ],
+      "answerKey": [
+        "1 threat",
+        "2 advantage/edge",
+        "3 prices",
+        "4 position",
+        "5 pressure",
+        "6 strategy"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "17.1",
+      "instruction": "Complete the sentences with appropriate forms of the correct verb in brackets from A opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "In banking in the European Union, 25 separate national rules and all sorts of exceptions may result in _____ (encourage / stifle) competition rather than _____ (encourage / stifle) it.",
+          "kind": "word_bank",
+          "slots": [
+            "stifling",
+            "encouraging"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Fast bullet trains have _____ (intensify / harm) competition in South Korea's domestic travel market.",
+          "kind": "word_bank",
+          "slots": [
+            "intensified"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The Federal Trade Competition rejected the idea that the combined companies would _____ (intensify / harm) competition, noting that the two parties weren't direct competitors.",
+          "kind": "word_bank",
+          "slots": [
+            "harm"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "International agreements regulating market access by airlines _____ (sharpen / inhibit) competition and are bad for customers.",
+          "kind": "word_bank",
+          "slots": [
+            "inhibit"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Consumers should welcome new entrants to the credit market, not just because it widens their choice, but because it could lower the cost of credit by _____ (sharpen / inhibit) competition.",
+          "kind": "word_bank",
+          "slots": [
+            "sharpening"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "17.2",
+      "instruction": "Look at B opposite. Match the two parts of these extracts containing expressions with 'competing'.",
+      "sharedChoices": [
+        {
+          "label": "a — bids from mining giants Inco Ltd and Xstrata.",
+          "value": "a"
+        },
+        {
+          "label": "b — suppliers from secretly agreeing to keep prices high?",
+          "value": "b"
+        },
+        {
+          "label": "c — offerings, with prices ranging from $300 to $450.",
+          "value": "c"
+        },
+        {
+          "label": "d — technologies by offering 'unified messaging solutions'.",
+          "value": "d"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "What is to stop supposedly competing _____",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — suppliers from secretly agreeing to keep prices high?"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Commtouch can position itself in the middle of the competing _____",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — technologies by offering 'unified messaging solutions'."
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Diamond Fields Resources Inc was the target of competing _____",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — bids from mining giants Inco Ltd and Xstrata."
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The software is 25 per cent cheaper than competing _____",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — offerings, with prices ranging from $300 to $450."
+        }
+      ]
+    },
+    {
+      "exerciseRef": "17.3",
+      "instruction": "Look at B opposite again. Complete the sentences with appropriate forms of words that can follow 'competitive'.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "He was criticized for being too Eurocentric and failing to pay sufficient attention to the competitive _____ from south-east Asia.",
+          "kind": "word_bank",
+          "slots": [
+            "threat"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "The trick is to find businesses that can sustain their performances over the long term and have some competitive _____ (2 possible expressions) to keep them ahead of their rivals.",
+          "kind": "word_bank",
+          "slots": [
+            "advantage"
+          ],
+          "displayAnswer": "advantage / edge",
+          "acceptedAnswers": [
+            "advantage",
+            "edge"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "For the price-conscious consumer, alternative retail outlets can offer organic food at more competitive _____.",
+          "kind": "word_bank",
+          "slots": [
+            "prices"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "BankOne will enhance its competitive _____ and boost its financial growth through the transaction, which is expected to add to earnings immediately.",
+          "kind": "word_bank",
+          "slots": [
+            "position"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Mall stores are under the most competitive _____ that they've been under in their 40-year history, with new discounters and superstores increasingly moving in alongside traditional malls.",
+          "kind": "word_bank",
+          "slots": [
+            "pressure"
+          ]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Decades of management theorizing around the world have produced mountains of books, many of which promise to deliver the secrets of success. But there is no consensus on competitive _____.",
+          "kind": "word_bank",
+          "slots": [
+            "strategy"
+          ]
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "Think about your organization or one you would like to work for. Who are its fiercest competitors? Why are they a threat?"
+  ],
+  "overToYouSampleAnswer": [
+    "I work for Waterstones bookshops. Our fiercest competitor is the online retailer Amazon. We hope that customers will keep coming to our stores to browse and buy books, rather than ordering them online. But we also know that we have to make our stores..."
+  ]
+}

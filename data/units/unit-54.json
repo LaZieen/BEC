@@ -1,0 +1,562 @@
+{
+  "unit": 54,
+  "category": "Corporate Responsibility",
+  "title": "Ethical investment",
+  "bookTheoryPage": 116,
+  "bookExercisePage": 117,
+  "pdfPages": [
+    117,
+    118
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Activist shareholders",
+      "paragraphs": [
+        "The biggest shareholders in many companies are institutional investors such as investment funds — funds that group together the money of many different investors. There has been criticism that institutional investors are not active enough in the companies that they invest in — for example, when they do not vote at shareholders' meetings. And in the banking crisis of 2007-9, there was criticism that shareholders had not challenged the decisions being made by the banks' executives. Critics say that good corporate governance (see Unit 53) requires activist shareholders who take a more active role in the way that the companies that they invest in are run."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Controversial products",
+      "paragraphs": [
+        "George Unwin is a fund manager for an ethical investment fund: 'People and organizations who put their money into our fund want us to invest it in ethical ways. We want to avoid companies that have a bad record on social and environmental issues. We particularly want to avoid certain sectors: tobacco, arms manufacturers, nuclear power or uranium producers. So we put our clients' money into funds that do not invest in these activities.",
+        "'In selecting companies to invest in, we look closely at how they are managed. We are particularly interested in issues of corporate governance. We believe that well-managed companies are more profitable to invest in. As ever, transparency and accountability (see Unit 49) are key.'"
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Socially responsible investment",
+      "paragraphs": [
+        "There is more and more relevant information about ethically run companies that people can put their money into. In the UK, FTSE4Good is an index of ethically managed companies. In the US, there are the Dow Jones Sustainability indexes:",
+        "• DJSI World — containing the shares of 300 companies from 23 countries that lead their industries in terms of sustainability",
+        "• DJSI Stoxx — 180 companies from 14 European countries",
+        "Sustainability is the idea that businesses should be run not for short-term profit, but in a way that takes account of the long-term interests of society and the environment. (For more on this, see Units 51 and 59.)",
+        "DJSI defines corporate sustainability in these terms:",
+        "a Strategy: integrating long-term economic, environmental and social aspects in their business strategies while maintaining global competitiveness and brand reputation.",
+        "b Financial: meeting shareholders' demands for sound financial returns, long-term economic growth, open communication and transparent financial accounting.",
+        "c Customer and Product: fostering loyalty by investing in customer-relationship management, and product and service innovation that focuses on technologies and systems, which use financial, natural and social resources in an efficient, effective and economic manner over the long term.",
+        "d Governance and Stakeholder: setting the highest standards of corporate governance and stakeholder engagement, including corporate codes of conduct and public reporting.",
+        "e Human: managing human resources to maintain workforce capabilities and employee satisfaction through best-in-class organizational learning and knowledge-management practices and remuneration and benefit programs.",
+        "The FTSE4Good and DJSI indexes give the overall value of the share prices of the ethical firms, and we can compare the performance of individual firms against them. This is part of the movement towards socially responsible investment (SRI)."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u54-v01",
+      "term": "accountability",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "As ever, transparency and accountability (see Unit 49) are key."
+    },
+    {
+      "id": "u54-v02",
+      "term": "activist shareholders",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Critics say that good corporate governance (see Unit 53) requires activist shareholders who take a more active role in the way that the companies that they invest in are run."
+    },
+    {
+      "id": "u54-v03",
+      "term": "anticipate",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u54-v04",
+      "term": "corporate governance",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Critics say that good corporate governance (see Unit 53) requires activist shareholders who take a more active role in the way that the companies that they invest in are run."
+    },
+    {
+      "id": "u54-v05",
+      "term": "corporate sustainability",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "DJSI defines corporate sustainability in these terms:"
+    },
+    {
+      "id": "u54-v06",
+      "term": "customer and product",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Fostering loyalty by investing in customer-relationship management, and product and service innovation that focuses on technologies and systems, which use financial, natural and social resources in an efficient, effective and economic manner over the long term.",
+      "context": "c Customer and Product: fostering loyalty by investing in customer-relationship management, and product and service innovation that focuses on technologies and systems, which use financial, natural and social resources in an efficient, effective and economic manner over the long term."
+    },
+    {
+      "id": "u54-v07",
+      "term": "DJSI World",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Containing the shares of 300 companies from 23 countries that lead their industries in terms of sustainability",
+      "context": "• DJSI World — containing the shares of 300 companies from 23 countries that lead their industries in terms of sustainability"
+    },
+    {
+      "id": "u54-v08",
+      "term": "Dow Jones Sustainability indexes",
+      "section": "C",
+      "inIndex": true,
+      "definition": "US indexes comprising DJSI World (300 companies from 23 countries) and DJSI Stoxx (180 companies from 14 European countries)",
+      "context": "In the US, there are the Dow Jones Sustainability indexes:"
+    },
+    {
+      "id": "u54-v09",
+      "term": "ethical investment fund",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "George Unwin is a fund manager for an ethical investment fund: 'People and organizations who put their money into our fund want us to invest it in ethical ways."
+    },
+    {
+      "id": "u54-v10",
+      "term": "ethically managed company",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "In the UK, FTSE4Good is an index of ethically managed companies."
+    },
+    {
+      "id": "u54-v11",
+      "term": "FTSE4Good",
+      "section": "C",
+      "inIndex": true,
+      "definition": "An index of ethically managed companies",
+      "context": "In the UK, FTSE4Good is an index of ethically managed companies."
+    },
+    {
+      "id": "u54-v12",
+      "term": "good corporate governance",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Critics say that good corporate governance (see Unit 53) requires activist shareholders who take a more active role in the way that the companies that they invest in are run."
+    },
+    {
+      "id": "u54-v13",
+      "term": "governance and stakeholder",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Setting the highest standards of corporate governance and stakeholder engagement, including corporate codes of conduct and public reporting.",
+      "context": "d Governance and Stakeholder: setting the highest standards of corporate governance and stakeholder engagement, including corporate codes of conduct and public reporting."
+    },
+    {
+      "id": "u54-v14",
+      "term": "human",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Managing human resources to maintain workforce capabilities and employee satisfaction through best-in-class organizational learning and knowledge-management practices and remuneration and benefit programs.",
+      "context": "e Human: managing human resources to maintain workforce capabilities and employee satisfaction through best-in-class organizational learning and knowledge-management practices and remuneration and benefit programs."
+    },
+    {
+      "id": "u54-v15",
+      "term": "impact on society",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": ""
+    },
+    {
+      "id": "u54-v16",
+      "term": "index",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "In the UK, FTSE4Good is an index of ethically managed companies."
+    },
+    {
+      "id": "u54-v17",
+      "term": "institutional investor",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "The biggest shareholders in many companies are institutional investors such as investment funds — funds that group together the money of many different investors."
+    },
+    {
+      "id": "u54-v18",
+      "term": "investment fund",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Funds that group together the money of many different investors",
+      "context": "The biggest shareholders in many companies are institutional investors such as investment funds — funds that group together the money of many different investors."
+    },
+    {
+      "id": "u54-v19",
+      "term": "socially responsible investment (SRI)",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is part of the movement towards socially responsible investment (SRI)."
+    },
+    {
+      "id": "u54-v20",
+      "term": "SRI (socially responsible investment)",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is part of the movement towards socially responsible investment (SRI)."
+    },
+    {
+      "id": "u54-v21",
+      "term": "strategy",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Integrating long-term economic, environmental and social aspects in their business strategies while maintaining global competitiveness and brand reputation.",
+      "context": "a Strategy: integrating long-term economic, environmental and social aspects in their business strategies while maintaining global competitiveness and brand reputation."
+    },
+    {
+      "id": "u54-v22",
+      "term": "sustainability",
+      "section": "C",
+      "inIndex": true,
+      "definition": "The idea that businesses should be run not for short-term profit, but in a way that takes account of the long-term interests of society and the environment.",
+      "context": "Sustainability is the idea that businesses should be run not for short-term profit, but in a way that takes account of the long-term interests of society and the environment."
+    },
+    {
+      "id": "u54-v23",
+      "term": "transparency",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "As ever, transparency and accountability (see Unit 49) are key."
+    },
+    {
+      "id": "u54-v24",
+      "term": "institutional investors",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "The biggest shareholders in many companies are institutional investors such as investment funds — funds that group together the money of many different investors."
+    },
+    {
+      "id": "u54-v25",
+      "term": "investment funds",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Funds that group together the money of many different investors",
+      "context": "The biggest shareholders in many companies are institutional investors such as investment funds — funds that group together the money of many different investors."
+    },
+    {
+      "id": "u54-v26",
+      "term": "DJSI Stoxx",
+      "section": "C",
+      "inIndex": false,
+      "definition": "180 companies from 14 European countries",
+      "context": "• DJSI Stoxx — 180 companies from 14 European countries"
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "54.1",
+      "instruction": "Look at A and B opposite. What are these things examples of?",
+      "lines": [
+        "1 A company that gives full details of its directors' pay, benefits and pension arrangements, giving information in its annual report beyond what is required by law.",
+        "2 A fund that promises not to invest in companies that make weapons.",
+        "3 An oil company that says it will take full responsibility for the environmental consequences of its production activities.",
+        "4 Pension funds and insurance companies that invest on the stock market and elsewhere.",
+        "5 A company that has a board structure that follows best practice in this area.",
+        "6 People who own shares in a company and want to prevent the company operating in a country whose government they disapprove of."
+      ],
+      "answerKey": [
+        "1 transparency",
+        "2 ethical investment fund",
+        "3 accountability",
+        "4 institutional investors",
+        "5 good corporate governance",
+        "6 activist shareholders"
+      ]
+    },
+    {
+      "exerciseRef": "54.2",
+      "instruction": "Complete the table with words from B and C opposite.",
+      "lines": [
+        "Noun | Adjective | Adverb",
+        "ethics | _____ | ethically",
+        "_____ | transparent | transparently",
+        "_____ | accountable | —",
+        "environment | _____ | —",
+        "_____ | sustainable | sustainably"
+      ],
+      "answerKey": [
+        "Noun | Adjective | Adverb",
+        "ethics | ethical | ethically",
+        "transparency | transparent | transparently",
+        "accountability | accountable | —",
+        "environment | environmental | —",
+        "sustainability | sustainable | sustainably"
+      ]
+    },
+    {
+      "exerciseRef": "54.3",
+      "instruction": "Now complete the sentences with appropriate expressions from 54.2 above.",
+      "lines": [
+        "1 Does the chief financial officer provide real-time _____ information for internal decision-making and for governance purposes?",
+        "2 The present-day idea that the corporation is _____ to outside shareholders was unknown in the nineteenth century.",
+        "3 Asda has committed itself to supplying only _____ caught fish.",
+        "4 Sales managers may influence salespersons to behave more or less _____ towards clients.",
+        "5 Shell views openness and _____ as an essential part of the long-term energy solution for the global business environment.",
+        "6 Toyota mapped out the company's strategy for _____ growth in the 21st century. It included balancing the needs of people, society, the economy and the global environment."
+      ],
+      "answerKey": [
+        "1 transparent",
+        "2 accountable",
+        "3 sustainably",
+        "4 ethically",
+        "5 transparency",
+        "6 sustainable"
+      ]
+    },
+    {
+      "exerciseRef": "54.4",
+      "instruction": "Match what these executives say (1-5) with the points (a-e) in C opposite.",
+      "lines": [
+        "1 We have taken steps to evaluate the effectiveness of our employee training programme.",
+        "2 With the latest software, we can anticipate what our customers are going to require from us six months from now.",
+        "3 We really have to take account of the long-term environmental impact of our activities.",
+        "4 We follow all the latest recommendations on structuring our board of directors in the most responsible and effective way.",
+        "5 Our profits and growth exceed our competitors' performance."
+      ],
+      "answerKey": [
+        "1 e 2 c 3 a 4 d 5 b"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "54.1",
+      "instruction": "Look at A and B opposite. What are these things examples of?",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "A company that gives full details of its directors' pay, benefits and pension arrangements, giving information in its annual report beyond what is required by law. → _____",
+          "kind": "word_bank",
+          "slots": [
+            "transparency"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "A fund that promises not to invest in companies that make weapons. → _____",
+          "kind": "word_bank",
+          "slots": [
+            "ethical investment fund"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "An oil company that says it will take full responsibility for the environmental consequences of its production activities. → _____",
+          "kind": "word_bank",
+          "slots": [
+            "accountability"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Pension funds and insurance companies that invest on the stock market and elsewhere. → _____",
+          "kind": "word_bank",
+          "slots": [
+            "institutional investors"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "A company that has a board structure that follows best practice in this area. → _____",
+          "kind": "word_bank",
+          "slots": [
+            "good corporate governance"
+          ]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "People who own shares in a company and want to prevent the company operating in a country whose government they disapprove of. → _____",
+          "kind": "word_bank",
+          "slots": [
+            "activist shareholders"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "54.2",
+      "instruction": "Complete the table with words from B and C opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Complete the missing word forms in the table.",
+          "kind": "table_fill",
+          "tableHeaders": [
+            "Noun",
+            "Adjective",
+            "Adverb"
+          ],
+          "tableRows": [
+            [
+              "ethics",
+              "_____",
+              "ethically"
+            ],
+            [
+              "_____",
+              "transparent",
+              "transparently"
+            ],
+            [
+              "_____",
+              "accountable",
+              "—"
+            ],
+            [
+              "environment",
+              "_____",
+              "—"
+            ],
+            [
+              "_____",
+              "sustainable",
+              "sustainably"
+            ]
+          ],
+          "slots": [
+            "ethical",
+            "transparency",
+            "accountability",
+            "environmental",
+            "sustainability"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "54.3",
+      "instruction": "Now complete the sentences with appropriate expressions from 54.2 above.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Does the chief financial officer provide real-time _____ information for internal decision-making and for governance purposes?",
+          "kind": "word_bank",
+          "slots": [
+            "transparent"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "The present-day idea that the corporation is _____ to outside shareholders was unknown in the nineteenth century.",
+          "kind": "word_bank",
+          "slots": [
+            "accountable"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "Asda has committed itself to supplying only _____ caught fish.",
+          "kind": "word_bank",
+          "slots": [
+            "sustainably"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "Sales managers may influence salespersons to behave more or less _____ towards clients.",
+          "kind": "word_bank",
+          "slots": [
+            "ethically"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Shell views openness and _____ as an essential part of the long-term energy solution for the global business environment.",
+          "kind": "word_bank",
+          "slots": [
+            "transparency"
+          ]
+        },
+        {
+          "numberLabel": "6",
+          "prompt": "Toyota mapped out the company's strategy for _____ growth in the 21st century. It included balancing the needs of people, society, the economy and the global environment.",
+          "kind": "word_bank",
+          "slots": [
+            "sustainable"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "54.4",
+      "instruction": "Match what these executives say (1-5) with the points (a-e) in C opposite.",
+      "contextPassage": "DJSI defines corporate sustainability in these terms:\n\na Strategy: integrating long-term economic, environmental and social aspects in business strategies.\nb Financial: meeting shareholders' demands for sound financial returns and long-term economic growth.\nc Customer and Product: fostering loyalty via CRM and product/service innovation.\nd Governance and Stakeholder: highest standards of corporate governance and stakeholder engagement.\ne Human: workforce capabilities, organizational learning, and employee satisfaction.",
+      "sharedChoices": [
+        {
+          "label": "a — Strategy",
+          "value": "a"
+        },
+        {
+          "label": "b — Financial",
+          "value": "b"
+        },
+        {
+          "label": "c — Customer and Product",
+          "value": "c"
+        },
+        {
+          "label": "d — Governance and Stakeholder",
+          "value": "d"
+        },
+        {
+          "label": "e — Human",
+          "value": "e"
+        }
+      ],
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "We have taken steps to evaluate the effectiveness of our employee training programme.",
+          "kind": "choice",
+          "correctChoice": "e",
+          "displayAnswer": "e — Human"
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "With the latest software, we can anticipate what our customers are going to require from us six months from now.",
+          "kind": "choice",
+          "correctChoice": "c",
+          "displayAnswer": "c — Customer and Product"
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "We really have to take account of the long-term environmental impact of our activities.",
+          "kind": "choice",
+          "correctChoice": "a",
+          "displayAnswer": "a — Strategy"
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "We follow all the latest recommendations on structuring our board of directors in the most responsible and effective way.",
+          "kind": "choice",
+          "correctChoice": "d",
+          "displayAnswer": "d — Governance and Stakeholder"
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Our profits and growth exceed our competitors' performance.",
+          "kind": "choice",
+          "correctChoice": "b",
+          "displayAnswer": "b — Financial"
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "'The only responsibility of companies is to make a profit.' What do you think?"
+  ],
+  "overToYouSampleAnswer": [
+    "Companies have responsibilities other than just making a profit. They should be good corporate citizens, encouraging good relations not just with shareholders, but also with employees, suppliers, customers, and so on."
+  ]
+}

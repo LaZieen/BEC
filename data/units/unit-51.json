@@ -1,0 +1,630 @@
+{
+  "unit": 51,
+  "category": "Corporate Responsibility",
+  "title": "Green issues",
+  "bookTheoryPage": 110,
+  "bookExercisePage": 111,
+  "pdfPages": [
+    111,
+    112
+  ],
+  "sections": [
+    {
+      "letter": "A",
+      "title": "Environmental damage",
+      "paragraphs": [
+        "For over 40 years, governments in many developed countries have imposed stringent — strict environmental regulation to combat environmental pollution — damage to the land, sea, etc. caused by industry. For example, companies should not pollute the air with toxic emissions from chimneys or with effluent — toxic liquids that they discharge into rivers or the sea. They should dispose of waste in acceptable ways.",
+        "Critics who say that manufacturing is often moved to countries with less strict regulations complain that pollution is being exported.",
+        "Nuclear power plants are required to monitor levels of radioactivity — a form of energy that can harm humans, animals, etc. — but critics say that even minimum levels of radioactivity are unacceptable. And some pollutants are carcinogenic — they cause cancer. The nuclear energy debate has now been reactivated in the context of climate change. Supporters of nuclear power say that it can help to combat global warming."
+      ]
+    },
+    {
+      "letter": "B",
+      "title": "Eco-friendly products",
+      "paragraphs": [
+        "Deep-sea fishing has to be done in a way that maintains fish stocks and avoids overfishing. Agricultural products should be produced in ways that can be continued and that avoid overfarming.",
+        "Ideally, those engaged in logging that causes deforestation should have an incentive to maintain future timber stocks through reafforestation.",
+        "Another aspect of sustainability is renewable resources, including alternative energy sources such as wind power, solar power from the sun and tidal power from the natural rises and falls in sea level. These are together known as renewables.",
+        "These are some of the environmental or green issues that governments and companies are facing. Companies may say that their products and activities are eco-friendly. (Eco- is used in many other combinations to refer to the environment.) All this is part of the idea that businesses should be run in ways that are sustainable — in ways that maintain the resources that they rely on. Companies may say, for example, that their products come from sustainable forests or their seafood from sustainable fishing methods. Some companies produce reports on these issues that give a more favourable impression than is justified by the facts. This is called greenwash by critics.",
+        "For more on sustainability, see Unit 59.",
+        "Note: BrE: reafforestation; AmE: reforestation."
+      ]
+    },
+    {
+      "letter": "C",
+      "title": "Recycling",
+      "paragraphs": [
+        "Products should be made of materials that are recyclable — reusable in new products. The European Union, for example, has regulations about the proportion or percentage content of products and packaging that must be reused and recycled. Household and industrial waste should also be recycled. Some companies, for example, are recycling their products by reusing parts in new products (see Unit 31). All this is part of the wider picture of corporate social responsibility (see Unit 49)."
+      ]
+    }
+  ],
+  "footnotes": [],
+  "vocabulary": [
+    {
+      "id": "u51-v01",
+      "term": "alternative energy source",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Another aspect of sustainability is renewable resources, including alternative energy sources such as wind power, solar power from the sun and tidal power from the natural rises and falls in sea level."
+    },
+    {
+      "id": "u51-v02",
+      "term": "carcinogenic",
+      "section": "A",
+      "inIndex": true,
+      "definition": "They cause cancer",
+      "context": "And some pollutants are carcinogenic — they cause cancer."
+    },
+    {
+      "id": "u51-v03",
+      "term": "climate change",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "The nuclear energy debate has now been reactivated in the context of climate change."
+    },
+    {
+      "id": "u51-v04",
+      "term": "corporate social responsibility (CSR)",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "All this is part of the wider picture of corporate social responsibility (see Unit 49)."
+    },
+    {
+      "id": "u51-v05",
+      "term": "deforestation",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Ideally, those engaged in logging that causes deforestation should have an incentive to maintain future timber stocks through reafforestation."
+    },
+    {
+      "id": "u51-v06",
+      "term": "discharge",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "For example, companies should not pollute the air with toxic emissions from chimneys or with effluent — toxic liquids that they discharge into rivers or the sea."
+    },
+    {
+      "id": "u51-v07",
+      "term": "dispose of",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "They should dispose of waste in acceptable ways."
+    },
+    {
+      "id": "u51-v08",
+      "term": "dispose of waste",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "They should dispose of waste in acceptable ways."
+    },
+    {
+      "id": "u51-v09",
+      "term": "eco-friendly",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Companies may say that their products and activities are eco-friendly."
+    },
+    {
+      "id": "u51-v10",
+      "term": "effluent",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Toxic liquids that they discharge into rivers or the sea",
+      "context": "For example, companies should not pollute the air with toxic emissions from chimneys or with effluent — toxic liquids that they discharge into rivers or the sea."
+    },
+    {
+      "id": "u51-v11",
+      "term": "environmental issues",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "These are some of the environmental or green issues that governments and companies are facing."
+    },
+    {
+      "id": "u51-v12",
+      "term": "environmental regulation",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "For over 40 years, governments in many developed countries have imposed stringent — strict environmental regulation to combat environmental pollution — damage to the land, sea, etc. caused by industry."
+    },
+    {
+      "id": "u51-v13",
+      "term": "export",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "Critics who say that manufacturing is often moved to countries with less strict regulations complain that pollution is being exported."
+    },
+    {
+      "id": "u51-v15",
+      "term": "green issues",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "These are some of the environmental or green issues that governments and companies are facing."
+    },
+    {
+      "id": "u51-v16",
+      "term": "greenwash",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "This is called greenwash by critics."
+    },
+    {
+      "id": "u51-v17",
+      "term": "household waste",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Household and industrial waste should also be recycled."
+    },
+    {
+      "id": "u51-v18",
+      "term": "industrial waste",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Household and industrial waste should also be recycled."
+    },
+    {
+      "id": "u51-v19",
+      "term": "logging",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Ideally, those engaged in logging that causes deforestation should have an incentive to maintain future timber stocks through reafforestation."
+    },
+    {
+      "id": "u51-v20",
+      "term": "nuclear energy",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "The nuclear energy debate has now been reactivated in the context of climate change."
+    },
+    {
+      "id": "u51-v21",
+      "term": "overfarming",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Agricultural products should be produced in ways that can be continued and that avoid overfarming."
+    },
+    {
+      "id": "u51-v22",
+      "term": "overfishing",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Deep-sea fishing has to be done in a way that maintains fish stocks and avoids overfishing."
+    },
+    {
+      "id": "u51-v23",
+      "term": "pollutant",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "And some pollutants are carcinogenic — they cause cancer."
+    },
+    {
+      "id": "u51-v24",
+      "term": "pollute",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "For example, companies should not pollute the air with toxic emissions from chimneys or with effluent — toxic liquids that they discharge into rivers or the sea."
+    },
+    {
+      "id": "u51-v25",
+      "term": "proportion",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "The European Union, for example, has regulations about the proportion or percentage content of products and packaging that must be reused and recycled."
+    },
+    {
+      "id": "u51-v26",
+      "term": "radioactivity",
+      "section": "A",
+      "inIndex": true,
+      "definition": "A form of energy that can harm humans, animals, etc.",
+      "context": "Nuclear power plants are required to monitor levels of radioactivity — a form of energy that can harm humans, animals, etc. — but critics say that even minimum levels of radioactivity are unacceptable."
+    },
+    {
+      "id": "u51-v27",
+      "term": "reafforestation",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Ideally, those engaged in logging that causes deforestation should have an incentive to maintain future timber stocks through reafforestation."
+    },
+    {
+      "id": "u51-v28",
+      "term": "recyclable",
+      "section": "C",
+      "inIndex": true,
+      "definition": "Reusable in new products",
+      "context": "Products should be made of materials that are recyclable — reusable in new products."
+    },
+    {
+      "id": "u51-v29",
+      "term": "recycle",
+      "section": "C",
+      "inIndex": true,
+      "definition": "",
+      "context": "Household and industrial waste should also be recycled."
+    },
+    {
+      "id": "u51-v30",
+      "term": "renewable resources",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Another aspect of sustainability is renewable resources, including alternative energy sources such as wind power, solar power from the sun and tidal power from the natural rises and falls in sea level."
+    },
+    {
+      "id": "u51-v31",
+      "term": "renewables",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "These are together known as renewables."
+    },
+    {
+      "id": "u51-v32",
+      "term": "solar power",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Another aspect of sustainability is renewable resources, including alternative energy sources such as wind power, solar power from the sun and tidal power from the natural rises and falls in sea level."
+    },
+    {
+      "id": "u51-v33",
+      "term": "stringent",
+      "section": "A",
+      "inIndex": true,
+      "definition": "Strict",
+      "context": "For over 40 years, governments in many developed countries have imposed stringent — strict environmental regulation to combat environmental pollution — damage to the land, sea, etc. caused by industry."
+    },
+    {
+      "id": "u51-v34",
+      "term": "sustainability",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Another aspect of sustainability is renewable resources, including alternative energy sources such as wind power, solar power from the sun and tidal power from the natural rises and falls in sea level."
+    },
+    {
+      "id": "u51-v35",
+      "term": "sustainable",
+      "section": "B",
+      "inIndex": true,
+      "definition": "In ways that maintain the resources that they rely on",
+      "context": "All this is part of the idea that businesses should be run in ways that are sustainable — in ways that maintain the resources that they rely on."
+    },
+    {
+      "id": "u51-v36",
+      "term": "tidal power",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Another aspect of sustainability is renewable resources, including alternative energy sources such as wind power, solar power from the sun and tidal power from the natural rises and falls in sea level."
+    },
+    {
+      "id": "u51-v37",
+      "term": "toxic emissions",
+      "section": "A",
+      "inIndex": true,
+      "definition": "",
+      "context": "For example, companies should not pollute the air with toxic emissions from chimneys or with effluent — toxic liquids that they discharge into rivers or the sea."
+    },
+    {
+      "id": "u51-v38",
+      "term": "wind power",
+      "section": "B",
+      "inIndex": true,
+      "definition": "",
+      "context": "Another aspect of sustainability is renewable resources, including alternative energy sources such as wind power, solar power from the sun and tidal power from the natural rises and falls in sea level."
+    },
+    {
+      "id": "u51-v39",
+      "term": "environmental pollution",
+      "section": "A",
+      "inIndex": false,
+      "definition": "Damage to the land, sea, etc. caused by industry",
+      "context": "For over 40 years, governments in many developed countries have imposed stringent — strict environmental regulation to combat environmental pollution — damage to the land, sea, etc. caused by industry."
+    },
+    {
+      "id": "u51-v40",
+      "term": "exported",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Critics who say that manufacturing is often moved to countries with less strict regulations complain that pollution is being exported."
+    },
+    {
+      "id": "u51-v41",
+      "term": "pollutants",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "And some pollutants are carcinogenic — they cause cancer."
+    },
+    {
+      "id": "u51-v42",
+      "term": "global warming",
+      "section": "A",
+      "inIndex": false,
+      "definition": "",
+      "context": "Supporters of nuclear power say that it can help to combat global warming."
+    },
+    {
+      "id": "u51-v43",
+      "term": "alternative energy sources",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Another aspect of sustainability is renewable resources, including alternative energy sources such as wind power, solar power from the sun and tidal power from the natural rises and falls in sea level."
+    },
+    {
+      "id": "u51-v44",
+      "term": "wind power, solar power",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "Another aspect of sustainability is renewable resources, including alternative energy sources such as wind power, solar power from the sun and tidal power from the natural rises and falls in sea level."
+    },
+    {
+      "id": "u51-v45",
+      "term": "environmental or green issues",
+      "section": "B",
+      "inIndex": false,
+      "definition": "",
+      "context": "These are some of the environmental or green issues that governments and companies are facing."
+    },
+    {
+      "id": "u51-v46",
+      "term": "eco-",
+      "section": "B",
+      "inIndex": false,
+      "definition": "Used in many combinations to refer to the environment",
+      "context": "(Eco- is used in many other combinations to refer to the environment.)"
+    },
+    {
+      "id": "u51-v48",
+      "term": "content",
+      "section": "C",
+      "inIndex": false,
+      "definition": "",
+      "context": "The European Union, for example, has regulations about the proportion or percentage content of products and packaging that must be reused and recycled."
+    }
+  ],
+  "exercises": [
+    {
+      "exerciseRef": "51.1",
+      "instruction": "Complete the table with words from A, B and C opposite.",
+      "lines": [
+        "Noun | Verb | Adjective",
+        "carcinogen | — | _____",
+        "discharge | _____ | —",
+        "disposal | _____ | —",
+        "environment | — | _____",
+        "pollution | pollute | _____",
+        "recycling | _____ | _____"
+      ],
+      "answerKey": [
+        "Noun | Verb | Adjective",
+        "carcinogen | — | carcinogenic",
+        "discharge | discharge | —",
+        "disposal | dispose (of) | —",
+        "environment | — | environmental",
+        "pollution | pollute | polluting / pollutant",
+        "recycling | recycle | recycled / recyclable"
+      ]
+    },
+    {
+      "exerciseRef": "51.2",
+      "instruction": "Use correct forms from the table in 51.1 above to complete the sentences.",
+      "lines": [
+        "1 Environmental requirements will force the county to remove _____ from waste water that is discharged into the Santa Cruz River.",
+        "2 Of the billions of empty water bottles that are thrown away each year, only a small proportion are _____.",
+        "3 The EU's Waste Electrical and Electronic Equipment Directive makes manufacturers responsible for the collection and _____ of electronic products.",
+        "4 The introduction of stringent rules and heavy fines has led to less waste being _____ into the sea.",
+        "5 The Food and Drug Administration continues to find traces of _____ chemicals in imported fish."
+      ],
+      "answerKey": [
+        "1 pollutants",
+        "2 recycled",
+        "3 disposal",
+        "4 discharged",
+        "5 carcinogenic"
+      ]
+    },
+    {
+      "exerciseRef": "51.3",
+      "instruction": "Complete these extracts with appropriate forms of expressions from B and C opposite.",
+      "lines": [
+        "1 Illegal _____ around the world robs US companies of millions of dollars a year in lost sales, according to a study by the American Forest & Paper Association.",
+        "2 Haiti has begun importing wood directly from Delaware because extreme _____ has eliminated 95 per cent of its trees.",
+        "3 _____ in deep waters is putting at risk the least sustainable of all fish stocks — their numbers are declining rapidly.",
+        "4 The Chinese government has set itself ambitious targets for producing a significant proportion of its energy needs from _____ sources.",
+        "5 Critics call the ads _____, a thin attempt to make companies' activities more eco-conscious than they are."
+      ],
+      "answerKey": [
+        "1 logging",
+        "2 deforestation",
+        "3 Overfishing",
+        "4 renewable",
+        "5 greenwash"
+      ]
+    }
+  ],
+  "curatedExercises": [
+    {
+      "exerciseRef": "51.1",
+      "instruction": "Complete the table with words from A, B and C opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Complete the missing word forms in the table.",
+          "kind": "table_fill",
+          "tableHeaders": [
+            "Noun",
+            "Verb",
+            "Adjective"
+          ],
+          "tableRows": [
+            [
+              "carcinogen",
+              "—",
+              "_____"
+            ],
+            [
+              "discharge",
+              "_____",
+              "—"
+            ],
+            [
+              "disposal",
+              "_____",
+              "—"
+            ],
+            [
+              "environment",
+              "—",
+              "_____"
+            ],
+            [
+              "pollution",
+              "pollute",
+              "polluting, _____ (substance)"
+            ],
+            [
+              "recycling",
+              "_____",
+              "_____ (already used), _____ (can be reused)"
+            ]
+          ],
+          "slots": [
+            "carcinogenic",
+            "discharge",
+            "dispose (of)",
+            "environmental",
+            "pollutant",
+            "recycle",
+            "recycled",
+            "recyclable"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "51.2",
+      "instruction": "Use correct forms from the table in 51.1 above to complete the sentences.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Environmental requirements will force the county to remove _____ from waste water that is discharged into the Santa Cruz River.",
+          "kind": "word_bank",
+          "slots": [
+            "pollutants"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Of the billions of empty water bottles that are thrown away each year, only a small proportion are _____.",
+          "kind": "word_bank",
+          "slots": [
+            "recycled"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "The EU's Waste Electrical and Electronic Equipment Directive makes manufacturers responsible for the collection and _____ of electronic products.",
+          "kind": "word_bank",
+          "slots": [
+            "disposal"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The introduction of stringent rules and heavy fines has led to less waste being _____ into the sea.",
+          "kind": "word_bank",
+          "slots": [
+            "discharged"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "The Food and Drug Administration continues to find traces of _____ chemicals in imported fish.",
+          "kind": "word_bank",
+          "slots": [
+            "carcinogenic"
+          ]
+        }
+      ]
+    },
+    {
+      "exerciseRef": "51.3",
+      "instruction": "Complete these extracts with appropriate forms of expressions from B and C opposite.",
+      "questions": [
+        {
+          "numberLabel": "1",
+          "prompt": "Illegal _____ around the world robs US companies of millions of dollars a year in lost sales, according to a study by the American Forest & Paper Association.",
+          "kind": "word_bank",
+          "slots": [
+            "logging"
+          ]
+        },
+        {
+          "numberLabel": "2",
+          "prompt": "Haiti has begun importing wood directly from Delaware because extreme _____ has eliminated 95 per cent of its trees.",
+          "kind": "word_bank",
+          "slots": [
+            "deforestation"
+          ]
+        },
+        {
+          "numberLabel": "3",
+          "prompt": "_____ in deep waters is putting at risk the least sustainable of all fish stocks — their numbers are declining rapidly.",
+          "kind": "word_bank",
+          "slots": [
+            "Overfishing"
+          ]
+        },
+        {
+          "numberLabel": "4",
+          "prompt": "The Chinese government has set itself ambitious targets for producing a significant proportion of its energy needs from _____ sources.",
+          "kind": "word_bank",
+          "slots": [
+            "renewable"
+          ]
+        },
+        {
+          "numberLabel": "5",
+          "prompt": "Critics call the ads _____, a thin attempt to make companies' activities more eco-conscious than they are.",
+          "kind": "word_bank",
+          "slots": [
+            "greenwash"
+          ]
+        }
+      ]
+    }
+  ],
+  "overToYou": [
+    "What steps have been taken in your area to help the environment? What else should be done?"
+  ],
+  "overToYouSampleAnswer": [
+    "In my area, they have started regular collections of paper and glass for recycling. More could be done to reduce pollution, for example by charging drivers to enter the city centre in their cars."
+  ]
+}
